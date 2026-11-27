@@ -6,6 +6,8 @@
 > **在线地址**：<https://chenjihao0101-pixel.github.io/viet-reader/>  
 > **GitHub 仓库**：<https://github.com/chenjihao0101-pixel/viet-reader>
 
+![扫码打开越读](docs/live-qr.png)
+
 > **第一次使用 / 想装到手机 / 想更新文章**：直接看 [使用指南.md](使用指南.md)，那是一份不夹技术术语的步骤说明。本文档主要给开发者看。
 
 参考 [Langi](https://langi.app/learn-vietnamese) 的「分级故事 + 逐句音频 + 点词查询 + 生词复习」体验，并针对中文母语者补上**短语翻译、名词翻译、整篇翻译**。阅读器同时提供「逐句学习」与「整篇阅读」两种形态。
