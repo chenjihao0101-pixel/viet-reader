@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#F6F1E8" />
+  <meta name="description" content="越读 Việt Đọc：用分级故事学越南语。点词、点短语、整篇翻译，全文与单词都能听。" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="越读" />
+  <title>越读 · Việt Đọc — 用故事读懂越南语</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/icon-192.png" />
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div id="app" class="app"></div>
+
+  <div id="sheet-root"></div>
+  <div id="modal-root"></div>
+
+  <footer id="player" class="player" hidden aria-live="polite">
+    <div class="player-progress"><i id="player-progress"></i></div>
+    <div class="player-inner">
+      <div class="player-info">
+        <span class="player-kicker" id="player-kicker">正在播放</span>
+        <strong class="player-title" id="player-title">—</strong>
+      </div>
+      <div class="player-controls">
+        <button class="icon-btn" id="player-prev" aria-label="上一句" title="上一句">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg>
+        </button>
+        <button class="player-play" id="player-toggle" aria-label="暂停" title="暂停">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="ic-pause"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" class="ic-play"><path d="M8 5v14l11-7z"/></svg>
+        </button>
+        <button class="icon-btn" id="player-next" aria-label="下一句" title="下一句">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 5h2v14h-2zM4 5v14l11-7z"/></svg>
+        </button>
+      </div>
+      <div class="player-right">
+        <button class="speed-btn" id="player-speed" aria-label="播放速度" title="播放速度">1.0×</button>
+        <button class="icon-btn" id="player-close" aria-label="关闭播放器" title="关闭">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <noscript>
+    <p class="noscript">这个应用需要启用 JavaScript 才能阅读和播放音频。</p>
+  </noscript>
+
+  <script src="data/content.js"></script>
+  <script src="audio/manifest.js"></script>
+  <script src="js/app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+      var manifest = document.createElement('link');
+      manifest.rel = 'manifest';
+      manifest.href = 'manifest.webmanifest';
+      document.head.appendChild(manifest);
+      window.addEventListener('load', function () {
+        navigator.serviceWorker.register('sw.js').catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

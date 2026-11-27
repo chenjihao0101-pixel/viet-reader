@@ -1,0 +1,978 @@
+[
+  {
+    "id": "a1-saigon-morning",
+    "level": "A1",
+    "topic": "日常生活",
+    "title": "Một buổi sáng ở Sài Gòn",
+    "titleZh": "西贡的一个早晨",
+    "summary": "从一杯冰咖啡和一份法棍开始，感受西贡清晨的节奏。",
+    "minutes": 4,
+    "cover": { "emoji": "☕", "from": "#E8A56A", "to": "#B8452B" },
+    "sentences": [
+      {
+        "vi": "Sài Gòn thức dậy rất sớm.",
+        "zh": "西贡醒得很早。",
+        "phrases": [
+          { "vi": "thức dậy", "zh": "醒来" },
+          { "vi": "rất sớm", "zh": "很早" }
+        ]
+      },
+      {
+        "vi": "Khoảng sáu giờ, nhiều người đã ra đường.",
+        "zh": "大约六点，很多人已经出门了。",
+        "phrases": [
+          { "vi": "khoảng sáu giờ", "zh": "大约六点" },
+          { "vi": "ra đường", "zh": "出门；上街" }
+        ]
+      },
+      {
+        "vi": "Họ đi làm, đi học hoặc đi tập thể dục.",
+        "zh": "他们去上班、上学，或者去锻炼。",
+        "phrases": [
+          { "vi": "đi làm", "zh": "去上班" },
+          { "vi": "đi học", "zh": "去上学" },
+          { "vi": "tập thể dục", "zh": "锻炼身体" }
+        ]
+      },
+      {
+        "vi": "Ở góc phố, một quán cà phê nhỏ đã mở cửa.",
+        "zh": "在街角，一家小咖啡馆已经开门了。",
+        "phrases": [
+          { "vi": "ở góc phố", "zh": "在街角" },
+          { "vi": "mở cửa", "zh": "开门；营业" }
+        ]
+      },
+      {
+        "vi": "Tôi ngồi xuống và gọi một ly cà phê sữa đá.",
+        "zh": "我坐下来，点了一杯冰牛奶咖啡。",
+        "phrases": [
+          { "vi": "ngồi xuống", "zh": "坐下" },
+          { "vi": "cà phê sữa đá", "zh": "冰牛奶咖啡" }
+        ]
+      },
+      {
+        "vi": "Cà phê ở đây rất thơm và ngon.",
+        "zh": "这里的咖啡很香，也很好喝。",
+        "phrases": [
+          { "vi": "ở đây", "zh": "这里" },
+          { "vi": "rất thơm", "zh": "很香" }
+        ]
+      },
+      {
+        "vi": "Gần đó có một bà cụ bán bánh mì.",
+        "zh": "附近有一位老奶奶在卖法棍。",
+        "phrases": [
+          { "vi": "gần đó", "zh": "附近" },
+          { "vi": "bà cụ", "zh": "老奶奶" },
+          { "vi": "bánh mì", "zh": "法棍面包" }
+        ]
+      },
+      {
+        "vi": "Bánh mì nóng, giòn và chỉ có hai mươi nghìn đồng.",
+        "zh": "法棍热乎乎、脆脆的，只要两万越南盾。",
+        "phrases": [
+          { "vi": "chỉ có", "zh": "只要；仅有" },
+          { "vi": "hai mươi nghìn đồng", "zh": "两万越南盾" }
+        ]
+      },
+      {
+        "vi": "Mọi người nói chuyện vui vẻ.",
+        "zh": "大家愉快地聊天。",
+        "phrases": [
+          { "vi": "nói chuyện", "zh": "聊天" },
+          { "vi": "vui vẻ", "zh": "愉快" }
+        ]
+      },
+      {
+        "vi": "Tôi rất thích không khí buổi sáng ở thành phố này.",
+        "zh": "我很喜欢这座城市的早晨氛围。",
+        "phrases": [
+          { "vi": "không khí", "zh": "氛围；空气" },
+          { "vi": "buổi sáng", "zh": "早晨" },
+          { "vi": "thành phố", "zh": "城市" }
+        ]
+      }
+    ],
+    "nouns": [
+      { "vi": "Sài Gòn", "zh": "西贡（胡志明市旧称）" },
+      { "vi": "buổi sáng", "zh": "早晨" },
+      { "vi": "người", "zh": "人" },
+      { "vi": "đường", "zh": "路；街道" },
+      { "vi": "góc phố", "zh": "街角" },
+      { "vi": "quán cà phê", "zh": "咖啡馆" },
+      { "vi": "ly", "zh": "杯子（量词）" },
+      { "vi": "cà phê sữa đá", "zh": "冰牛奶咖啡" },
+      { "vi": "bà cụ", "zh": "老奶奶" },
+      { "vi": "bánh mì", "zh": "法棍面包" },
+      { "vi": "đồng", "zh": "越南盾" },
+      { "vi": "không khí", "zh": "氛围；空气" },
+      { "vi": "thành phố", "zh": "城市" }
+    ]
+  },
+  {
+    "id": "a1-my-family",
+    "level": "A1",
+    "topic": "家庭",
+    "title": "Gia đình nhỏ của tôi",
+    "titleZh": "我的小家庭",
+    "summary": "四口之家、一顿晚饭，和那些再普通不过的幸福。",
+    "minutes": 4,
+    "cover": { "emoji": "🏠", "from": "#8FB7A2", "to": "#2F6B57" },
+    "sentences": [
+      {
+        "vi": "Gia đình tôi có bốn người.",
+        "zh": "我家有四口人。",
+        "phrases": [
+          { "vi": "gia đình", "zh": "家庭" },
+          { "vi": "bốn người", "zh": "四口人" }
+        ]
+      },
+      {
+        "vi": "Bố tôi là kỹ sư, còn mẹ tôi là giáo viên.",
+        "zh": "我爸爸是工程师，妈妈是老师。",
+        "phrases": [
+          { "vi": "kỹ sư", "zh": "工程师" },
+          { "vi": "giáo viên", "zh": "老师" },
+          { "vi": "còn", "zh": "而；至于" }
+        ]
+      },
+      {
+        "vi": "Chị gái tôi mười tám tuổi và đang học đại học.",
+        "zh": "我姐姐十八岁，正在上大学。",
+        "phrases": [
+          { "vi": "chị gái", "zh": "姐姐" },
+          { "vi": "mười tám tuổi", "zh": "十八岁" },
+          { "vi": "học đại học", "zh": "上大学" }
+        ]
+      },
+      {
+        "vi": "Tôi là em út trong nhà.",
+        "zh": "我是家里最小的孩子。",
+        "phrases": [
+          { "vi": "em út", "zh": "最小的孩子" },
+          { "vi": "trong nhà", "zh": "家里" }
+        ]
+      },
+      {
+        "vi": "Chúng tôi sống trong một căn hộ nhỏ ở Đà Nẵng.",
+        "zh": "我们住在岘港的一间小公寓里。",
+        "phrases": [
+          { "vi": "căn hộ", "zh": "公寓" },
+          { "vi": "ở Đà Nẵng", "zh": "在岘港" }
+        ]
+      },
+      {
+        "vi": "Buổi tối, cả nhà thường ăn cơm cùng nhau.",
+        "zh": "晚上，全家人常常一起吃饭。",
+        "phrases": [
+          { "vi": "buổi tối", "zh": "晚上" },
+          { "vi": "cả nhà", "zh": "全家人" },
+          { "vi": "cùng nhau", "zh": "一起" }
+        ]
+      },
+      {
+        "vi": "Mẹ tôi nấu ăn rất ngon.",
+        "zh": "我妈妈做饭很好吃。",
+        "phrases": [
+          { "vi": "nấu ăn", "zh": "做饭" },
+          { "vi": "rất ngon", "zh": "很好吃" }
+        ]
+      },
+      {
+        "vi": "Sau bữa cơm, bố tôi rửa bát và tôi lau bàn.",
+        "zh": "饭后，爸爸洗碗，我擦桌子。",
+        "phrases": [
+          { "vi": "sau bữa cơm", "zh": "饭后" },
+          { "vi": "rửa bát", "zh": "洗碗" },
+          { "vi": "lau bàn", "zh": "擦桌子" }
+        ]
+      },
+      {
+        "vi": "Cuối tuần, chúng tôi đi chơi hoặc thăm ông bà.",
+        "zh": "周末，我们出去玩，或者去看望爷爷奶奶。",
+        "phrases": [
+          { "vi": "cuối tuần", "zh": "周末" },
+          { "vi": "đi chơi", "zh": "出去玩" },
+          { "vi": "ông bà", "zh": "祖父母" }
+        ]
+      },
+      {
+        "vi": "Tôi rất yêu gia đình mình.",
+        "zh": "我很爱我的家人。",
+        "phrases": [
+          { "vi": "gia đình mình", "zh": "自己的家庭" }
+        ]
+      }
+    ],
+    "nouns": [
+      { "vi": "gia đình", "zh": "家庭" },
+      { "vi": "bố", "zh": "爸爸" },
+      { "vi": "kỹ sư", "zh": "工程师" },
+      { "vi": "mẹ", "zh": "妈妈" },
+      { "vi": "giáo viên", "zh": "老师" },
+      { "vi": "chị gái", "zh": "姐姐" },
+      { "vi": "tuổi", "zh": "年龄；岁" },
+      { "vi": "đại học", "zh": "大学" },
+      { "vi": "em út", "zh": "最小的孩子" },
+      { "vi": "căn hộ", "zh": "公寓" },
+      { "vi": "Đà Nẵng", "zh": "岘港" },
+      { "vi": "bữa cơm", "zh": "一顿饭" },
+      { "vi": "bát", "zh": "碗" },
+      { "vi": "bàn", "zh": "桌子" },
+      { "vi": "cuối tuần", "zh": "周末" },
+      { "vi": "ông bà", "zh": "祖父母" }
+    ]
+  },
+  {
+    "id": "a2-dalat-day",
+    "level": "A2",
+    "topic": "旅行",
+    "title": "Một ngày ở Đà Lạt",
+    "titleZh": "在大叻的一天",
+    "summary": "湖边散步、热咖啡、夜市和洋蓟茶：一座高原小城的慢日子。",
+    "minutes": 5,
+    "cover": { "emoji": "🌼", "from": "#F2C46B", "to": "#D9822B" },
+    "sentences": [
+      {
+        "vi": "Đà Lạt là một thành phố nhỏ ở miền núi.",
+        "zh": "大叻是山区的一座小城。",
+        "phrases": [
+          { "vi": "thành phố nhỏ", "zh": "小城" },
+          { "vi": "miền núi", "zh": "山区" }
+        ]
+      },
+      {
+        "vi": "Thành phố này nổi tiếng với không khí mát mẻ và hoa đẹp.",
+        "zh": "这座城市以凉爽的气候和美丽的花朵闻名。",
+        "phrases": [
+          { "vi": "nổi tiếng", "zh": "闻名；著名" },
+          { "vi": "không khí mát mẻ", "zh": "凉爽的气候" },
+          { "vi": "hoa đẹp", "zh": "美丽的花" }
+        ]
+      },
+      {
+        "vi": "Sáng sớm, tôi đi dạo quanh hồ Xuân Hương.",
+        "zh": "一大早，我绕着春香湖散步。",
+        "phrases": [
+          { "vi": "sáng sớm", "zh": "一大早" },
+          { "vi": "đi dạo", "zh": "散步" },
+          { "vi": "hồ Xuân Hương", "zh": "春香湖" }
+        ]
+      },
+      {
+        "vi": "Trời se lạnh, nên tôi phải mặc áo khoác.",
+        "zh": "天气有点冷，所以我不得不穿上外套。",
+        "phrases": [
+          { "vi": "se lạnh", "zh": "微冷" },
+          { "vi": "áo khoác", "zh": "外套" }
+        ]
+      },
+      {
+        "vi": "Sau đó, tôi ghé một quán nhỏ để uống cà phê nóng.",
+        "zh": "之后，我顺路走进一家小店喝热咖啡。",
+        "phrases": [
+          { "vi": "sau đó", "zh": "之后" },
+          { "vi": "ghé", "zh": "顺路去；停留" },
+          { "vi": "cà phê nóng", "zh": "热咖啡" }
+        ]
+      },
+      {
+        "vi": "Buổi trưa, tôi ăn bánh căn và uống sữa đậu nành.",
+        "zh": "中午，我吃越南小煎饼，喝豆浆。",
+        "phrases": [
+          { "vi": "buổi trưa", "zh": "中午" },
+          { "vi": "bánh căn", "zh": "越南小煎饼" },
+          { "vi": "sữa đậu nành", "zh": "豆浆" }
+        ]
+      },
+      {
+        "vi": "Chiều đến, tôi đi thăm vườn hoa và chợ đêm.",
+        "zh": "到了下午，我去逛花园和夜市。",
+        "phrases": [
+          { "vi": "chiều đến", "zh": "到了下午" },
+          { "vi": "vườn hoa", "zh": "花园" },
+          { "vi": "chợ đêm", "zh": "夜市" }
+        ]
+      },
+      {
+        "vi": "Ở chợ, tôi mua một ít mứt dâu và trà Atisô.",
+        "zh": "在市场上，我买了一些草莓酱和洋蓟茶。",
+        "phrases": [
+          { "vi": "một ít", "zh": "一些" },
+          { "vi": "mứt dâu", "zh": "草莓酱" },
+          { "vi": "trà Atisô", "zh": "洋蓟茶" }
+        ]
+      },
+      {
+        "vi": "Tối về khách sạn, tôi cảm thấy rất thư giãn.",
+        "zh": "晚上回到酒店，我感到非常放松。",
+        "phrases": [
+          { "vi": "khách sạn", "zh": "酒店" },
+          { "vi": "cảm thấy", "zh": "感到" },
+          { "vi": "thư giãn", "zh": "放松" }
+        ]
+      },
+      {
+        "vi": "Đà Lạt là nơi lý tưởng để nghỉ ngơi sau những ngày làm việc mệt mỏi.",
+        "zh": "大叻是忙碌工作之后理想的休息之地。",
+        "phrases": [
+          { "vi": "nơi lý tưởng", "zh": "理想的地方" },
+          { "vi": "nghỉ ngơi", "zh": "休息" },
+          { "vi": "mệt mỏi", "zh": "疲惫" }
+        ]
+      }
+    ],
+    "nouns": [
+      { "vi": "Đà Lạt", "zh": "大叻" },
+      { "vi": "thành phố", "zh": "城市" },
+      { "vi": "miền núi", "zh": "山区" },
+      { "vi": "không khí", "zh": "空气；气候" },
+      { "vi": "hoa", "zh": "花" },
+      { "vi": "hồ Xuân Hương", "zh": "春香湖" },
+      { "vi": "trời", "zh": "天气；天空" },
+      { "vi": "áo khoác", "zh": "外套" },
+      { "vi": "quán", "zh": "小店；店铺" },
+      { "vi": "cà phê", "zh": "咖啡" },
+      { "vi": "bánh căn", "zh": "越南小煎饼" },
+      { "vi": "sữa đậu nành", "zh": "豆浆" },
+      { "vi": "vườn hoa", "zh": "花园" },
+      { "vi": "chợ đêm", "zh": "夜市" },
+      { "vi": "mứt dâu", "zh": "草莓酱" },
+      { "vi": "trà Atisô", "zh": "洋蓟茶" },
+      { "vi": "khách sạn", "zh": "酒店" },
+      { "vi": "nơi", "zh": "地方" }
+    ]
+  },
+  {
+    "id": "a2-ben-thanh-market",
+    "level": "A2",
+    "topic": "城市",
+    "title": "Đi chợ Bến Thành",
+    "titleZh": "逛滨城市场",
+    "summary": "斗笠、咖啡、纪念品和讨价还价：胡志明市最老的市场之一。",
+    "minutes": 5,
+    "cover": { "emoji": "🧺", "from": "#E7A08E", "to": "#A6432F" },
+    "sentences": [
+      {
+        "vi": "Chợ Bến Thành nằm ở trung tâm thành phố Hồ Chí Minh.",
+        "zh": "滨城市场位于胡志明市中心。",
+        "phrases": [
+          { "vi": "nằm ở", "zh": "位于" },
+          { "vi": "trung tâm", "zh": "中心" }
+        ]
+      },
+      {
+        "vi": "Đây là một trong những khu chợ lâu đời nhất của thành phố.",
+        "zh": "这是这座城市最古老的集市之一。",
+        "phrases": [
+          { "vi": "một trong những", "zh": "……之一" },
+          { "vi": "khu chợ", "zh": "集市" },
+          { "vi": "lâu đời", "zh": "历史悠久" }
+        ]
+      },
+      {
+        "vi": "Chợ mở cửa từ sáng sớm đến tối muộn.",
+        "zh": "市场从清早一直营业到深夜。",
+        "phrases": [
+          { "vi": "mở cửa", "zh": "营业；开门" },
+          { "vi": "từ sáng sớm", "zh": "从清早" },
+          { "vi": "tối muộn", "zh": "深夜" }
+        ]
+      },
+      {
+        "vi": "Bên trong chợ có rất nhiều hàng quán.",
+        "zh": "市场里面有很多摊位。",
+        "phrases": [
+          { "vi": "bên trong", "zh": "里面" },
+          { "vi": "hàng quán", "zh": "摊位；店铺" }
+        ]
+      },
+      {
+        "vi": "Người bán hàng niềm nở chào khách.",
+        "zh": "售货员热情地招呼客人。",
+        "phrases": [
+          { "vi": "người bán hàng", "zh": "售货员" },
+          { "vi": "niềm nở", "zh": "热情" },
+          { "vi": "chào khách", "zh": "招呼客人" }
+        ]
+      },
+      {
+        "vi": "Tôi thấy có quần áo, giày dép, đồ lưu niệm và cả đồ ăn.",
+        "zh": "我看到有衣服、鞋子、纪念品，还有吃的。",
+        "phrases": [
+          { "vi": "quần áo", "zh": "衣服" },
+          { "vi": "giày dép", "zh": "鞋子" },
+          { "vi": "đồ lưu niệm", "zh": "纪念品" },
+          { "vi": "đồ ăn", "zh": "食物" }
+        ]
+      },
+      {
+        "vi": "Tôi mua một chiếc nón lá và hai gói cà phê.",
+        "zh": "我买了一顶斗笠和两包咖啡。",
+        "phrases": [
+          { "vi": "nón lá", "zh": "斗笠" },
+          { "vi": "gói cà phê", "zh": "咖啡包" }
+        ]
+      },
+      {
+        "vi": "Người bán nói giá bằng tiếng Anh và tiếng Việt.",
+        "zh": "卖家会用英语和越南语报价。",
+        "phrases": [
+          { "vi": "nói giá", "zh": "报价" },
+          { "vi": "tiếng Anh", "zh": "英语" },
+          { "vi": "tiếng Việt", "zh": "越南语" }
+        ]
+      },
+      {
+        "vi": "Du khách có thể trả giá khi mua hàng.",
+        "zh": "游客买东西的时候可以讨价还价。",
+        "phrases": [
+          { "vi": "du khách", "zh": "游客" },
+          { "vi": "trả giá", "zh": "讨价还价" },
+          { "vi": "mua hàng", "zh": "买东西" }
+        ]
+      },
+      {
+        "vi": "Tuy chợ rất đông, nhưng tôi cảm thấy rất vui.",
+        "zh": "虽然市场很拥挤，但我感到很开心。",
+        "phrases": [
+          { "vi": "rất đông", "zh": "很拥挤" },
+          { "vi": "cảm thấy", "zh": "感到" }
+        ]
+      }
+    ],
+    "nouns": [
+      { "vi": "chợ Bến Thành", "zh": "滨城市场" },
+      { "vi": "trung tâm", "zh": "中心" },
+      { "vi": "thành phố Hồ Chí Minh", "zh": "胡志明市" },
+      { "vi": "khu chợ", "zh": "集市" },
+      { "vi": "hàng quán", "zh": "摊位；店铺" },
+      { "vi": "người bán hàng", "zh": "售货员" },
+      { "vi": "khách", "zh": "客人" },
+      { "vi": "quần áo", "zh": "衣服" },
+      { "vi": "giày dép", "zh": "鞋子" },
+      { "vi": "đồ lưu niệm", "zh": "纪念品" },
+      { "vi": "đồ ăn", "zh": "食物" },
+      { "vi": "nón lá", "zh": "斗笠" },
+      { "vi": "gói", "zh": "包（量词）" },
+      { "vi": "giá", "zh": "价格" },
+      { "vi": "tiếng Anh", "zh": "英语" },
+      { "vi": "tiếng Việt", "zh": "越南语" },
+      { "vi": "du khách", "zh": "游客" }
+    ]
+  },
+  {
+    "id": "b1-remote-work",
+    "level": "B1",
+    "topic": "职场",
+    "title": "Làm việc từ xa ở Việt Nam",
+    "titleZh": "在越南远程办公",
+    "summary": "自由与孤独并存：远程办公如何改变越南年轻人的一天。",
+    "minutes": 6,
+    "cover": { "emoji": "💻", "from": "#8FA8C8", "to": "#33506E" },
+    "sentences": [
+      {
+        "vi": "Những năm gần đây, làm việc từ xa đã trở nên phổ biến ở Việt Nam.",
+        "zh": "近年来，远程工作在越南变得流行。",
+        "phrases": [
+          { "vi": "những năm gần đây", "zh": "近年来" },
+          { "vi": "làm việc từ xa", "zh": "远程工作" },
+          { "vi": "trở nên phổ biến", "zh": "变得流行" }
+        ]
+      },
+      {
+        "vi": "Nhiều công ty cho phép nhân viên làm việc tại nhà vài ngày mỗi tuần.",
+        "zh": "许多公司允许员工每周在家工作几天。",
+        "phrases": [
+          { "vi": "công ty", "zh": "公司" },
+          { "vi": "cho phép", "zh": "允许" },
+          { "vi": "nhân viên", "zh": "员工" },
+          { "vi": "tại nhà", "zh": "在家" }
+        ]
+      },
+      {
+        "vi": "Điều này giúp người lao động tiết kiệm thời gian đi lại.",
+        "zh": "这让劳动者节省通勤时间。",
+        "phrases": [
+          { "vi": "điều này", "zh": "这一点" },
+          { "vi": "người lao động", "zh": "劳动者" },
+          { "vi": "tiết kiệm", "zh": "节省" },
+          { "vi": "thời gian đi lại", "zh": "通勤时间" }
+        ]
+      },
+      {
+        "vi": "Tuy nhiên, làm việc ở nhà cũng có những thách thức riêng.",
+        "zh": "然而，在家工作也有它自己的挑战。",
+        "phrases": [
+          { "vi": "tuy nhiên", "zh": "然而" },
+          { "vi": "thách thức", "zh": "挑战" },
+          { "vi": "riêng", "zh": "特有的；单独的" }
+        ]
+      },
+      {
+        "vi": "Không gian yên tĩnh và một kết nối internet ổn định là rất cần thiết.",
+        "zh": "安静的空间和稳定的网络连接非常必要。",
+        "phrases": [
+          { "vi": "không gian yên tĩnh", "zh": "安静的空间" },
+          { "vi": "kết nối internet", "zh": "网络连接" },
+          { "vi": "ổn định", "zh": "稳定" },
+          { "vi": "cần thiết", "zh": "必要" }
+        ]
+      },
+      {
+        "vi": "Nếu không có kế hoạch rõ ràng, công việc và cuộc sống dễ bị trộn lẫn.",
+        "zh": "如果没有清晰的计划，工作和生活很容易混在一起。",
+        "phrases": [
+          { "vi": "kế hoạch rõ ràng", "zh": "清晰的计划" },
+          { "vi": "cuộc sống", "zh": "生活" },
+          { "vi": "trộn lẫn", "zh": "混淆；混在一起" }
+        ]
+      },
+      {
+        "vi": "Một số người cảm thấy cô đơn khi làm việc một mình.",
+        "zh": "有些人在独自工作时感到孤独。",
+        "phrases": [
+          { "vi": "một số", "zh": "一些" },
+          { "vi": "cô đơn", "zh": "孤独" },
+          { "vi": "một mình", "zh": "独自" }
+        ]
+      },
+      {
+        "vi": "Vì vậy, họ thường gặp gỡ đồng nghiệp vào cuối tuần.",
+        "zh": "因此，他们常常在周末和同事见面。",
+        "phrases": [
+          { "vi": "vì vậy", "zh": "因此" },
+          { "vi": "gặp gỡ", "zh": "见面" },
+          { "vi": "đồng nghiệp", "zh": "同事" }
+        ]
+      },
+      {
+        "vi": "Dù vậy, nhiều người vẫn tin rằng đây là xu hướng của tương lai.",
+        "zh": "即便如此，很多人仍然相信这是未来的趋势。",
+        "phrases": [
+          { "vi": "dù vậy", "zh": "即便如此" },
+          { "vi": "tin rằng", "zh": "相信" },
+          { "vi": "xu hướng", "zh": "趋势" },
+          { "vi": "tương lai", "zh": "未来" }
+        ]
+      },
+      {
+        "vi": "Quan trọng nhất là tìm được cách làm việc phù hợp với bản thân.",
+        "zh": "最重要的是找到适合自己的工作方式。",
+        "phrases": [
+          { "vi": "quan trọng nhất", "zh": "最重要的" },
+          { "vi": "phù hợp", "zh": "适合" },
+          { "vi": "bản thân", "zh": "自己" }
+        ]
+      }
+    ],
+    "nouns": [
+      { "vi": "năm", "zh": "年" },
+      { "vi": "công ty", "zh": "公司" },
+      { "vi": "nhân viên", "zh": "员工" },
+      { "vi": "người lao động", "zh": "劳动者" },
+      { "vi": "thời gian", "zh": "时间" },
+      { "vi": "thách thức", "zh": "挑战" },
+      { "vi": "không gian", "zh": "空间" },
+      { "vi": "kết nối internet", "zh": "网络连接" },
+      { "vi": "kế hoạch", "zh": "计划" },
+      { "vi": "cuộc sống", "zh": "生活" },
+      { "vi": "đồng nghiệp", "zh": "同事" },
+      { "vi": "xu hướng", "zh": "趋势" },
+      { "vi": "tương lai", "zh": "未来" },
+      { "vi": "cách làm việc", "zh": "工作方式" },
+      { "vi": "bản thân", "zh": "自己" }
+    ]
+  },
+  {
+    "id": "b1-tet-memory",
+    "level": "B1",
+    "topic": "文化",
+    "title": "Tết trong ký ức",
+    "titleZh": "记忆里的春节",
+    "summary": "包粽子、压岁钱、河边的烟花：一个离家的人写给春节的回忆。",
+    "minutes": 6,
+    "cover": { "emoji": "🏮", "from": "#E8B04B", "to": "#B5452B" },
+    "sentences": [
+      {
+        "vi": "Tết là dịp lễ quan trọng nhất trong năm của người Việt.",
+        "zh": "春节是越南人一年中最重要的节日。",
+        "phrases": [
+          { "vi": "dịp lễ", "zh": "节日" },
+          { "vi": "quan trọng nhất", "zh": "最重要的" },
+          { "vi": "người Việt", "zh": "越南人" }
+        ]
+      },
+      {
+        "vi": "Khi tôi còn nhỏ, cứ gần đến Tết là cả nhà lại bận rộn.",
+        "zh": "我小的时候，每到快过年，全家就会忙碌起来。",
+        "phrases": [
+          { "vi": "còn nhỏ", "zh": "还小的时候" },
+          { "vi": "gần đến", "zh": "临近" },
+          { "vi": "bận rộn", "zh": "忙碌" }
+        ]
+      },
+      {
+        "vi": "Mẹ tôi gói bánh chưng, còn bố tôi dọn dẹp nhà cửa.",
+        "zh": "妈妈包粽子，爸爸打扫房子。",
+        "phrases": [
+          { "vi": "gói bánh chưng", "zh": "包粽子" },
+          { "vi": "dọn dẹp", "zh": "打扫" },
+          { "vi": "nhà cửa", "zh": "房屋" }
+        ]
+      },
+      {
+        "vi": "Chị em tôi được mua quần áo mới và nhận tiền lì xì.",
+        "zh": "我们姐妹能买新衣服，还能收到压岁钱。",
+        "phrases": [
+          { "vi": "chị em", "zh": "姐妹" },
+          { "vi": "quần áo mới", "zh": "新衣服" },
+          { "vi": "tiền lì xì", "zh": "压岁钱" }
+        ]
+      },
+      {
+        "vi": "Đêm giao thừa, chúng tôi cùng xem pháo hoa bên bờ sông.",
+        "zh": "除夕夜，我们一起在河边看烟花。",
+        "phrases": [
+          { "vi": "đêm giao thừa", "zh": "除夕夜" },
+          { "vi": "pháo hoa", "zh": "烟花" },
+          { "vi": "bờ sông", "zh": "河边" }
+        ]
+      },
+      {
+        "vi": "Sáng mùng một, cả gia đình đi chúc Tết họ hàng.",
+        "zh": "大年初一早上，全家去给亲戚拜年。",
+        "phrases": [
+          { "vi": "mùng một", "zh": "初一" },
+          { "vi": "chúc Tết", "zh": "拜年" },
+          { "vi": "họ hàng", "zh": "亲戚" }
+        ]
+      },
+      {
+        "vi": "Những món ăn truyền thống như bánh chưng, giò chả luôn có trên bàn.",
+        "zh": "像粽子、肉卷这样的传统食物总会出现在桌上。",
+        "phrases": [
+          { "vi": "món ăn truyền thống", "zh": "传统食物" },
+          { "vi": "giò chả", "zh": "越南肉卷" },
+          { "vi": "trên bàn", "zh": "桌上" }
+        ]
+      },
+      {
+        "vi": "Người lớn thường hỏi thăm sức khỏe và công việc của nhau.",
+        "zh": "长辈们常常互相问候健康和工作。",
+        "phrases": [
+          { "vi": "người lớn", "zh": "长辈；大人" },
+          { "vi": "hỏi thăm", "zh": "问候" },
+          { "vi": "sức khỏe", "zh": "健康" },
+          { "vi": "của nhau", "zh": "彼此的" }
+        ]
+      },
+      {
+        "vi": "Bây giờ tôi sống xa nhà, nên rất nhớ không khí Tết ở quê.",
+        "zh": "现在我离家很远，所以很想念家乡过年的气氛。",
+        "phrases": [
+          { "vi": "xa nhà", "zh": "离家远" },
+          { "vi": "không khí Tết", "zh": "过年的气氛" },
+          { "vi": "ở quê", "zh": "在家乡" }
+        ]
+      },
+      {
+        "vi": "Với tôi, Tết không chỉ là ngày lễ, mà còn là thời gian để trở về bên gia đình.",
+        "zh": "对我来说，春节不只是节日，还是回到家人身边的时间。",
+        "phrases": [
+          { "vi": "không chỉ", "zh": "不仅" },
+          { "vi": "mà còn", "zh": "而且" },
+          { "vi": "trở về", "zh": "回到" },
+          { "vi": "bên gia đình", "zh": "家人身边" }
+        ]
+      }
+    ],
+    "nouns": [
+      { "vi": "Tết", "zh": "春节" },
+      { "vi": "dịp lễ", "zh": "节日" },
+      { "vi": "năm", "zh": "年" },
+      { "vi": "người Việt", "zh": "越南人" },
+      { "vi": "nhà cửa", "zh": "房屋" },
+      { "vi": "quần áo", "zh": "衣服" },
+      { "vi": "tiền lì xì", "zh": "压岁钱" },
+      { "vi": "đêm giao thừa", "zh": "除夕夜" },
+      { "vi": "pháo hoa", "zh": "烟花" },
+      { "vi": "bờ sông", "zh": "河边" },
+      { "vi": "mùng một", "zh": "初一" },
+      { "vi": "họ hàng", "zh": "亲戚" },
+      { "vi": "món ăn", "zh": "菜肴" },
+      { "vi": "bánh chưng", "zh": "越南方形粽子" },
+      { "vi": "giò chả", "zh": "越南肉卷" },
+      { "vi": "sức khỏe", "zh": "健康" },
+      { "vi": "công việc", "zh": "工作" },
+      { "vi": "quê", "zh": "家乡" }
+    ]
+  },
+  {
+    "id": "b2-coffee-culture",
+    "level": "B2",
+    "topic": "文化",
+    "title": "Vì sao người Việt thích cà phê?",
+    "titleZh": "越南人为什么爱咖啡？",
+    "summary": "滴漏壶、冰与热、街边咖啡馆：咖啡如何成为越南人的日常与文化。",
+    "minutes": 7,
+    "cover": { "emoji": "☕", "from": "#C9A27A", "to": "#6B4226" },
+    "sentences": [
+      {
+        "vi": "Cà phê từ lâu đã trở thành một phần quen thuộc trong đời sống của người Việt.",
+        "zh": "咖啡早已成为越南人生活中熟悉的一部分。",
+        "phrases": [
+          { "vi": "từ lâu", "zh": "很久以来" },
+          { "vi": "trở thành", "zh": "成为" },
+          { "vi": "một phần", "zh": "一部分" },
+          { "vi": "quen thuộc", "zh": "熟悉" },
+          { "vi": "đời sống", "zh": "生活" }
+        ]
+      },
+      {
+        "vi": "Không giống như nhiều nơi khác, cà phê Việt Nam thường được pha bằng phin.",
+        "zh": "与许多其他地方不同，越南咖啡通常用滴漏壶冲泡。",
+        "phrases": [
+          { "vi": "không giống như", "zh": "与……不同" },
+          { "vi": "nhiều nơi khác", "zh": "许多其他地方" },
+          { "vi": "được pha", "zh": "被冲泡" },
+          { "vi": "bằng phin", "zh": "用滴漏壶" }
+        ]
+      },
+      {
+        "vi": "Cách pha này cho ra một ly cà phê đậm đặc và có vị rất riêng.",
+        "zh": "这种冲泡方法能做出浓郁、风味独特的咖啡。",
+        "phrases": [
+          { "vi": "cách pha", "zh": "冲泡方法" },
+          { "vi": "cho ra", "zh": "做出；产出" },
+          { "vi": "đậm đặc", "zh": "浓郁" },
+          { "vi": "có vị rất riêng", "zh": "风味很独特" }
+        ]
+      },
+      {
+        "vi": "Ở miền Nam, người ta thường uống cà phê sữa đá để giải nhiệt.",
+        "zh": "在南方，人们常喝冰牛奶咖啡来消暑。",
+        "phrases": [
+          { "vi": "miền Nam", "zh": "南方" },
+          { "vi": "người ta", "zh": "人们" },
+          { "vi": "giải nhiệt", "zh": "消暑" }
+        ]
+      },
+      {
+        "vi": "Ở miền Bắc, cà phê nóng lại phù hợp với tiết trời se lạnh.",
+        "zh": "在北方，热咖啡则适合微冷的天气。",
+        "phrases": [
+          { "vi": "miền Bắc", "zh": "北方" },
+          { "vi": "phù hợp với", "zh": "适合" },
+          { "vi": "tiết trời", "zh": "天气" }
+        ]
+      },
+      {
+        "vi": "Quán cà phê không chỉ là nơi uống nước, mà còn là không gian để gặp gỡ và trò chuyện.",
+        "zh": "咖啡馆不只是喝东西的地方，也是见面聊天的空间。",
+        "phrases": [
+          { "vi": "không chỉ", "zh": "不仅" },
+          { "vi": "mà còn", "zh": "而且" },
+          { "vi": "uống nước", "zh": "喝东西" },
+          { "vi": "gặp gỡ", "zh": "见面" },
+          { "vi": "trò chuyện", "zh": "聊天" }
+        ]
+      },
+      {
+        "vi": "Nhiều người bắt đầu ngày mới bằng một ly cà phê và một tờ báo.",
+        "zh": "很多人用一杯咖啡和一份报纸开始新的一天。",
+        "phrases": [
+          { "vi": "bắt đầu", "zh": "开始" },
+          { "vi": "ngày mới", "zh": "新的一天" },
+          { "vi": "tờ báo", "zh": "报纸" }
+        ]
+      },
+      {
+        "vi": "Ngày nay, cà phê còn trở thành một ngành kinh tế quan trọng của Việt Nam.",
+        "zh": "如今，咖啡还成为越南重要的经济产业。",
+        "phrases": [
+          { "vi": "ngày nay", "zh": "如今" },
+          { "vi": "ngành kinh tế", "zh": "经济产业" }
+        ]
+      },
+      {
+        "vi": "Việt Nam là một trong những nước xuất khẩu cà phê lớn nhất thế giới.",
+        "zh": "越南是世界上最大的咖啡出口国之一。",
+        "phrases": [
+          { "vi": "một trong những", "zh": "……之一" },
+          { "vi": "xuất khẩu", "zh": "出口" },
+          { "vi": "lớn nhất", "zh": "最大的" },
+          { "vi": "thế giới", "zh": "世界" }
+        ]
+      },
+      {
+        "vi": "Có thể nói, cà phê đã gắn bó với con người và văn hóa Việt Nam từ rất lâu.",
+        "zh": "可以说，咖啡很久以来就与越南人和越南文化紧密相连。",
+        "phrases": [
+          { "vi": "có thể nói", "zh": "可以说" },
+          { "vi": "gắn bó", "zh": "紧密相连" },
+          { "vi": "con người", "zh": "人" },
+          { "vi": "văn hóa", "zh": "文化" }
+        ]
+      }
+    ],
+    "nouns": [
+      { "vi": "cà phê", "zh": "咖啡" },
+      { "vi": "phần", "zh": "部分" },
+      { "vi": "đời sống", "zh": "生活" },
+      { "vi": "người Việt", "zh": "越南人" },
+      { "vi": "nơi", "zh": "地方" },
+      { "vi": "phin", "zh": "越南滴漏壶" },
+      { "vi": "cách pha", "zh": "冲泡方法" },
+      { "vi": "vị", "zh": "味道" },
+      { "vi": "miền Nam", "zh": "南方" },
+      { "vi": "miền Bắc", "zh": "北方" },
+      { "vi": "tiết trời", "zh": "天气" },
+      { "vi": "quán cà phê", "zh": "咖啡馆" },
+      { "vi": "không gian", "zh": "空间" },
+      { "vi": "ngày mới", "zh": "新的一天" },
+      { "vi": "tờ báo", "zh": "报纸" },
+      { "vi": "ngành kinh tế", "zh": "经济产业" },
+      { "vi": "nước", "zh": "国家；水" },
+      { "vi": "thế giới", "zh": "世界" },
+      { "vi": "con người", "zh": "人" },
+      { "vi": "văn hóa", "zh": "文化" }
+    ]
+  },
+  {
+    "id": "b2-mekong-delta",
+    "level": "B2",
+    "topic": "环境",
+    "title": "Đồng bằng sông Cửu Long trước biến đổi khí hậu",
+    "titleZh": "气候变化下的湄公河三角洲",
+    "summary": "海水入侵、干旱与转型：越南的“粮仓”正在寻找新的出路。",
+    "minutes": 7,
+    "cover": { "emoji": "🌾", "from": "#A8C686", "to": "#3F6B4A" },
+    "sentences": [
+      {
+        "vi": "Đồng bằng sông Cửu Long là vùng đất rộng lớn ở phía nam Việt Nam.",
+        "zh": "湄公河三角洲是越南南部一片广阔的土地。",
+        "phrases": [
+          { "vi": "đồng bằng sông Cửu Long", "zh": "湄公河三角洲" },
+          { "vi": "vùng đất", "zh": "土地" },
+          { "vi": "rộng lớn", "zh": "广阔" },
+          { "vi": "phía nam", "zh": "南部" }
+        ]
+      },
+      {
+        "vi": "Nơi đây được biết đến là vựa lúa lớn nhất của cả nước.",
+        "zh": "这里被称为全国最大的粮仓。",
+        "phrases": [
+          { "vi": "nơi đây", "zh": "这里" },
+          { "vi": "được biết đến", "zh": "被称为；以……闻名" },
+          { "vi": "vựa lúa", "zh": "粮仓；稻米产区" },
+          { "vi": "cả nước", "zh": "全国" }
+        ]
+      },
+      {
+        "vi": "Tuy nhiên, biến đổi khí hậu đang đe dọa cuộc sống của hàng triệu người dân.",
+        "zh": "然而，气候变化正威胁着数百万人的生活。",
+        "phrases": [
+          { "vi": "tuy nhiên", "zh": "然而" },
+          { "vi": "biến đổi khí hậu", "zh": "气候变化" },
+          { "vi": "đe dọa", "zh": "威胁" },
+          { "vi": "hàng triệu", "zh": "数百万" },
+          { "vi": "người dân", "zh": "民众" }
+        ]
+      },
+      {
+        "vi": "Nước biển dâng cao làm nhiều diện tích đất bị nhiễm mặn.",
+        "zh": "海水上涨使许多土地盐碱化。",
+        "phrases": [
+          { "vi": "nước biển dâng cao", "zh": "海水上涨" },
+          { "vi": "diện tích đất", "zh": "土地面积" },
+          { "vi": "nhiễm mặn", "zh": "盐碱化" }
+        ]
+      },
+      {
+        "vi": "Hạn hán kéo dài khiến cây trồng thiếu nước và sản lượng giảm.",
+        "zh": "长期干旱使农作物缺水，产量下降。",
+        "phrases": [
+          { "vi": "hạn hán", "zh": "干旱" },
+          { "vi": "kéo dài", "zh": "持续" },
+          { "vi": "cây trồng", "zh": "农作物" },
+          { "vi": "sản lượng", "zh": "产量" }
+        ]
+      },
+      {
+        "vi": "Chính quyền địa phương đang tìm cách thích ứng với tình hình mới.",
+        "zh": "地方政府正在寻找适应新形势的办法。",
+        "phrases": [
+          { "vi": "chính quyền địa phương", "zh": "地方政府" },
+          { "vi": "tìm cách", "zh": "寻找办法" },
+          { "vi": "thích ứng", "zh": "适应" },
+          { "vi": "tình hình", "zh": "形势" }
+        ]
+      },
+      {
+        "vi": "Nông dân được hướng dẫn chuyển sang nuôi tôm hoặc trồng cây chịu mặn.",
+        "zh": "农民被引导转向养虾或种植耐盐作物。",
+        "phrases": [
+          { "vi": "nông dân", "zh": "农民" },
+          { "vi": "hướng dẫn", "zh": "指导" },
+          { "vi": "chuyển sang", "zh": "转向" },
+          { "vi": "nuôi tôm", "zh": "养虾" },
+          { "vi": "cây chịu mặn", "zh": "耐盐作物" }
+        ]
+      },
+      {
+        "vi": "Bên cạnh đó, nhiều dự án bảo vệ rừng ngập mặn cũng đang được triển khai.",
+        "zh": "除此之外，许多保护红树林的项目也正在实施。",
+        "phrases": [
+          { "vi": "bên cạnh đó", "zh": "除此之外" },
+          { "vi": "dự án", "zh": "项目" },
+          { "vi": "bảo vệ", "zh": "保护" },
+          { "vi": "rừng ngập mặn", "zh": "红树林" },
+          { "vi": "triển khai", "zh": "实施；开展" }
+        ]
+      },
+      {
+        "vi": "Những thay đổi này cần thời gian và sự hợp tác của nhiều bên.",
+        "zh": "这些变化需要时间和多方的合作。",
+        "phrases": [
+          { "vi": "thay đổi", "zh": "变化" },
+          { "vi": "sự hợp tác", "zh": "合作" },
+          { "vi": "nhiều bên", "zh": "多方" }
+        ]
+      },
+      {
+        "vi": "Bảo vệ đồng bằng không chỉ là việc của riêng ai, mà là trách nhiệm của tất cả chúng ta.",
+        "zh": "保护三角洲不只是某个人的事，而是我们所有人的责任。",
+        "phrases": [
+          { "vi": "bảo vệ", "zh": "保护" },
+          { "vi": "việc của riêng ai", "zh": "某个人的事" },
+          { "vi": "trách nhiệm", "zh": "责任" },
+          { "vi": "tất cả chúng ta", "zh": "我们所有人" }
+        ]
+      }
+    ],
+    "nouns": [
+      { "vi": "đồng bằng sông Cửu Long", "zh": "湄公河三角洲" },
+      { "vi": "vùng đất", "zh": "土地" },
+      { "vi": "phía nam", "zh": "南部" },
+      { "vi": "vựa lúa", "zh": "粮仓；稻米产区" },
+      { "vi": "biến đổi khí hậu", "zh": "气候变化" },
+      { "vi": "cuộc sống", "zh": "生活" },
+      { "vi": "người dân", "zh": "民众" },
+      { "vi": "nước biển", "zh": "海水" },
+      { "vi": "diện tích", "zh": "面积" },
+      { "vi": "đất", "zh": "土地" },
+      { "vi": "hạn hán", "zh": "干旱" },
+      { "vi": "cây trồng", "zh": "农作物" },
+      { "vi": "sản lượng", "zh": "产量" },
+      { "vi": "chính quyền địa phương", "zh": "地方政府" },
+      { "vi": "tình hình", "zh": "形势" },
+      { "vi": "nông dân", "zh": "农民" },
+      { "vi": "tôm", "zh": "虾" },
+      { "vi": "dự án", "zh": "项目" },
+      { "vi": "rừng ngập mặn", "zh": "红树林" },
+      { "vi": "sự hợp tác", "zh": "合作" },
+      { "vi": "trách nhiệm", "zh": "责任" }
+    ]
+  }
+]

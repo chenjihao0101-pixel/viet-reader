@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="越读 Việt Đọc">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D45A38"/>
+      <stop offset="1" stop-color="#9C3520"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFDF7"/>
+      <stop offset="1" stop-color="#F3E4D2"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <circle cx="410" cy="100" r="120" fill="#ffffff" opacity="0.06"/>
+  <circle cx="90" cy="430" r="150" fill="#ffffff" opacity="0.05"/>
+  <path d="M120 145c0-14 11-25 25-25h103c22 0 40 18 40 40v220c-12-14-30-22-49-22H145c-14 0-25-11-25-25V145z" fill="url(#page)"/>
+  <path d="M392 145c0-14-11-25-25-25H264c-22 0-40 18-40 40v220c12-14 30-22 49-22h94c14 0 25-11 25-25V145z" fill="#F8EDDC" opacity="0.92"/>
+  <path d="M256 160v198" stroke="#D9C8B2" stroke-width="6" stroke-linecap="round"/>
+  <text x="256" y="335" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="190" font-weight="700" fill="#B8452B">Đ</text>
+</svg>

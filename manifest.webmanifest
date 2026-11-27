@@ -1,0 +1,32 @@
+{
+  "name": "越读 · Việt Đọc",
+  "short_name": "越读",
+  "description": "用分级故事学越南语：点词、点短语、整篇翻译，全文与单词都能听。",
+  "lang": "zh-CN",
+  "start_url": "./index.html#/library",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F6F1E8",
+  "theme_color": "#C4472B",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
