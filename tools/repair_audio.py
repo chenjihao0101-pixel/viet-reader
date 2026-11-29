@@ -29,9 +29,6 @@ MANIFEST = json.loads(manifest_text[manifest_text.index("=") + 1 : manifest_text
 
 TEXT_BY_PATH = {}
 for art in ARTICLES:
-    article_path = MANIFEST.get("articles", {}).get(art["id"])
-    if article_path:
-        TEXT_BY_PATH[article_path] = " ".join(s["vi"] for s in art["sentences"])
     for i, sent in enumerate(art["sentences"]):
         path = MANIFEST["sentences"][f"{art['id']}/{i:02d}"]
         TEXT_BY_PATH[path] = sent["vi"]
@@ -62,6 +59,7 @@ def google_tts(text, path):
 
 async def synth_edge(text, path, voice, rate, sem):
     async with sem:
+        path.parent.mkdir(parents=True, exist_ok=True)
         tts = edge_tts.Communicate(text, voice, rate=rate)
         await tts.save(str(path))
         if path.exists() and path.stat().st_size > 800:
@@ -69,15 +67,20 @@ async def synth_edge(text, path, voice, rate, sem):
         raise RuntimeError("empty")
 
 
-async def repair_one(text, path, sem, delay):
+async def repair_one(text, path, sem, delay, google_first=False):
     await asyncio.sleep(delay)
+    if google_first:
+        try:
+            google_tts(text, path)
+            return "google"
+        except Exception as exc:  # noqa: BLE001
+            print(f"  google failed {path.name}: {exc}", flush=True)
     for voice in ("vi-VN-NamMinhNeural", "vi-VN-NamMinhNeural", "vi-VN-HoaiMyNeural"):
         for attempt in range(2):
             try:
                 if await synth_edge(text, path, voice, "-6%", sem):
                     return "edge"
             except Exception as exc:  # noqa: BLE001
-                last = exc
                 await asyncio.sleep(1.5 + attempt)
                 print(f"  retry {path.name} {voice.split('-')[-1]}: {exc}", flush=True)
     try:
@@ -88,7 +91,7 @@ async def repair_one(text, path, sem, delay):
         return "fail"
 
 
-async def run(limit, concurrency):
+async def run(limit, concurrency, google_first=False):
     missing = []
     for path in sorted(set(TEXT_BY_PATH)):
         full = ROOT / path
@@ -96,11 +99,14 @@ async def run(limit, concurrency):
             missing.append((TEXT_BY_PATH[path], full))
     if limit:
         missing = missing[:limit]
-    print(f"missing={len(missing)} concurrency={concurrency}", flush=True)
+    print(f"missing={len(missing)} concurrency={concurrency} google_first={google_first}", flush=True)
     sem = asyncio.Semaphore(concurrency)
     counts = {"edge": 0, "google": 0, "fail": 0}
     started = time.time()
-    tasks = [repair_one(text, path, sem, i * 0.15) for i, (text, path) in enumerate(missing)]
+    tasks = [
+        repair_one(text, path, sem, i * 0.05, google_first)
+        for i, (text, path) in enumerate(missing)
+    ]
     for i, coro in enumerate(asyncio.as_completed(tasks), 1):
         counts[await coro] += 1
         if i % 5 == 0 or i == len(tasks):
@@ -112,7 +118,8 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--limit", type=int, default=0)
     parser.add_argument("--concurrency", type=int, default=2)
+    parser.add_argument("--google", action="store_true", help="use Google TTS first (new articles)")
     args = parser.parse_args()
-    counts = asyncio.run(run(args.limit, args.concurrency))
+    counts = asyncio.run(run(args.limit, args.concurrency, args.google))
     print(counts)
     sys.exit(1 if counts["fail"] else 0)

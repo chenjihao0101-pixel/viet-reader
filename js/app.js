@@ -961,7 +961,7 @@
           <h3>${esc(a.title)}</h3>
           <p class="card-zh">${esc(a.titleZh)}</p>
           <div class="card-foot">
-            <span>${a.sentences.length} 句 · ${a.wordCount} 词</span>
+            <span>${a.sentences.length} 句 · 约 ${a.syllableCount} 词</span>
             <span class="go">${status} →</span>
           </div>
           <div class="progress-track"><i style="width:${pct}%"></i></div>
@@ -1683,7 +1683,7 @@
             <section class="panel">
               <h2>关于越读</h2>
               <p class="about-note">越读是一个「先读故事，再记单词」的越南语学习工具。文章为原创分级短文；发音由神经语音预生成，离线也能听。阅读记录与生词只保存在浏览器本机，不会上传。</p>
-              <p class="about-note">当前版本：0.2 · A1–B2 · 8 篇 · ${ARTICLES.reduce((n, a) => n + a.sentences.length, 0)} 句</p>
+              <p class="about-note">当前版本：0.3 · A1–B2 · ${ARTICLES.length} 篇 · ${ARTICLES.reduce((n, a) => n + a.sentences.length, 0)} 句</p>
             </section>
           </div>
         </div>

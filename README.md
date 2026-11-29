@@ -66,7 +66,7 @@ python -m http.server 8080
 
 ### 分级阅读
 
-- 8 篇原创短文：A1 × 2、A2 × 2、B1 × 2、B2 × 2，每篇 10 句。
+- 20 篇原创短文：A1 / A2 / B1 / B2 各 5 篇，每篇约 90–115 个越南语音节（8–12 句）。
 - 主题覆盖日常生活、家庭、旅行、城市、职场、节日、咖啡文化、气候变化。
 - 图书馆支持等级筛选、标题/主题搜索、阅读进度和「继续学习」。
 
@@ -207,13 +207,14 @@ python tools/verify_audio.py
 
 ### 音频音色
 
-默认使用 Edge 神经语音 `vi-VN-NamMinhNeural`（男声），语速 `-6%`。也可用女声：
+默认使用在线越南语音色生成。当前交付的 20 篇音频为 Google 越南语女声；`tools/generate_audio.py` 也支持 Edge 的 `vi-VN-NamMinhNeural` 男声 / `vi-VN-HoaiMyNeural` 女声：
 
 ```powershell
-python tools/generate_audio.py --voice vi-VN-HoaiMyNeural --force
+# 用 Edge 男声重新生成某一篇（示例）
+python tools/generate_audio.py --article a2-dalat-day --voice vi-VN-NamMinhNeural --force
 ```
 
-> Edge 的两个越南语音色都是标准越南语，不区分南北口音。若要 Langi 式的南部西贡口音，可替换为 Vbee 音色或真人录音，前端只需重新生成 `audio/manifest.js`。
+> 在线语音都是标准越南语，不区分南北口音。若要 Langi 式的南部西贡口音，可替换为 Vbee 音色或真人录音，前端只需重新生成 `audio/manifest.js`。
 
 ---
 
@@ -232,8 +233,8 @@ python tools/generate_audio.py --voice vi-VN-HoaiMyNeural --force
 
 ## 已知限制
 
-- Edge TTS 是标准越南语，不是专门的南部口音；音频为预生成，改文案后需重跑生成脚本。
-- 音频来自 Microsoft Edge 在线语音，仅供学习与产品演示；如需商用，请替换为有明确授权的 TTS 或真人录音。
+- 在线语音是标准越南语，不是专门的南部口音；音频为预生成，改文案后需重跑生成脚本。
+- 音频来自在线 TTS（当前为 Google 越南语女声），仅供学习与产品演示；如需商用，请替换为有明确授权的 TTS 或真人录音。
 - 分词依赖人工词典；新增文章若有词典未覆盖的词，会被拆成单音节并显示「暂无释义」。`check_content.py` 会拦住这种情况。
 - 目前是 Web/PWA，不是原生安装包；可用 Capacitor/Tauri 直接封装。
 - 没有账号与云同步；清理浏览器数据会丢失进度（可先导出）。

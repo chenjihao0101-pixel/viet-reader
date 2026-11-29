@@ -39,6 +39,7 @@ for art in ARTICLES:
         )
     a["sentences"] = sentences
     a["wordCount"] = sum(len(s["tokens"]) for s in sentences)
+    a["syllableCount"] = sum(len(s["vi"].split()) for s in sentences)
     out_articles.append(a)
 
 data = {
