@@ -1,5 +1,5 @@
 /* 越读 Việt Đọc — offline shell + runtime audio cache */
-const VERSION = "viendoc-v7";
+const VERSION = "viendoc-v8";
 const SHELL = [
   "./",
   "./index.html",

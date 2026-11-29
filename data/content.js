@@ -6535,14 +6535,8 @@ window.VI_ARTICLES = [
             "suffix": ""
           },
           {
-            "text": "trước",
-            "term": "trước",
-            "prefix": "",
-            "suffix": ""
-          },
-          {
-            "text": "khi",
-            "term": "khi",
+            "text": "trước khi",
+            "term": "trước khi",
             "prefix": "",
             "suffix": ""
           },
@@ -6563,8 +6557,14 @@ window.VI_ARTICLES = [
           {
             "vi": "tắt bếp",
             "zh": "关火",
-            "start": 6,
-            "end": 6
+            "start": 5,
+            "end": 5
+          },
+          {
+            "vi": "trước khi",
+            "zh": "在……之前",
+            "start": 4,
+            "end": 4
           }
         ]
       },
@@ -6723,7 +6723,7 @@ window.VI_ARTICLES = [
         ]
       }
     ],
-    "wordCount": 77,
+    "wordCount": 76,
     "syllableCount": 106
   },
   {
@@ -7284,20 +7284,8 @@ window.VI_ARTICLES = [
             "suffix": ""
           },
           {
-            "text": "cho",
-            "term": "cho",
-            "prefix": "",
-            "suffix": ""
-          },
-          {
-            "text": "đến",
-            "term": "đến",
-            "prefix": "",
-            "suffix": ""
-          },
-          {
-            "text": "khi",
-            "term": "khi",
+            "text": "cho đến khi",
+            "term": "cho đến khi",
             "prefix": "",
             "suffix": ""
           },
@@ -7322,10 +7310,16 @@ window.VI_ARTICLES = [
             "end": 1
           },
           {
+            "vi": "cho đến khi",
+            "zh": "直到……的时候",
+            "start": 3,
+            "end": 3
+          },
+          {
             "vi": "xuống bến",
             "zh": "下车",
-            "start": 7,
-            "end": 7
+            "start": 5,
+            "end": 5
           }
         ]
       },
@@ -7490,7 +7484,7 @@ window.VI_ARTICLES = [
         ]
       }
     ],
-    "wordCount": 82,
+    "wordCount": 80,
     "syllableCount": 113
   },
   {
@@ -13920,6 +13914,12 @@ window.VI_ARTICLES = [
             "zh": "作用",
             "start": 5,
             "end": 5
+          },
+          {
+            "vi": "tuy nhiên",
+            "zh": "然而",
+            "start": 0,
+            "end": 0
           }
         ]
       },
@@ -14172,6 +14172,12 @@ window.VI_ARTICLES = [
             "zh": "辅助工具",
             "start": 4,
             "end": 4
+          },
+          {
+            "vi": "vì vậy",
+            "zh": "因此",
+            "start": 0,
+            "end": 0
           }
         ]
       }
@@ -18830,5 +18836,13 @@ window.VI_LEXICON = {
   "trẻ": {
     "pos": "形容词",
     "zh": "年轻"
+  },
+  "cho đến khi": {
+    "pos": "连词",
+    "zh": "直到……的时候"
+  },
+  "trước khi": {
+    "pos": "连词",
+    "zh": "在……之前"
   }
 };

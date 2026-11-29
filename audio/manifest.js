@@ -1034,7 +1034,9 @@ window.VI_AUDIO = {
     "thế hệ sau": "audio/terms/the-he-sau-4c39caa6.mp3",
     "thế kỷ": "audio/terms/the-ky-6d249c4f.mp3",
     "du lịch": "audio/terms/du-lich-859a44b5.mp3",
-    "thế hệ": "audio/terms/the-he-fc94c9dd.mp3"
+    "thế hệ": "audio/terms/the-he-fc94c9dd.mp3",
+    "cho đến khi": "audio/terms/cho-den-khi-76019828.mp3",
+    "trước khi": "audio/terms/truoc-khi-998cb305.mp3"
   },
   "articleTimings": {
     "a1-saigon-morning": {
