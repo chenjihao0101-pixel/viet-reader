@@ -2,7 +2,7 @@
 window.VI_AUDIO = {
   "voice": "Google TTS (vi-VN)",
   "rate": "-6%",
-  "generatedAt": "2026-11-29T04:11:02Z",
+  "generatedAt": "2026-11-29T15:23:10Z",
   "sentences": {
     "a1-saigon-morning/00": "audio/sentences/a1-saigon-morning/00.mp3",
     "a1-saigon-morning/01": "audio/sentences/a1-saigon-morning/01.mp3",
@@ -58,6 +58,39 @@ window.VI_AUDIO = {
     "a1-my-cat/08": "audio/sentences/a1-my-cat/08.mp3",
     "a1-my-cat/09": "audio/sentences/a1-my-cat/09.mp3",
     "a1-my-cat/10": "audio/sentences/a1-my-cat/10.mp3",
+    "a1-first-day-work/00": "audio/sentences/a1-first-day-work/00.mp3",
+    "a1-first-day-work/01": "audio/sentences/a1-first-day-work/01.mp3",
+    "a1-first-day-work/02": "audio/sentences/a1-first-day-work/02.mp3",
+    "a1-first-day-work/03": "audio/sentences/a1-first-day-work/03.mp3",
+    "a1-first-day-work/04": "audio/sentences/a1-first-day-work/04.mp3",
+    "a1-first-day-work/05": "audio/sentences/a1-first-day-work/05.mp3",
+    "a1-first-day-work/06": "audio/sentences/a1-first-day-work/06.mp3",
+    "a1-first-day-work/07": "audio/sentences/a1-first-day-work/07.mp3",
+    "a1-first-day-work/08": "audio/sentences/a1-first-day-work/08.mp3",
+    "a1-first-day-work/09": "audio/sentences/a1-first-day-work/09.mp3",
+    "a1-first-day-work/10": "audio/sentences/a1-first-day-work/10.mp3",
+    "a1-weekend-supermarket/00": "audio/sentences/a1-weekend-supermarket/00.mp3",
+    "a1-weekend-supermarket/01": "audio/sentences/a1-weekend-supermarket/01.mp3",
+    "a1-weekend-supermarket/02": "audio/sentences/a1-weekend-supermarket/02.mp3",
+    "a1-weekend-supermarket/03": "audio/sentences/a1-weekend-supermarket/03.mp3",
+    "a1-weekend-supermarket/04": "audio/sentences/a1-weekend-supermarket/04.mp3",
+    "a1-weekend-supermarket/05": "audio/sentences/a1-weekend-supermarket/05.mp3",
+    "a1-weekend-supermarket/06": "audio/sentences/a1-weekend-supermarket/06.mp3",
+    "a1-weekend-supermarket/07": "audio/sentences/a1-weekend-supermarket/07.mp3",
+    "a1-weekend-supermarket/08": "audio/sentences/a1-weekend-supermarket/08.mp3",
+    "a1-weekend-supermarket/09": "audio/sentences/a1-weekend-supermarket/09.mp3",
+    "a1-weekend-supermarket/10": "audio/sentences/a1-weekend-supermarket/10.mp3",
+    "a1-ordering-food/00": "audio/sentences/a1-ordering-food/00.mp3",
+    "a1-ordering-food/01": "audio/sentences/a1-ordering-food/01.mp3",
+    "a1-ordering-food/02": "audio/sentences/a1-ordering-food/02.mp3",
+    "a1-ordering-food/03": "audio/sentences/a1-ordering-food/03.mp3",
+    "a1-ordering-food/04": "audio/sentences/a1-ordering-food/04.mp3",
+    "a1-ordering-food/05": "audio/sentences/a1-ordering-food/05.mp3",
+    "a1-ordering-food/06": "audio/sentences/a1-ordering-food/06.mp3",
+    "a1-ordering-food/07": "audio/sentences/a1-ordering-food/07.mp3",
+    "a1-ordering-food/08": "audio/sentences/a1-ordering-food/08.mp3",
+    "a1-ordering-food/09": "audio/sentences/a1-ordering-food/09.mp3",
+    "a1-ordering-food/10": "audio/sentences/a1-ordering-food/10.mp3",
     "a2-dalat-day/00": "audio/sentences/a2-dalat-day/00.mp3",
     "a2-dalat-day/01": "audio/sentences/a2-dalat-day/01.mp3",
     "a2-dalat-day/02": "audio/sentences/a2-dalat-day/02.mp3",
@@ -107,6 +140,39 @@ window.VI_AUDIO = {
     "a2-bus-number-five/07": "audio/sentences/a2-bus-number-five/07.mp3",
     "a2-bus-number-five/08": "audio/sentences/a2-bus-number-five/08.mp3",
     "a2-bus-number-five/09": "audio/sentences/a2-bus-number-five/09.mp3",
+    "a2-part-time-job/00": "audio/sentences/a2-part-time-job/00.mp3",
+    "a2-part-time-job/01": "audio/sentences/a2-part-time-job/01.mp3",
+    "a2-part-time-job/02": "audio/sentences/a2-part-time-job/02.mp3",
+    "a2-part-time-job/03": "audio/sentences/a2-part-time-job/03.mp3",
+    "a2-part-time-job/04": "audio/sentences/a2-part-time-job/04.mp3",
+    "a2-part-time-job/05": "audio/sentences/a2-part-time-job/05.mp3",
+    "a2-part-time-job/06": "audio/sentences/a2-part-time-job/06.mp3",
+    "a2-part-time-job/07": "audio/sentences/a2-part-time-job/07.mp3",
+    "a2-part-time-job/08": "audio/sentences/a2-part-time-job/08.mp3",
+    "a2-part-time-job/09": "audio/sentences/a2-part-time-job/09.mp3",
+    "a2-weekly-meeting/00": "audio/sentences/a2-weekly-meeting/00.mp3",
+    "a2-weekly-meeting/01": "audio/sentences/a2-weekly-meeting/01.mp3",
+    "a2-weekly-meeting/02": "audio/sentences/a2-weekly-meeting/02.mp3",
+    "a2-weekly-meeting/03": "audio/sentences/a2-weekly-meeting/03.mp3",
+    "a2-weekly-meeting/04": "audio/sentences/a2-weekly-meeting/04.mp3",
+    "a2-weekly-meeting/05": "audio/sentences/a2-weekly-meeting/05.mp3",
+    "a2-weekly-meeting/06": "audio/sentences/a2-weekly-meeting/06.mp3",
+    "a2-weekly-meeting/07": "audio/sentences/a2-weekly-meeting/07.mp3",
+    "a2-weekly-meeting/08": "audio/sentences/a2-weekly-meeting/08.mp3",
+    "a2-weekly-meeting/09": "audio/sentences/a2-weekly-meeting/09.mp3",
+    "a2-weekly-meeting/10": "audio/sentences/a2-weekly-meeting/10.mp3",
+    "a2-moving-apartment/00": "audio/sentences/a2-moving-apartment/00.mp3",
+    "a2-moving-apartment/01": "audio/sentences/a2-moving-apartment/01.mp3",
+    "a2-moving-apartment/02": "audio/sentences/a2-moving-apartment/02.mp3",
+    "a2-moving-apartment/03": "audio/sentences/a2-moving-apartment/03.mp3",
+    "a2-moving-apartment/04": "audio/sentences/a2-moving-apartment/04.mp3",
+    "a2-moving-apartment/05": "audio/sentences/a2-moving-apartment/05.mp3",
+    "a2-moving-apartment/06": "audio/sentences/a2-moving-apartment/06.mp3",
+    "a2-moving-apartment/07": "audio/sentences/a2-moving-apartment/07.mp3",
+    "a2-moving-apartment/08": "audio/sentences/a2-moving-apartment/08.mp3",
+    "a2-moving-apartment/09": "audio/sentences/a2-moving-apartment/09.mp3",
+    "a2-moving-apartment/10": "audio/sentences/a2-moving-apartment/10.mp3",
+    "a2-moving-apartment/11": "audio/sentences/a2-moving-apartment/11.mp3",
     "b1-remote-work/00": "audio/sentences/b1-remote-work/00.mp3",
     "b1-remote-work/01": "audio/sentences/b1-remote-work/01.mp3",
     "b1-remote-work/02": "audio/sentences/b1-remote-work/02.mp3",
@@ -198,11 +264,17 @@ window.VI_AUDIO = {
     "a1-market-near-home": "audio/articles/a1-market-near-home.mp3",
     "a1-park-afternoon": "audio/articles/a1-park-afternoon.mp3",
     "a1-my-cat": "audio/articles/a1-my-cat.mp3",
+    "a1-first-day-work": "audio/articles/a1-first-day-work.mp3",
+    "a1-weekend-supermarket": "audio/articles/a1-weekend-supermarket.mp3",
+    "a1-ordering-food": "audio/articles/a1-ordering-food.mp3",
     "a2-dalat-day": "audio/articles/a2-dalat-day.mp3",
     "a2-ben-thanh-market": "audio/articles/a2-ben-thanh-market.mp3",
     "a2-rainy-hue": "audio/articles/a2-rainy-hue.mp3",
     "a2-cooking-with-mom": "audio/articles/a2-cooking-with-mom.mp3",
     "a2-bus-number-five": "audio/articles/a2-bus-number-five.mp3",
+    "a2-part-time-job": "audio/articles/a2-part-time-job.mp3",
+    "a2-weekly-meeting": "audio/articles/a2-weekly-meeting.mp3",
+    "a2-moving-apartment": "audio/articles/a2-moving-apartment.mp3",
     "b1-remote-work": "audio/articles/b1-remote-work.mp3",
     "b1-tet-memory": "audio/articles/b1-tet-memory.mp3",
     "b1-evening-reading": "audio/articles/b1-evening-reading.mp3",
@@ -242,10 +314,8 @@ window.VI_AUDIO = {
     "một": "audio/terms/mot-c826fcda.mp3",
     "quán cà phê": "audio/terms/quan-ca-phe-692d5c1a.mp3",
     "nhỏ": "audio/terms/nho-61199b29.mp3",
-    "mở": "audio/terms/mo-6d3365df.mp3",
-    "cửa": "audio/terms/cua-98184a06.mp3",
-    "ở góc phố": "audio/terms/o-goc-pho-330d5909.mp3",
     "mở cửa": "audio/terms/mo-cua-e20c189d.mp3",
+    "ở góc phố": "audio/terms/o-goc-pho-330d5909.mp3",
     "tôi": "audio/terms/toi-0bf5ca9f.mp3",
     "ngồi": "audio/terms/ngoi-c2d2c5fc.mp3",
     "xuống": "audio/terms/xuong-8272d5a2.mp3",
@@ -311,15 +381,10 @@ window.VI_AUDIO = {
     "căn hộ": "audio/terms/can-ho-5080e906.mp3",
     "đà nẵng": "audio/terms/da-nang-93ee49dd.mp3",
     "ở đà nẵng": "audio/terms/o-da-nang-b27b4bd2.mp3",
-    "buổi": "audio/terms/buoi-a6b9914f.mp3",
-    "tối": "audio/terms/toi-b77e14c6.mp3",
+    "buổi tối": "audio/terms/buoi-toi-69d7e143.mp3",
     "cả nhà": "audio/terms/ca-nha-131e5674.mp3",
     "thường": "audio/terms/thuong-715a523e.mp3",
-    "ăn": "audio/terms/an-b89bf200.mp3",
-    "cơm": "audio/terms/com-c7cfaf4b.mp3",
-    "cùng": "audio/terms/cung-a7e76f30.mp3",
-    "nhau": "audio/terms/nhau-e3630edb.mp3",
-    "buổi tối": "audio/terms/buoi-toi-69d7e143.mp3",
+    "ăn cơm": "audio/terms/an-com-e0c48904.mp3",
     "cùng nhau": "audio/terms/cung-nhau-d9fc0ea4.mp3",
     "nấu ăn": "audio/terms/nau-an-bd731932.mp3",
     "rất ngon": "audio/terms/rat-ngon-8ca5e060.mp3",
@@ -342,6 +407,7 @@ window.VI_AUDIO = {
     "gia đình mình": "audio/terms/gia-dinh-minh-67a4cb08.mp3",
     "sáng chủ nhật": "audio/terms/sang-chu-nhat-84292dc1.mp3",
     "đi chợ": "audio/terms/di-cho-be316f17.mp3",
+    "cùng": "audio/terms/cung-a7e76f30.mp3",
     "chợ": "audio/terms/cho-338408e5.mp3",
     "gần nhà": "audio/terms/gan-nha-af0b2e5f.mp3",
     "nên": "audio/terms/nen-713dc801.mp3",
@@ -461,6 +527,105 @@ window.VI_AUDIO = {
     "bữa sáng": "audio/terms/bua-sang-0dde413f.mp3",
     "bóng": "audio/terms/bong-e4a06ac9.mp3",
     "gối": "audio/terms/goi-3a4e490c.mp3",
+    "hôm nay": "audio/terms/hom-nay-95cee3e1.mp3",
+    "ngày đầu tiên": "audio/terms/ngay-dau-tien-855d2e8e.mp3",
+    "dậy sớm": "audio/terms/day-som-e433f570.mp3",
+    "mặc": "audio/terms/mac-55d32a7c.mp3",
+    "áo sơ mi": "audio/terms/ao-so-mi-0d1385bb.mp3",
+    "công ty": "audio/terms/cong-ty-2a8dec0c.mp3",
+    "trung tâm thành phố": "audio/terms/trung-tam-thanh-pho-5170506f.mp3",
+    "đi xe buýt": "audio/terms/di-xe-buyt-f9453d30.mp3",
+    "mất": "audio/terms/mat-81e95340.mp3",
+    "ba mươi phút": "audio/terms/ba-muoi-phut-435ea463.mp3",
+    "đồng nghiệp": "audio/terms/dong-nghiep-2724b40c.mp3",
+    "chào": "audio/terms/chao-a53d1925.mp3",
+    "giới thiệu tên": "audio/terms/gioi-thieu-ten-28f48f84.mp3",
+    "quản lý": "audio/terms/quan-ly-a83b8e4c.mp3",
+    "đưa": "audio/terms/dua-eab56fc3.mp3",
+    "xem": "audio/terms/xem-b91fa55c.mp3",
+    "phòng làm việc": "audio/terms/phong-lam-viec-2dbd5d0a.mp3",
+    "chiếc": "audio/terms/chiec-e2680519.mp3",
+    "máy tính": "audio/terms/may-tinh-1ef6eb5f.mp3",
+    "cuốn sổ": "audio/terms/cuon-so-2fe41bfc.mp3",
+    "đọc tài liệu": "audio/terms/doc-tai-lieu-a533b9e3.mp3",
+    "cách": "audio/terms/cach-6ac827cf.mp3",
+    "dùng": "audio/terms/dung-97ac08e5.mp3",
+    "phần mềm": "audio/terms/phan-mem-99699a26.mp3",
+    "căng tin": "audio/terms/cang-tin-41580342.mp3",
+    "chiều đến": "audio/terms/chieu-den-d4afb610.mp3",
+    "hơi mệt": "audio/terms/hoi-met-956b6c6b.mp3",
+    "nhưng": "audio/terms/nhung-78075878.mp3",
+    "nghĩ": "audio/terms/nghi-4765160f.mp3",
+    "công việc mới": "audio/terms/cong-viec-moi-91135b5c.mp3",
+    "thú vị": "audio/terms/thu-vi-9e650719.mp3",
+    "xe buýt": "audio/terms/xe-buyt-dc3fbbb3.mp3",
+    "sổ": "audio/terms/so-5e39fc5f.mp3",
+    "tài liệu": "audio/terms/tai-lieu-c5db768e.mp3",
+    "cơm": "audio/terms/com-c7cfaf4b.mp3",
+    "công việc": "audio/terms/cong-viec-b06fc680.mp3",
+    "siêu thị": "audio/terms/sieu-thi-9dc95edd.mp3",
+    "từ": "audio/terms/tu-c826c378.mp3",
+    "tám giờ": "audio/terms/tam-gio-5f7208d2.mp3",
+    "lấy": "audio/terms/lay-b19a775d.mp3",
+    "xe đẩy": "audio/terms/xe-day-a3867d30.mp3",
+    "đi vào trong": "audio/terms/di-vao-trong-7401c5f9.mp3",
+    "chị": "audio/terms/chi-f7c69b16.mp3",
+    "gạo": "audio/terms/gao-0c251fba.mp3",
+    "dầu ăn": "audio/terms/dau-an-7c9b6e3a.mp3",
+    "trứng": "audio/terms/trung-7e4461a3.mp3",
+    "giá": "audio/terms/gia-049f4321.mp3",
+    "món": "audio/terms/mon-9900d825.mp3",
+    "rẻ hơn": "audio/terms/re-hon-00731702.mp3",
+    "tuần trước": "audio/terms/tuan-truoc-a3368f6e.mp3",
+    "xếp hàng": "audio/terms/xep-hang-2623fa36.mp3",
+    "thanh toán": "audio/terms/thanh-toan-c1208830.mp3",
+    "quầy": "audio/terms/quay-480b54f8.mp3",
+    "nhân viên": "audio/terms/nhan-vien-ee82b538.mp3",
+    "quét mã": "audio/terms/quet-ma-9634b279.mp3",
+    "hóa đơn": "audio/terms/hoa-don-139ebca7.mp3",
+    "trả": "audio/terms/tra-eb2a2082.mp3",
+    "bằng thẻ": "audio/terms/bang-the-8f66ac87.mp3",
+    "không": "audio/terms/khong-2cfeeb41.mp3",
+    "tiền mặt": "audio/terms/tien-mat-16c6e894.mp3",
+    "túi": "audio/terms/tui-41be7273.mp3",
+    "đồ": "audio/terms/do-c84e9778.mp3",
+    "vào": "audio/terms/vao-a149aa3c.mp3",
+    "tủ lạnh": "audio/terms/tu-lanh-20d6b495.mp3",
+    "thẻ": "audio/terms/the-edceb996.mp3",
+    "tối qua": "audio/terms/toi-qua-29838eb5.mp3",
+    "đi ăn": "audio/terms/di-an-ec1c049e.mp3",
+    "quán ăn": "audio/terms/quan-an-b6948616.mp3",
+    "thực đơn": "audio/terms/thuc-don-e20262c8.mp3",
+    "hỏi": "audio/terms/hoi-35ff761a.mp3",
+    "muốn uống": "audio/terms/muon-uong-dbb8bae6.mp3",
+    "gì": "audio/terms/gi-d067b67c.mp3",
+    "phở bò": "audio/terms/pho-bo-fa7a39dc.mp3",
+    "trà đá": "audio/terms/tra-da-74e2fe2a.mp3",
+    "bạn": "audio/terms/ban-e8f04322.mp3",
+    "cơm gà": "audio/terms/com-ga-5197cf23.mp3",
+    "nước cam": "audio/terms/nuoc-cam-cb170956.mp3",
+    "món ăn": "audio/terms/mon-an-b8358e17.mp3",
+    "mang ra": "audio/terms/mang-ra-f8739a7f.mp3",
+    "khoảng mười phút": "audio/terms/khoang-muoi-phut-a7faea9d.mp3",
+    "phở": "audio/terms/pho-9f2e1f3f.mp3",
+    "rất nóng": "audio/terms/rat-nong-994ee1d9.mp3",
+    "vừa ăn vừa nói chuyện": "audio/terms/vua-an-vua-noi-chuyen-6d9c4b81.mp3",
+    "về công việc": "audio/terms/ve-cong-viec-87ad0e96.mp3",
+    "ăn xong": "audio/terms/an-xong-049c9e9f.mp3",
+    "gọi thêm": "audio/terms/goi-them-835f47f6.mp3",
+    "một phần": "audio/terms/mot-phan-c49f7671.mp3",
+    "chè": "audio/terms/che-00de1ea4.mp3",
+    "cuối bữa": "audio/terms/cuoi-bua-fb53d412.mp3",
+    "chia tiền": "audio/terms/chia-tien-e619bb29.mp3",
+    "ra về": "audio/terms/ra-ve-38db3f7f.mp3",
+    "quán": "audio/terms/quan-3b7023d0.mp3",
+    "sạch": "audio/terms/sach-25e4e87f.mp3",
+    "giá cả phải chăng": "audio/terms/gia-ca-phai-chang-52661bdd.mp3",
+    "bữa tối": "audio/terms/bua-toi-b75745ea.mp3",
+    "phút": "audio/terms/phut-e5d923aa.mp3",
+    "phần": "audio/terms/phan-d2cd4ec7.mp3",
+    "tiền": "audio/terms/tien-ee22dbdd.mp3",
+    "giá cả": "audio/terms/gia-ca-29684c98.mp3",
     "đà lạt": "audio/terms/da-lat-d5a9b97e.mp3",
     "miền núi": "audio/terms/mien-nui-f77bd17e.mp3",
     "thành phố nhỏ": "audio/terms/thanh-pho-nho-944b52d5.mp3",
@@ -478,21 +643,19 @@ window.VI_AUDIO = {
     "đi dạo": "audio/terms/di-dao-153ce073.mp3",
     "se lạnh": "audio/terms/se-lanh-ce3a4e91.mp3",
     "phải": "audio/terms/phai-a9f07e94.mp3",
-    "mặc": "audio/terms/mac-55d32a7c.mp3",
     "áo khoác": "audio/terms/ao-khoac-b85266d2.mp3",
     "sau đó": "audio/terms/sau-do-bb1f2269.mp3",
     "ghé": "audio/terms/ghe-54c55a2e.mp3",
-    "quán": "audio/terms/quan-3b7023d0.mp3",
     "uống": "audio/terms/uong-3968102f.mp3",
     "cà phê nóng": "audio/terms/ca-phe-nong-77043c16.mp3",
+    "ăn": "audio/terms/an-b89bf200.mp3",
     "bánh căn": "audio/terms/banh-can-e367eade.mp3",
     "sữa đậu nành": "audio/terms/sua-dau-nanh-b5ac248e.mp3",
-    "chiều": "audio/terms/chieu-fff7b321.mp3",
     "vườn hoa": "audio/terms/vuon-hoa-d14a1c54.mp3",
     "chợ đêm": "audio/terms/cho-dem-591f0051.mp3",
-    "chiều đến": "audio/terms/chieu-den-d4afb610.mp3",
     "mứt dâu": "audio/terms/mut-dau-58a05c24.mp3",
     "trà atisô": "audio/terms/tra-atiso-fc3c7db2.mp3",
+    "tối": "audio/terms/toi-b77e14c6.mp3",
     "khách sạn": "audio/terms/khach-san-3f2b5c17.mp3",
     "nơi": "audio/terms/noi-b88d9d24.mp3",
     "lý tưởng": "audio/terms/ly-tuong-51baf98d.mp3",
@@ -502,14 +665,12 @@ window.VI_AUDIO = {
     "mệt mỏi": "audio/terms/met-moi-9ee6138d.mp3",
     "nơi lý tưởng": "audio/terms/noi-ly-tuong-ec884760.mp3",
     "chợ bến thành": "audio/terms/cho-ben-thanh-4c7d8948.mp3",
-    "trung tâm thành phố": "audio/terms/trung-tam-thanh-pho-5170506f.mp3",
     "hồ chí minh": "audio/terms/ho-chi-minh-9006ea7a.mp3",
     "nằm ở": "audio/terms/nam-o-0dbb64d0.mp3",
     "khu chợ": "audio/terms/khu-cho-c155764e.mp3",
     "lâu đời": "audio/terms/lau-doi-1bd9afcf.mp3",
     "nhất": "audio/terms/nhat-9c5d93c1.mp3",
     "một trong những": "audio/terms/mot-trong-nhung-17070df7.mp3",
-    "từ": "audio/terms/tu-c826c378.mp3",
     "muộn": "audio/terms/muon-70dc7b1f.mp3",
     "từ sáng sớm": "audio/terms/tu-sang-som-0a59aa6c.mp3",
     "tối muộn": "audio/terms/toi-muon-9f9c395a.mp3",
@@ -517,7 +678,6 @@ window.VI_AUDIO = {
     "hàng quán": "audio/terms/hang-quan-fe7425d9.mp3",
     "bên trong chợ": "audio/terms/ben-trong-cho-318f77df.mp3",
     "niềm nở": "audio/terms/niem-no-6fe6e8de.mp3",
-    "chào": "audio/terms/chao-a53d1925.mp3",
     "khách": "audio/terms/khach-56827845.mp3",
     "chào khách": "audio/terms/chao-khach-b8e37365.mp3",
     "thấy": "audio/terms/thay-83d75ab7.mp3",
@@ -526,7 +686,6 @@ window.VI_AUDIO = {
     "đồ lưu niệm": "audio/terms/do-luu-niem-8b01016f.mp3",
     "cả": "audio/terms/ca-1dfbca81.mp3",
     "đồ ăn": "audio/terms/do-an-d00220b8.mp3",
-    "chiếc": "audio/terms/chiec-e2680519.mp3",
     "nón lá": "audio/terms/non-la-a65ead38.mp3",
     "gói": "audio/terms/goi-08ffada9.mp3",
     "gói cà phê": "audio/terms/goi-ca-phe-9b3d58d9.mp3",
@@ -535,13 +694,10 @@ window.VI_AUDIO = {
     "tiếng việt": "audio/terms/tieng-viet-b49ea8c2.mp3",
     "du khách": "audio/terms/du-khach-f2937d60.mp3",
     "có thể": "audio/terms/co-the-342fb84c.mp3",
-    "trả": "audio/terms/tra-eb2a2082.mp3",
-    "giá": "audio/terms/gia-049f4321.mp3",
     "hàng": "audio/terms/hang-5f58f13c.mp3",
     "trả giá": "audio/terms/tra-gia-f6e8afd4.mp3",
     "mua hàng": "audio/terms/mua-hang-68cac130.mp3",
     "tuy": "audio/terms/tuy-20367368.mp3",
-    "nhưng": "audio/terms/nhung-78075878.mp3",
     "trung tâm": "audio/terms/trung-tam-4e2f2c7e.mp3",
     "thành phố hồ chí minh": "audio/terms/thanh-pho-ho-chi-minh-894db71c.mp3",
     "chuyến đi": "audio/terms/chuyen-di-e10740ec.mp3",
@@ -549,14 +705,12 @@ window.VI_AUDIO = {
     "bắt đầu": "audio/terms/bat-dau-f2ef9f53.mp3",
     "cơn mưa": "audio/terms/con-mua-f1bc37b1.mp3",
     "vào buổi chiều": "audio/terms/vao-buoi-chieu-3da4151d.mp3",
-    "không": "audio/terms/khong-2cfeeb41.mp3",
     "áo mưa": "audio/terms/ao-mua-f01b23fe.mp3",
     "thay vì": "audio/terms/thay-vi-481cc904.mp3",
     "đi tham quan": "audio/terms/di-tham-quan-b11747f8.mp3",
     "ven sông": "audio/terms/ven-song-d046030a.mp3",
     "chủ quán": "audio/terms/chu-quan-1ccf9b14.mp3",
     "giới thiệu": "audio/terms/gioi-thieu-4c804258.mp3",
-    "món": "audio/terms/mon-9900d825.mp3",
     "bún bò huế": "audio/terms/bun-bo-hue-9b42a584.mp3",
     "một tô": "audio/terms/mot-to-5f8a35ac.mp3",
     "bún": "audio/terms/bun-75f1e839.mp3",
@@ -574,7 +728,6 @@ window.VI_AUDIO = {
     "người dân địa phương": "audio/terms/nguoi-dan-dia-phuong-57fa35a2.mp3",
     "lịch sử": "audio/terms/lich-su-a562b24b.mp3",
     "mưa ngớt": "audio/terms/mua-ngot-2f058c7b.mp3",
-    "nghĩ": "audio/terms/nghi-4765160f.mp3",
     "rằng": "audio/terms/rang-ace85431.mp3",
     "ngày": "audio/terms/ngay-8ccdd040.mp3",
     "đáng nhớ": "audio/terms/dang-nho-1e76c7a8.mp3",
@@ -584,11 +737,9 @@ window.VI_AUDIO = {
     "chùa": "audio/terms/chua-44002a7f.mp3",
     "mỗi": "audio/terms/moi-6c17945c.mp3",
     "dạy": "audio/terms/day-b974f5b0.mp3",
-    "cách": "audio/terms/cach-6ac827cf.mp3",
     "nguyên liệu tươi": "audio/terms/nguyen-lieu-tuoi-a89bd812.mp3",
     "rửa rau": "audio/terms/rua-rau-b92fd8c6.mp3",
     "thật": "audio/terms/that-73c2944c.mp3",
-    "sạch": "audio/terms/sach-25e4e87f.mp3",
     "tuần": "audio/terms/tuan-a7831df4.mp3",
     "món thịt kho trứng": "audio/terms/mon-thit-kho-trung-e3caadeb.mp3",
     "đầu tiên": "audio/terms/dau-tien-195af794.mp3",
@@ -608,6 +759,7 @@ window.VI_AUDIO = {
     "đói": "audio/terms/doi-0592b7e0.mp3",
     "nhắc": "audio/terms/nhac-6d8511a6.mp3",
     "nêm nếm": "audio/terms/nem-nem-29435b91.mp3",
+    "trước khi": "audio/terms/truoc-khi-998cb305.mp3",
     "tắt bếp": "audio/terms/tat-bep-5d207290.mp3",
     "món ăn chín": "audio/terms/mon-an-chin-b99fb3af.mp3",
     "bày": "audio/terms/bay-a594b2ff.mp3",
@@ -618,14 +770,11 @@ window.VI_AUDIO = {
     "nói rằng": "audio/terms/noi-rang-6b4ea5af.mp3",
     "ngon hơn": "audio/terms/ngon-hon-45bef790.mp3",
     "nguyên liệu": "audio/terms/nguyen-lieu-2057336c.mp3",
-    "trứng": "audio/terms/trung-7e4461a3.mp3",
     "miếng": "audio/terms/mieng-fac6e56d.mp3",
     "bếp": "audio/terms/bep-f204698d.mp3",
-    "xe buýt": "audio/terms/xe-buyt-dc3fbbb3.mp3",
     "số": "audio/terms/so-18131842.mp3",
     "5": "audio/terms/5-ac3478d6.mp3",
     "bến xe": "audio/terms/ben-xe-ce122630.mp3",
-    "phút": "audio/terms/phut-e5d923aa.mp3",
     "chạy": "audio/terms/chay-8a7f5829.mp3",
     "qua": "audio/terms/qua-104c8fa3.mp3",
     "khu dân cư": "audio/terms/khu-dan-cu-5b6dd792.mp3",
@@ -641,19 +790,133 @@ window.VI_AUDIO = {
     "cho": "audio/terms/cho-5a6e3551.mp3",
     "bà": "audio/terms/ba-f1d8177e.mp3",
     "cảm ơn": "audio/terms/cam-on-91e8c28c.mp3",
-    "hỏi": "audio/terms/hoi-35ff761a.mp3",
     "làm việc": "audio/terms/lam-viec-b8cd9b99.mp3",
     "đâu": "audio/terms/dau-ffb7c9d0.mp3",
+    "cho đến khi": "audio/terms/cho-den-khi-76019828.mp3",
     "xuống bến": "audio/terms/xuong-ben-ac751843.mp3",
     "xuống xe": "audio/terms/xuong-xe-6a1bb7f2.mp3",
     "năm": "audio/terms/nam-9f6b33d5.mp3",
-    "công ty": "audio/terms/cong-ty-2a8dec0c.mp3",
     "hơi": "audio/terms/hoi-d7f28932.mp3",
     "chậm": "audio/terms/cham-a0bfc6f4.mp3",
     "vẫn": "audio/terms/van-464d05d4.mp3",
     "ngắm đường phố": "audio/terms/ngam-duong-pho-fee1681c.mp3",
     "ghế": "audio/terms/ghe-c387376e.mp3",
     "đường phố": "audio/terms/duong-pho-9de06c9a.mp3",
+    "hai tuần nay": "audio/terms/hai-tuan-nay-89ec595d.mp3",
+    "đang tìm": "audio/terms/dang-tim-ed4bc357.mp3",
+    "công việc làm thêm": "audio/terms/cong-viec-lam-them-3ccee451.mp3",
+    "vào buổi tối": "audio/terms/vao-buoi-toi-479d4d64.mp3",
+    "đọc": "audio/terms/doc-cc2699a2.mp3",
+    "tin tuyển dụng": "audio/terms/tin-tuyen-dung-ecc4796d.mp3",
+    "trên mạng": "audio/terms/tren-mang-7d8a7dfc.mp3",
+    "gửi hồ sơ": "audio/terms/gui-ho-so-992fddfa.mp3",
+    "cần": "audio/terms/can-6960ad0d.mp3",
+    "người phục vụ": "audio/terms/nguoi-phuc-vu-4eb88c30.mp3",
+    "gọi điện": "audio/terms/goi-dien-bdeded65.mp3",
+    "giờ làm việc": "audio/terms/gio-lam-viec-75ab5b8c.mp3",
+    "mức lương": "audio/terms/muc-luong-cad60a95.mp3",
+    "người quản lý": "audio/terms/nguoi-quan-ly-1b3f585c.mp3",
+    "hẹn": "audio/terms/hen-65ccbdb8.mp3",
+    "phỏng vấn": "audio/terms/phong-van-cee43aaa.mp3",
+    "chiều thứ ba": "audio/terms/chieu-thu-ba-0856b87d.mp3",
+    "buổi phỏng vấn": "audio/terms/buoi-phong-van-0c45d7f0.mp3",
+    "diễn ra": "audio/terms/dien-ra-07ac5c83.mp3",
+    "nhanh": "audio/terms/nhanh-942375bc.mp3",
+    "thoải mái": "audio/terms/thoai-mai-ad6a1ac1.mp3",
+    "anh": "audio/terms/anh-3099270f.mp3",
+    "ấy": "audio/terms/ay-ae8b1c2e.mp3",
+    "kinh nghiệm": "audio/terms/kinh-nghiem-d1e36f07.mp3",
+    "chưa": "audio/terms/chua-208d0414.mp3",
+    "trả lời": "audio/terms/tra-loi-e1804ffe.mp3",
+    "từng": "audio/terms/tung-b3fe75a7.mp3",
+    "cửa hàng sách": "audio/terms/cua-hang-sach-acae57ee.mp3",
+    "hai ngày sau": "audio/terms/hai-ngay-sau-2c8409b5.mp3",
+    "nhận được tin": "audio/terms/nhan-duoc-tin-bfc4cb7f.mp3",
+    "nhận": "audio/terms/nhan-852d3587.mp3",
+    "vừa học vừa kiếm thêm": "audio/terms/vua-hoc-vua-kiem-them-174bd8f5.mp3",
+    "thu nhập": "audio/terms/thu-nhap-232ca90a.mp3",
+    "mạng": "audio/terms/mang-34c3c6e2.mp3",
+    "hồ sơ": "audio/terms/ho-so-606a3069.mp3",
+    "sáng thứ hai": "audio/terms/sang-thu-hai-1054d007.mp3",
+    "nhóm": "audio/terms/nhom-77c7dc3b.mp3",
+    "cuộc họp": "audio/terms/cuoc-hop-7b090156.mp3",
+    "ngắn": "audio/terms/ngan-a85222c3.mp3",
+    "phòng họp": "audio/terms/phong-hop-d88ec66c.mp3",
+    "đúng giờ": "audio/terms/dung-gio-66c7905a.mp3",
+    "trưởng nhóm": "audio/terms/truong-nhom-f2c12595.mp3",
+    "mở": "audio/terms/mo-6d3365df.mp3",
+    "một vài": "audio/terms/mot-vai-6c249faf.mp3",
+    "thông báo": "audio/terms/thong-bao-4ade7f29.mp3",
+    "báo cáo": "audio/terms/bao-cao-c2720953.mp3",
+    "tiến độ": "audio/terms/tien-do-a74b7cc0.mp3",
+    "trình bày": "audio/terms/trinh-bay-ca8bef8c.mp3",
+    "kế hoạch": "audio/terms/ke-hoach-c2f6aa33.mp3",
+    "dự án mới": "audio/terms/du-an-moi-d68a4cf9.mp3",
+    "đặt câu hỏi": "audio/terms/dat-cau-hoi-c31bdbb3.mp3",
+    "thời hạn": "audio/terms/thoi-han-6215a970.mp3",
+    "ngân sách": "audio/terms/ngan-sach-fa33cd17.mp3",
+    "thảo luận": "audio/terms/thao-luan-db04b90e.mp3",
+    "thống nhất": "audio/terms/thong-nhat-6ccfd5ef.mp3",
+    "giải quyết vấn đề": "audio/terms/giai-quyet-van-de-5846a7d1.mp3",
+    "ghi lại": "audio/terms/ghi-lai-8db7f9ce.mp3",
+    "việc": "audio/terms/viec-1df6a96d.mp3",
+    "phân công nhiệm vụ": "audio/terms/phan-cong-nhiem-vu-6e9ea324.mp3",
+    "kết thúc": "audio/terms/ket-thuc-413798f8.mp3",
+    "bốn mươi phút": "audio/terms/bon-muoi-phut-6d81ebf6.mp3",
+    "ghi chú": "audio/terms/ghi-chu-856b2f0c.mp3",
+    "cẩn thận": "audio/terms/can-than-9f0997dd.mp3",
+    "quên": "audio/terms/quen-834ba616.mp3",
+    "việc quan trọng": "audio/terms/viec-quan-trong-0219ec9a.mp3",
+    "buổi họp": "audio/terms/buoi-hop-a1a508c1.mp3",
+    "giúp": "audio/terms/giup-9a1d8a52.mp3",
+    "rõ ràng": "audio/terms/ro-rang-fb082076.mp3",
+    "hiệu quả": "audio/terms/hieu-qua-0b47da4b.mp3",
+    "thứ hai": "audio/terms/thu-hai-ec3a3440.mp3",
+    "dự án": "audio/terms/du-an-dc0448cc.mp3",
+    "câu hỏi": "audio/terms/cau-hoi-d51ff74b.mp3",
+    "vấn đề": "audio/terms/van-de-72570811.mp3",
+    "nhiệm vụ": "audio/terms/nhiem-vu-078a7d2f.mp3",
+    "tháng trước": "audio/terms/thang-truoc-7d3a86b3.mp3",
+    "chuyển đến": "audio/terms/chuyen-den-269ce81e.mp3",
+    "mới": "audio/terms/moi-425c7c6b.mp3",
+    "chỗ làm": "audio/terms/cho-lam-9b7c99cc.mp3",
+    "cũ": "audio/terms/cu-4ec10bac.mp3",
+    "xa trung tâm": "audio/terms/xa-trung-tam-f755a70b.mp3",
+    "muốn": "audio/terms/muon-a8fe4f69.mp3",
+    "thay đổi": "audio/terms/thay-doi-7d5cf5a6.mp3",
+    "tìm phòng": "audio/terms/tim-phong-7bcef4cc.mp3",
+    "ba": "audio/terms/ba-6c0596b8.mp3",
+    "cuối cùng": "audio/terms/cuoi-cung-e4c55ca0.mp3",
+    "ban công": "audio/terms/ban-cong-bfe355d0.mp3",
+    "ánh sáng": "audio/terms/anh-sang-41c436de.mp3",
+    "tốt": "audio/terms/tot-a6f70ec0.mp3",
+    "giá thuê": "audio/terms/gia-thue-7c4c2079.mp3",
+    "cao hơn": "audio/terms/cao-hon-b365edad.mp3",
+    "một chút": "audio/terms/mot-chut-05003584.mp3",
+    "tiết kiệm được thời gian": "audio/terms/tiet-kiem-duoc-thoi-gian-06b23546.mp3",
+    "đi lại": "audio/terms/di-lai-ad64ebff.mp3",
+    "chuyển nhà": "audio/terms/chuyen-nha-17df8d53.mp3",
+    "thuê": "audio/terms/thue-e986434a.mp3",
+    "xe tải": "audio/terms/xe-tai-9b07da06.mp3",
+    "bạn bè": "audio/terms/ban-be-d3060c6e.mp3",
+    "đóng gói": "audio/terms/dong-goi-0bd988fe.mp3",
+    "mang": "audio/terms/mang-9e9c77cd.mp3",
+    "tủ": "audio/terms/tu-68847ad0.mp3",
+    "nhà mới": "audio/terms/nha-moi-ce963d15.mp3",
+    "sau khi": "audio/terms/sau-khi-9466e75a.mp3",
+    "dọn xong": "audio/terms/don-xong-c25bb91e.mp3",
+    "ăn tối": "audio/terms/an-toi-6f77edc5.mp3",
+    "vài ngày": "audio/terms/vai-ngay-c771f18a.mp3",
+    "sắp xếp": "audio/terms/sap-xep-6889a25e.mp3",
+    "lại": "audio/terms/lai-6bc63b6d.mp3",
+    "mọi thứ": "audio/terms/moi-thu-0ed6762c.mp3",
+    "bây giờ": "audio/terms/bay-gio-2e19aecb.mp3",
+    "mười lăm phút": "audio/terms/muoi-lam-phut-6648b0a4.mp3",
+    "hài lòng": "audio/terms/hai-long-21ea1910.mp3",
+    "nơi ở": "audio/terms/noi-o-7169ad64.mp3",
+    "tháng": "audio/terms/thang-4a0c7ac7.mp3",
+    "phòng": "audio/terms/phong-86f6edbb.mp3",
+    "thời gian": "audio/terms/thoi-gian-5e1b814e.mp3",
     "những năm gần đây": "audio/terms/nhung-nam-gan-day-448e66d8.mp3",
     "làm việc từ xa": "audio/terms/lam-viec-tu-xa-183d189f.mp3",
     "trở nên": "audio/terms/tro-nen-be2ce184.mp3",
@@ -661,15 +924,11 @@ window.VI_AUDIO = {
     "việt nam": "audio/terms/viet-nam-b3cc61d4.mp3",
     "trở nên phổ biến": "audio/terms/tro-nen-pho-bien-a067bdb0.mp3",
     "cho phép": "audio/terms/cho-phep-abdcf882.mp3",
-    "nhân viên": "audio/terms/nhan-vien-ee82b538.mp3",
     "tại": "audio/terms/tai-72267024.mp3",
     "tại nhà": "audio/terms/tai-nha-4bfa43c7.mp3",
     "điều": "audio/terms/dieu-e1c0a246.mp3",
-    "giúp": "audio/terms/giup-9a1d8a52.mp3",
     "người lao động": "audio/terms/nguoi-lao-dong-4c7c63d4.mp3",
     "tiết kiệm": "audio/terms/tiet-kiem-fd8678ac.mp3",
-    "thời gian": "audio/terms/thoi-gian-5e1b814e.mp3",
-    "đi lại": "audio/terms/di-lai-ad64ebff.mp3",
     "điều này": "audio/terms/dieu-nay-49fc38af.mp3",
     "thời gian đi lại": "audio/terms/thoi-gian-di-lai-83ead3fb.mp3",
     "tuy nhiên": "audio/terms/tuy-nhien-3d60c50d.mp3",
@@ -683,9 +942,6 @@ window.VI_AUDIO = {
     "cần thiết": "audio/terms/can-thiet-6722b257.mp3",
     "không gian yên tĩnh": "audio/terms/khong-gian-yen-tinh-56f42562.mp3",
     "nếu": "audio/terms/neu-b2935549.mp3",
-    "kế hoạch": "audio/terms/ke-hoach-c2f6aa33.mp3",
-    "rõ ràng": "audio/terms/ro-rang-fb082076.mp3",
-    "công việc": "audio/terms/cong-viec-b06fc680.mp3",
     "cuộc sống": "audio/terms/cuoc-song-c0503dd7.mp3",
     "dễ": "audio/terms/de-2d34f77c.mp3",
     "bị": "audio/terms/bi-d86e8aeb.mp3",
@@ -695,8 +951,6 @@ window.VI_AUDIO = {
     "một mình": "audio/terms/mot-minh-f764592a.mp3",
     "vì vậy": "audio/terms/vi-vay-6392d571.mp3",
     "gặp gỡ": "audio/terms/gap-go-5865d610.mp3",
-    "đồng nghiệp": "audio/terms/dong-nghiep-2724b40c.mp3",
-    "vào": "audio/terms/vao-a149aa3c.mp3",
     "dù vậy": "audio/terms/du-vay-3b66b8c2.mp3",
     "tin": "audio/terms/tin-f2691976.mp3",
     "xu hướng": "audio/terms/xu-huong-7e6ab47e.mp3",
@@ -712,29 +966,23 @@ window.VI_AUDIO = {
     "dịp lễ": "audio/terms/dip-le-a8b00a79.mp3",
     "người việt": "audio/terms/nguoi-viet-953cd852.mp3",
     "cứ": "audio/terms/cu-fa5d3d89.mp3",
-    "lại": "audio/terms/lai-6bc63b6d.mp3",
     "bận rộn": "audio/terms/ban-ron-92261052.mp3",
     "còn nhỏ": "audio/terms/con-nho-353733f5.mp3",
     "gần đến": "audio/terms/gan-den-3bf2a222.mp3",
     "gói bánh chưng": "audio/terms/goi-banh-chung-95a46706.mp3",
     "dọn dẹp": "audio/terms/don-dep-3da6c1f7.mp3",
     "nhà cửa": "audio/terms/nha-cua-a899a471.mp3",
-    "chị": "audio/terms/chi-f7c69b16.mp3",
     "em": "audio/terms/em-93470662.mp3",
-    "mới": "audio/terms/moi-425c7c6b.mp3",
-    "nhận": "audio/terms/nhan-852d3587.mp3",
     "tiền lì xì": "audio/terms/tien-li-xi-9d59c56e.mp3",
     "chị em": "audio/terms/chi-em-ccab4a90.mp3",
     "quần áo mới": "audio/terms/quan-ao-moi-ba981c5f.mp3",
     "đêm giao thừa": "audio/terms/dem-giao-thua-fd7b3244.mp3",
-    "xem": "audio/terms/xem-b91fa55c.mp3",
     "pháo hoa": "audio/terms/phao-hoa-d726ad25.mp3",
     "bờ sông": "audio/terms/bo-song-70a59aa3.mp3",
     "mùng một": "audio/terms/mung-mot-765f6feb.mp3",
     "chúc": "audio/terms/chuc-68b42d7c.mp3",
     "họ hàng": "audio/terms/ho-hang-e6c070dd.mp3",
     "chúc tết": "audio/terms/chuc-tet-d6445099.mp3",
-    "món ăn": "audio/terms/mon-an-b8358e17.mp3",
     "truyền thống": "audio/terms/truyen-thong-57cb28d6.mp3",
     "như": "audio/terms/nhu-c5a8be7d.mp3",
     "bánh chưng": "audio/terms/banh-chung-ce8fb2ac.mp3",
@@ -742,9 +990,9 @@ window.VI_AUDIO = {
     "món ăn truyền thống": "audio/terms/mon-an-truyen-thong-7bd6e21e.mp3",
     "trên bàn": "audio/terms/tren-ban-d5b2c2b7.mp3",
     "sức khỏe": "audio/terms/suc-khoe-9af05c68.mp3",
+    "nhau": "audio/terms/nhau-e3630edb.mp3",
     "hỏi thăm": "audio/terms/hoi-tham-af954790.mp3",
     "của nhau": "audio/terms/cua-nhau-64c8470d.mp3",
-    "bây giờ": "audio/terms/bay-gio-2e19aecb.mp3",
     "xa": "audio/terms/xa-57df5a2b.mp3",
     "nhớ": "audio/terms/nho-b4e77461.mp3",
     "quê": "audio/terms/que-c21b9949.mp3",
@@ -765,13 +1013,9 @@ window.VI_AUDIO = {
     "lướt điện thoại": "audio/terms/luot-dien-thoai-30e21133.mp3",
     "khuyên": "audio/terms/khuyen-b7e137ed.mp3",
     "thử": "audio/terms/thu-fb28e562.mp3",
-    "đọc": "audio/terms/doc-cc2699a2.mp3",
     "vài trang": "audio/terms/vai-trang-0e0651d6.mp3",
     "trước khi ngủ": "audio/terms/truoc-khi-ngu-e472eb08.mp3",
     "vài tuần": "audio/terms/vai-tuan-855b8c25.mp3",
-    "việc": "audio/terms/viec-1df6a96d.mp3",
-    "thú vị": "audio/terms/thu-vi-9e650719.mp3",
-    "ngắn": "audio/terms/ngan-a85222c3.mp3",
     "dễ hiểu": "audio/terms/de-hieu-b9db54f2.mp3",
     "sở thích": "audio/terms/so-thich-0921402d.mp3",
     "điện thoại": "audio/terms/dien-thoai-bad3a61e.mp3",
@@ -779,14 +1023,10 @@ window.VI_AUDIO = {
     "phân tâm": "audio/terms/phan-tam-061451d2.mp3",
     "nhờ": "audio/terms/nho-5db4edc3.mp3",
     "nội dung": "audio/terms/noi-dung-adbf7e8a.mp3",
-    "tốt": "audio/terms/tot-a6f70ec0.mp3",
     "mở rộng hiểu biết": "audio/terms/mo-rong-hieu-biet-77453609.mp3",
-    "bạn": "audio/terms/ban-e8f04322.mp3",
     "trang": "audio/terms/trang-e555d8fb.mp3",
-    "phòng": "audio/terms/phong-86f6edbb.mp3",
     "hiểu biết": "audio/terms/hieu-biet-d313d897.mp3",
     "hai năm trước": "audio/terms/hai-nam-truoc-d9cffb58.mp3",
-    "thuê": "audio/terms/thue-e986434a.mp3",
     "xe máy": "audio/terms/xe-may-9a3c4d05.mp3",
     "bán đảo sơn trà": "audio/terms/ban-dao-son-tra-af3883a4.mp3",
     "thuê một chiếc xe máy": "audio/terms/thue-mot-chiec-xe-may-5a4bbd15.mp3",
@@ -805,7 +1045,6 @@ window.VI_AUDIO = {
     "mời": "audio/terms/moi-ea8c5755.mp3",
     "trà": "audio/terms/tra-401c671b.mp3",
     "ông": "audio/terms/ong-d933443d.mp3",
-    "gọi điện": "audio/terms/goi-dien-bdeded65.mp3",
     "người quen": "audio/terms/nguoi-quen-73095b93.mp3",
     "dẫn": "audio/terms/dan-7bc808ca.mp3",
     "sự giúp đỡ": "audio/terms/su-giup-do-b6f3fe1d.mp3",
@@ -819,7 +1058,6 @@ window.VI_AUDIO = {
     "đặt": "audio/terms/dat-ed3e9667.mp3",
     "mục tiêu": "audio/terms/muc-tieu-42fdead1.mp3",
     "kiếm": "audio/terms/kiem-0bc8f3dd.mp3",
-    "tiền": "audio/terms/tien-ee22dbdd.mp3",
     "bằng mọi giá": "audio/terms/bang-moi-gia-73f82f40.mp3",
     "chuyển từ": "audio/terms/chuyen-tu-f33a723c.mp3",
     "về quê": "audio/terms/ve-que-f2c314d9.mp3",
@@ -834,17 +1072,14 @@ window.VI_AUDIO = {
     "lối sống": "audio/terms/loi-song-9402e729.mp3",
     "giảm căng thẳng": "audio/terms/giam-cang-thang-267da152.mp3",
     "hạnh phúc": "audio/terms/hanh-phuc-cd8b940e.mp3",
-    "cần": "audio/terms/can-6960ad0d.mp3",
     "cách sống": "audio/terms/cach-song-159ff9c1.mp3",
     "phù hợp": "audio/terms/phu-hop-1087caf2.mp3",
     "thành tích": "audio/terms/thanh-tich-dc2faa4c.mp3",
     "lâu": "audio/terms/lau-a5a0c209.mp3",
     "trở thành": "audio/terms/tro-thanh-2fa3ab68.mp3",
-    "phần": "audio/terms/phan-d2cd4ec7.mp3",
     "quen thuộc": "audio/terms/quen-thuoc-b4a4e9a8.mp3",
     "đời sống": "audio/terms/doi-song-3615c548.mp3",
     "từ lâu": "audio/terms/tu-lau-224d4b2b.mp3",
-    "một phần": "audio/terms/mot-phan-c49f7671.mp3",
     "giống": "audio/terms/giong-7137403d.mp3",
     "khác": "audio/terms/khac-1201f9ba.mp3",
     "pha": "audio/terms/pha-578e90d1.mp3",
@@ -907,9 +1142,9 @@ window.VI_AUDIO = {
     "sản lượng": "audio/terms/san-luong-860f95c5.mp3",
     "giảm": "audio/terms/giam-093f9ea5.mp3",
     "chính quyền địa phương": "audio/terms/chinh-quyen-dia-phuong-cc8374b0.mp3",
-    "tìm cách": "audio/terms/tim-cach-12bc3f3f.mp3",
     "thích ứng": "audio/terms/thich-ung-30ed1148.mp3",
     "tình hình": "audio/terms/tinh-hinh-be0f42f6.mp3",
+    "đang tìm cách": "audio/terms/dang-tim-cach-f22ea5a2.mp3",
     "nông dân": "audio/terms/nong-dan-18a209ce.mp3",
     "hướng dẫn": "audio/terms/huong-dan-24f05da6.mp3",
     "chuyển": "audio/terms/chuyen-8aeabb62.mp3",
@@ -921,12 +1156,10 @@ window.VI_AUDIO = {
     "chuyển sang": "audio/terms/chuyen-sang-b65f2784.mp3",
     "nuôi tôm": "audio/terms/nuoi-tom-d84dfa9d.mp3",
     "cây chịu mặn": "audio/terms/cay-chiu-man-e35717bd.mp3",
-    "dự án": "audio/terms/du-an-dc0448cc.mp3",
     "bảo vệ": "audio/terms/bao-ve-a5bd38a3.mp3",
     "rừng ngập mặn": "audio/terms/rung-ngap-man-8999b224.mp3",
     "triển khai": "audio/terms/trien-khai-31c2da55.mp3",
     "bên cạnh đó": "audio/terms/ben-canh-do-d4dbfc70.mp3",
-    "thay đổi": "audio/terms/thay-doi-7d5cf5a6.mp3",
     "sự hợp tác": "audio/terms/su-hop-tac-a37eabf4.mp3",
     "nhiều bên": "audio/terms/nhieu-ben-e8696213.mp3",
     "đồng bằng": "audio/terms/dong-bang-c7f210fe.mp3",
@@ -959,7 +1192,6 @@ window.VI_AUDIO = {
     "hiểu": "audio/terms/hieu-87fef77a.mp3",
     "tâm lý": "audio/terms/tam-ly-e846a3e1.mp3",
     "động lực": "audio/terms/dong-luc-fba6147c.mp3",
-    "từng": "audio/terms/tung-b3fe75a7.mp3",
     "học viên": "audio/terms/hoc-vien-50217a86.mp3",
     "dựa vào": "audio/terms/dua-vao-633ba4ac.mp3",
     "máy móc": "audio/terms/may-moc-98b17d22.mp3",
@@ -996,10 +1228,8 @@ window.VI_AUDIO = {
     "dù": "audio/terms/du-25246d95.mp3",
     "lựa chọn": "audio/terms/lua-chon-35d0d734.mp3",
     "nào": "audio/terms/nao-8a67cdfa.mp3",
-    "hài lòng": "audio/terms/hai-long-21ea1910.mp3",
     "sinh hoạt": "audio/terms/sinh-hoat-420bdbd4.mp3",
     "tiền thuê nhà": "audio/terms/tien-thue-nha-a8f9f67f.mp3",
-    "thu nhập": "audio/terms/thu-nhap-232ca90a.mp3",
     "ngành nghề": "audio/terms/nganh-nghe-8150aabb.mp3",
     "cơ hội": "audio/terms/co-hoi-693009c8.mp3",
     "chất lượng": "audio/terms/chat-luong-a9aefe61.mp3",
@@ -1014,7 +1244,6 @@ window.VI_AUDIO = {
     "phơi lá": "audio/terms/phoi-la-fd0be2a6.mp3",
     "chuẩn bị": "audio/terms/chuan-bi-d2dc489d.mp3",
     "khung tre": "audio/terms/khung-tre-f408ee1a.mp3",
-    "cẩn thận": "audio/terms/can-than-9f0997dd.mp3",
     "nón": "audio/terms/non-cc927e7b.mp3",
     "công đoạn": "audio/terms/cong-doan-305aa7d2.mp3",
     "sự": "audio/terms/su-8e580963.mp3",
@@ -1034,9 +1263,7 @@ window.VI_AUDIO = {
     "thế hệ sau": "audio/terms/the-he-sau-4c39caa6.mp3",
     "thế kỷ": "audio/terms/the-ky-6d249c4f.mp3",
     "du lịch": "audio/terms/du-lich-859a44b5.mp3",
-    "thế hệ": "audio/terms/the-he-fc94c9dd.mp3",
-    "cho đến khi": "audio/terms/cho-den-khi-76019828.mp3",
-    "trước khi": "audio/terms/truoc-khi-998cb305.mp3"
+    "thế hệ": "audio/terms/the-he-fc94c9dd.mp3"
   },
   "articleTimings": {
     "a1-saigon-morning": {
@@ -1280,6 +1507,153 @@ window.VI_AUDIO = {
         }
       ]
     },
+    "a1-first-day-work": {
+      "duration": 38.568,
+      "sentences": [
+        {
+          "start": 0.0,
+          "end": 2.904
+        },
+        {
+          "start": 2.904,
+          "end": 6.624
+        },
+        {
+          "start": 6.624,
+          "end": 9.552
+        },
+        {
+          "start": 9.552,
+          "end": 12.84
+        },
+        {
+          "start": 12.84,
+          "end": 16.104
+        },
+        {
+          "start": 16.104,
+          "end": 18.96
+        },
+        {
+          "start": 18.96,
+          "end": 23.4
+        },
+        {
+          "start": 23.4,
+          "end": 27.936
+        },
+        {
+          "start": 27.936,
+          "end": 32.328
+        },
+        {
+          "start": 32.328,
+          "end": 35.544
+        },
+        {
+          "start": 35.544,
+          "end": 38.568
+        }
+      ]
+    },
+    "a1-weekend-supermarket": {
+      "duration": 38.448,
+      "sentences": [
+        {
+          "start": 0.0,
+          "end": 3.648
+        },
+        {
+          "start": 3.648,
+          "end": 7.944
+        },
+        {
+          "start": 7.944,
+          "end": 11.328
+        },
+        {
+          "start": 11.328,
+          "end": 15.216
+        },
+        {
+          "start": 15.216,
+          "end": 18.84
+        },
+        {
+          "start": 18.84,
+          "end": 22.104
+        },
+        {
+          "start": 22.104,
+          "end": 25.296
+        },
+        {
+          "start": 25.296,
+          "end": 28.68
+        },
+        {
+          "start": 28.68,
+          "end": 31.656
+        },
+        {
+          "start": 31.656,
+          "end": 35.88
+        },
+        {
+          "start": 35.88,
+          "end": 38.448
+        }
+      ]
+    },
+    "a1-ordering-food": {
+      "duration": 35.352,
+      "sentences": [
+        {
+          "start": 0.0,
+          "end": 3.048
+        },
+        {
+          "start": 3.048,
+          "end": 6.072
+        },
+        {
+          "start": 6.072,
+          "end": 10.344
+        },
+        {
+          "start": 10.344,
+          "end": 13.776
+        },
+        {
+          "start": 13.776,
+          "end": 16.56
+        },
+        {
+          "start": 16.56,
+          "end": 19.872
+        },
+        {
+          "start": 19.872,
+          "end": 22.68
+        },
+        {
+          "start": 22.68,
+          "end": 25.848
+        },
+        {
+          "start": 25.848,
+          "end": 29.16
+        },
+        {
+          "start": 29.16,
+          "end": 32.592
+        },
+        {
+          "start": 32.592,
+          "end": 35.352
+        }
+      ]
+    },
     "a2-dalat-day": {
       "duration": 40.896,
       "sentences": [
@@ -1498,6 +1872,153 @@ window.VI_AUDIO = {
         {
           "start": 34.464,
           "end": 39.6
+        }
+      ]
+    },
+    "a2-part-time-job": {
+      "duration": 41.064,
+      "sentences": [
+        {
+          "start": 0.0,
+          "end": 4.968
+        },
+        {
+          "start": 4.968,
+          "end": 9.84
+        },
+        {
+          "start": 9.84,
+          "end": 14.4
+        },
+        {
+          "start": 14.4,
+          "end": 18.48
+        },
+        {
+          "start": 18.48,
+          "end": 22.68
+        },
+        {
+          "start": 22.68,
+          "end": 25.92
+        },
+        {
+          "start": 25.92,
+          "end": 29.256
+        },
+        {
+          "start": 29.256,
+          "end": 33.528
+        },
+        {
+          "start": 33.528,
+          "end": 36.96
+        },
+        {
+          "start": 36.96,
+          "end": 41.064
+        }
+      ]
+    },
+    "a2-weekly-meeting": {
+      "duration": 44.568,
+      "sentences": [
+        {
+          "start": 0.0,
+          "end": 4.2
+        },
+        {
+          "start": 4.2,
+          "end": 8.472
+        },
+        {
+          "start": 8.472,
+          "end": 11.904
+        },
+        {
+          "start": 11.904,
+          "end": 16.32
+        },
+        {
+          "start": 16.32,
+          "end": 20.544
+        },
+        {
+          "start": 20.544,
+          "end": 24.648
+        },
+        {
+          "start": 24.648,
+          "end": 28.896
+        },
+        {
+          "start": 28.896,
+          "end": 33.408
+        },
+        {
+          "start": 33.408,
+          "end": 36.48
+        },
+        {
+          "start": 36.48,
+          "end": 40.056
+        },
+        {
+          "start": 40.056,
+          "end": 44.568
+        }
+      ]
+    },
+    "a2-moving-apartment": {
+      "duration": 47.256,
+      "sentences": [
+        {
+          "start": 0.0,
+          "end": 4.512
+        },
+        {
+          "start": 4.512,
+          "end": 9.48
+        },
+        {
+          "start": 9.48,
+          "end": 12.744
+        },
+        {
+          "start": 12.744,
+          "end": 17.712
+        },
+        {
+          "start": 17.712,
+          "end": 22.752
+        },
+        {
+          "start": 22.752,
+          "end": 26.4
+        },
+        {
+          "start": 26.4,
+          "end": 30.096
+        },
+        {
+          "start": 30.096,
+          "end": 33.744
+        },
+        {
+          "start": 33.744,
+          "end": 38.088
+        },
+        {
+          "start": 38.088,
+          "end": 41.232
+        },
+        {
+          "start": 41.232,
+          "end": 44.592
+        },
+        {
+          "start": 44.592,
+          "end": 47.256
         }
       ]
     },

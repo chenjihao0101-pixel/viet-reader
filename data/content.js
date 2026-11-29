@@ -302,14 +302,8 @@ window.VI_ARTICLES = [
             "suffix": ""
           },
           {
-            "text": "mở",
-            "term": "mở",
-            "prefix": "",
-            "suffix": ""
-          },
-          {
-            "text": "cửa",
-            "term": "cửa",
+            "text": "mở cửa",
+            "term": "mở cửa",
             "prefix": "",
             "suffix": "."
           }
@@ -325,7 +319,7 @@ window.VI_ARTICLES = [
             "vi": "mở cửa",
             "zh": "开门；营业",
             "start": 6,
-            "end": 7
+            "end": 6
           }
         ]
       },
@@ -720,7 +714,7 @@ window.VI_ARTICLES = [
         ]
       }
     ],
-    "wordCount": 70,
+    "wordCount": 69,
     "syllableCount": 91
   },
   {
@@ -1152,14 +1146,8 @@ window.VI_ARTICLES = [
         "zh": "晚上，全家人常常一起吃饭。",
         "tokens": [
           {
-            "text": "Buổi",
-            "term": "buổi",
-            "prefix": "",
-            "suffix": ""
-          },
-          {
-            "text": "tối",
-            "term": "tối",
+            "text": "Buổi tối",
+            "term": "buổi tối",
             "prefix": "",
             "suffix": ","
           },
@@ -1176,26 +1164,14 @@ window.VI_ARTICLES = [
             "suffix": ""
           },
           {
-            "text": "ăn",
-            "term": "ăn",
+            "text": "ăn cơm",
+            "term": "ăn cơm",
             "prefix": "",
             "suffix": ""
           },
           {
-            "text": "cơm",
-            "term": "cơm",
-            "prefix": "",
-            "suffix": ""
-          },
-          {
-            "text": "cùng",
-            "term": "cùng",
-            "prefix": "",
-            "suffix": ""
-          },
-          {
-            "text": "nhau",
-            "term": "nhau",
+            "text": "cùng nhau",
+            "term": "cùng nhau",
             "prefix": "",
             "suffix": "."
           }
@@ -1205,19 +1181,19 @@ window.VI_ARTICLES = [
             "vi": "buổi tối",
             "zh": "晚上",
             "start": 0,
-            "end": 1
+            "end": 0
           },
           {
             "vi": "cả nhà",
             "zh": "全家人",
-            "start": 2,
-            "end": 2
+            "start": 1,
+            "end": 1
           },
           {
             "vi": "cùng nhau",
             "zh": "一起",
-            "start": 6,
-            "end": 7
+            "start": 4,
+            "end": 4
           }
         ]
       },
@@ -1470,7 +1446,7 @@ window.VI_ARTICLES = [
         ]
       }
     ],
-    "wordCount": 71,
+    "wordCount": 68,
     "syllableCount": 87
   },
   {
@@ -2083,14 +2059,8 @@ window.VI_ARTICLES = [
             "suffix": ""
           },
           {
-            "text": "ăn",
-            "term": "ăn",
-            "prefix": "",
-            "suffix": ""
-          },
-          {
-            "text": "cơm",
-            "term": "cơm",
+            "text": "ăn cơm",
+            "term": "ăn cơm",
             "prefix": "",
             "suffix": ""
           },
@@ -2123,8 +2093,8 @@ window.VI_ARTICLES = [
           {
             "vi": "món ăn ngon",
             "zh": "好吃的菜",
-            "start": 5,
-            "end": 5
+            "start": 4,
+            "end": 4
           }
         ]
       },
@@ -2179,7 +2149,7 @@ window.VI_ARTICLES = [
         ]
       }
     ],
-    "wordCount": 67,
+    "wordCount": 66,
     "syllableCount": 96
   },
   {
@@ -3584,6 +3554,2250 @@ window.VI_ARTICLES = [
     "syllableCount": 90
   },
   {
+    "id": "a1-first-day-work",
+    "level": "A1",
+    "topic": "工作",
+    "title": "Ngày đầu tiên đi làm",
+    "titleZh": "第一天上班",
+    "summary": "第一次走进办公室：认识同事、找到工位、学习软件，也度过了紧张又新鲜的一天。",
+    "minutes": 4,
+    "cover": {
+      "emoji": "💼",
+      "from": "#C7B08A",
+      "to": "#6E5435"
+    },
+    "nouns": [
+      {
+        "vi": "ngày đầu tiên",
+        "zh": "第一天",
+        "term": "ngày đầu tiên"
+      },
+      {
+        "vi": "công ty",
+        "zh": "公司",
+        "term": "công ty"
+      },
+      {
+        "vi": "trung tâm thành phố",
+        "zh": "市中心",
+        "term": "trung tâm thành phố"
+      },
+      {
+        "vi": "xe buýt",
+        "zh": "公交车",
+        "term": "xe buýt"
+      },
+      {
+        "vi": "đồng nghiệp",
+        "zh": "同事",
+        "term": "đồng nghiệp"
+      },
+      {
+        "vi": "quản lý",
+        "zh": "经理",
+        "term": "quản lý"
+      },
+      {
+        "vi": "phòng làm việc",
+        "zh": "办公室",
+        "term": "phòng làm việc"
+      },
+      {
+        "vi": "bàn",
+        "zh": "桌子",
+        "term": "bàn"
+      },
+      {
+        "vi": "máy tính",
+        "zh": "电脑",
+        "term": "máy tính"
+      },
+      {
+        "vi": "sổ",
+        "zh": "本子",
+        "term": "sổ"
+      },
+      {
+        "vi": "tài liệu",
+        "zh": "资料",
+        "term": "tài liệu"
+      },
+      {
+        "vi": "phần mềm",
+        "zh": "软件",
+        "term": "phần mềm"
+      },
+      {
+        "vi": "cơm",
+        "zh": "米饭",
+        "term": "cơm"
+      },
+      {
+        "vi": "căng tin",
+        "zh": "食堂",
+        "term": "căng tin"
+      },
+      {
+        "vi": "công việc",
+        "zh": "工作",
+        "term": "công việc"
+      }
+    ],
+    "sentences": [
+      {
+        "vi": "Hôm nay là ngày đầu tiên tôi đi làm.",
+        "zh": "今天是我第一天上班。",
+        "tokens": [
+          {
+            "text": "Hôm nay",
+            "term": "hôm nay",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "là",
+            "term": "là",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ngày đầu tiên",
+            "term": "ngày đầu tiên",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đi làm",
+            "term": "đi làm",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "ngày đầu tiên",
+            "zh": "第一天",
+            "start": 2,
+            "end": 2
+          },
+          {
+            "vi": "đi làm",
+            "zh": "上班",
+            "start": 4,
+            "end": 4
+          }
+        ]
+      },
+      {
+        "vi": "Tôi dậy sớm, ăn sáng và mặc áo sơ mi.",
+        "zh": "我早早起床，吃早饭，穿上衬衫。",
+        "tokens": [
+          {
+            "text": "Tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "dậy sớm",
+            "term": "dậy sớm",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "ăn sáng",
+            "term": "ăn sáng",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "mặc",
+            "term": "mặc",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "áo sơ mi",
+            "term": "áo sơ mi",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "dậy sớm",
+            "zh": "早起",
+            "start": 1,
+            "end": 1
+          },
+          {
+            "vi": "ăn sáng",
+            "zh": "吃早饭",
+            "start": 2,
+            "end": 2
+          },
+          {
+            "vi": "áo sơ mi",
+            "zh": "衬衫",
+            "start": 5,
+            "end": 5
+          }
+        ]
+      },
+      {
+        "vi": "Công ty của tôi ở trung tâm thành phố.",
+        "zh": "我的公司在市中心。",
+        "tokens": [
+          {
+            "text": "Công ty",
+            "term": "công ty",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "của",
+            "term": "của",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ở",
+            "term": "ở",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "trung tâm thành phố",
+            "term": "trung tâm thành phố",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "công ty",
+            "zh": "公司",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "trung tâm thành phố",
+            "zh": "市中心",
+            "start": 4,
+            "end": 4
+          }
+        ]
+      },
+      {
+        "vi": "Tôi đi xe buýt đến công ty mất ba mươi phút.",
+        "zh": "我坐公交车到公司要三十分钟。",
+        "tokens": [
+          {
+            "text": "Tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đi xe buýt",
+            "term": "đi xe buýt",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đến",
+            "term": "đến",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "công ty",
+            "term": "công ty",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "mất",
+            "term": "mất",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ba mươi phút",
+            "term": "ba mươi phút",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "đi xe buýt",
+            "zh": "坐公交车",
+            "start": 1,
+            "end": 1
+          },
+          {
+            "vi": "ba mươi phút",
+            "zh": "三十分钟",
+            "start": 5,
+            "end": 5
+          }
+        ]
+      },
+      {
+        "vi": "Đồng nghiệp chào tôi và giới thiệu tên của họ.",
+        "zh": "同事们向我问好，并介绍他们的名字。",
+        "tokens": [
+          {
+            "text": "Đồng nghiệp",
+            "term": "đồng nghiệp",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "chào",
+            "term": "chào",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "giới thiệu tên",
+            "term": "giới thiệu tên",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "của",
+            "term": "của",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "họ",
+            "term": "họ",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "đồng nghiệp",
+            "zh": "同事",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "giới thiệu tên",
+            "zh": "介绍名字",
+            "start": 4,
+            "end": 4
+          }
+        ]
+      },
+      {
+        "vi": "Quản lý đưa tôi đi xem phòng làm việc.",
+        "zh": "经理带我去看办公室。",
+        "tokens": [
+          {
+            "text": "Quản lý",
+            "term": "quản lý",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đưa",
+            "term": "đưa",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đi",
+            "term": "đi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "xem",
+            "term": "xem",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "phòng làm việc",
+            "term": "phòng làm việc",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "quản lý",
+            "zh": "经理",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "phòng làm việc",
+            "zh": "办公室",
+            "start": 5,
+            "end": 5
+          }
+        ]
+      },
+      {
+        "vi": "Tôi có một chiếc bàn, một máy tính và một cuốn sổ.",
+        "zh": "我有一张桌子、一台电脑和一个本子。",
+        "tokens": [
+          {
+            "text": "Tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "có",
+            "term": "có",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "một",
+            "term": "một",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "chiếc",
+            "term": "chiếc",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "bàn",
+            "term": "bàn",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "một",
+            "term": "một",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "máy tính",
+            "term": "máy tính",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "một",
+            "term": "một",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "cuốn sổ",
+            "term": "cuốn sổ",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "máy tính",
+            "zh": "电脑",
+            "start": 6,
+            "end": 6
+          },
+          {
+            "vi": "cuốn sổ",
+            "zh": "本子",
+            "start": 9,
+            "end": 9
+          }
+        ]
+      },
+      {
+        "vi": "Buổi sáng, tôi đọc tài liệu và học cách dùng phần mềm.",
+        "zh": "上午，我读资料，学习使用软件。",
+        "tokens": [
+          {
+            "text": "Buổi sáng",
+            "term": "buổi sáng",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đọc tài liệu",
+            "term": "đọc tài liệu",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "học",
+            "term": "học",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "cách",
+            "term": "cách",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "dùng",
+            "term": "dùng",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "phần mềm",
+            "term": "phần mềm",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "buổi sáng",
+            "zh": "上午",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "đọc tài liệu",
+            "zh": "读资料",
+            "start": 2,
+            "end": 2
+          },
+          {
+            "vi": "phần mềm",
+            "zh": "软件",
+            "start": 7,
+            "end": 7
+          }
+        ]
+      },
+      {
+        "vi": "Buổi trưa, tôi ăn cơm cùng mọi người ở căng tin.",
+        "zh": "中午，我和大家在食堂吃饭。",
+        "tokens": [
+          {
+            "text": "Buổi trưa",
+            "term": "buổi trưa",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ăn cơm",
+            "term": "ăn cơm",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "cùng",
+            "term": "cùng",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "mọi người",
+            "term": "mọi người",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ở",
+            "term": "ở",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "căng tin",
+            "term": "căng tin",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "buổi trưa",
+            "zh": "中午",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "ăn cơm",
+            "zh": "吃饭",
+            "start": 2,
+            "end": 2
+          },
+          {
+            "vi": "căng tin",
+            "zh": "食堂",
+            "start": 6,
+            "end": 6
+          }
+        ]
+      },
+      {
+        "vi": "Chiều đến, tôi hơi mệt nhưng rất vui.",
+        "zh": "到了下午，我有点累，但很开心。",
+        "tokens": [
+          {
+            "text": "Chiều đến",
+            "term": "chiều đến",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "hơi mệt",
+            "term": "hơi mệt",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "nhưng",
+            "term": "nhưng",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "rất",
+            "term": "rất",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "vui",
+            "term": "vui",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "chiều đến",
+            "zh": "到了下午",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "hơi mệt",
+            "zh": "有点累",
+            "start": 2,
+            "end": 2
+          }
+        ]
+      },
+      {
+        "vi": "Tôi nghĩ công việc mới này rất thú vị.",
+        "zh": "我觉得这份新工作很有意思。",
+        "tokens": [
+          {
+            "text": "Tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "nghĩ",
+            "term": "nghĩ",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "công việc mới",
+            "term": "công việc mới",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "này",
+            "term": "này",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "rất",
+            "term": "rất",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "thú vị",
+            "term": "thú vị",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "công việc mới",
+            "zh": "新工作",
+            "start": 2,
+            "end": 2
+          },
+          {
+            "vi": "thú vị",
+            "zh": "有意思",
+            "start": 5,
+            "end": 5
+          }
+        ]
+      }
+    ],
+    "wordCount": 72,
+    "syllableCount": 110
+  },
+  {
+    "id": "a1-weekend-supermarket",
+    "level": "A1",
+    "topic": "日常生活",
+    "title": "Đi siêu thị cuối tuần",
+    "titleZh": "周末逛超市",
+    "summary": "和姐姐去超市买菜、比较价格、排队结账，再把一袋袋食物拎回家。",
+    "minutes": 4,
+    "cover": {
+      "emoji": "🛒",
+      "from": "#A8C49A",
+      "to": "#4E6B45"
+    },
+    "nouns": [
+      {
+        "vi": "siêu thị",
+        "zh": "超市",
+        "term": "siêu thị"
+      },
+      {
+        "vi": "chị gái",
+        "zh": "姐姐",
+        "term": "chị gái"
+      },
+      {
+        "vi": "công viên",
+        "zh": "公园",
+        "term": "công viên"
+      },
+      {
+        "vi": "xe đẩy",
+        "zh": "购物车",
+        "term": "xe đẩy"
+      },
+      {
+        "vi": "gạo",
+        "zh": "米",
+        "term": "gạo"
+      },
+      {
+        "vi": "dầu ăn",
+        "zh": "食用油",
+        "term": "dầu ăn"
+      },
+      {
+        "vi": "trứng",
+        "zh": "鸡蛋",
+        "term": "trứng"
+      },
+      {
+        "vi": "sữa",
+        "zh": "牛奶",
+        "term": "sữa"
+      },
+      {
+        "vi": "rau",
+        "zh": "蔬菜",
+        "term": "rau"
+      },
+      {
+        "vi": "trái cây",
+        "zh": "水果",
+        "term": "trái cây"
+      },
+      {
+        "vi": "bánh mì",
+        "zh": "面包",
+        "term": "bánh mì"
+      },
+      {
+        "vi": "quầy",
+        "zh": "柜台",
+        "term": "quầy"
+      },
+      {
+        "vi": "nhân viên",
+        "zh": "店员",
+        "term": "nhân viên"
+      },
+      {
+        "vi": "hóa đơn",
+        "zh": "账单",
+        "term": "hóa đơn"
+      },
+      {
+        "vi": "thẻ",
+        "zh": "卡",
+        "term": "thẻ"
+      },
+      {
+        "vi": "tiền mặt",
+        "zh": "现金",
+        "term": "tiền mặt"
+      },
+      {
+        "vi": "túi",
+        "zh": "袋子",
+        "term": "túi"
+      },
+      {
+        "vi": "tủ lạnh",
+        "zh": "冰箱",
+        "term": "tủ lạnh"
+      }
+    ],
+    "sentences": [
+      {
+        "vi": "Sáng chủ nhật, tôi đi siêu thị cùng chị gái.",
+        "zh": "星期天早上，我和姐姐一起去超市。",
+        "tokens": [
+          {
+            "text": "Sáng chủ nhật",
+            "term": "sáng chủ nhật",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đi",
+            "term": "đi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "siêu thị",
+            "term": "siêu thị",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "cùng",
+            "term": "cùng",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "chị gái",
+            "term": "chị gái",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "sáng chủ nhật",
+            "zh": "星期天早上",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "siêu thị",
+            "zh": "超市",
+            "start": 3,
+            "end": 3
+          },
+          {
+            "vi": "chị gái",
+            "zh": "姐姐",
+            "start": 5,
+            "end": 5
+          }
+        ]
+      },
+      {
+        "vi": "Siêu thị ở gần công viên và mở cửa từ tám giờ.",
+        "zh": "超市在公园附近，八点开门。",
+        "tokens": [
+          {
+            "text": "Siêu thị",
+            "term": "siêu thị",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ở",
+            "term": "ở",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "gần",
+            "term": "gần",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "công viên",
+            "term": "công viên",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "mở cửa",
+            "term": "mở cửa",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "từ",
+            "term": "từ",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tám giờ",
+            "term": "tám giờ",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "mở cửa",
+            "zh": "开门",
+            "start": 5,
+            "end": 5
+          },
+          {
+            "vi": "tám giờ",
+            "zh": "八点",
+            "start": 7,
+            "end": 7
+          }
+        ]
+      },
+      {
+        "vi": "Chúng tôi lấy một chiếc xe đẩy và đi vào trong.",
+        "zh": "我们拿了一辆购物车，走了进去。",
+        "tokens": [
+          {
+            "text": "Chúng tôi",
+            "term": "chúng tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "lấy",
+            "term": "lấy",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "một",
+            "term": "một",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "chiếc",
+            "term": "chiếc",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "xe đẩy",
+            "term": "xe đẩy",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đi vào trong",
+            "term": "đi vào trong",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "xe đẩy",
+            "zh": "购物车",
+            "start": 4,
+            "end": 4
+          },
+          {
+            "vi": "đi vào trong",
+            "zh": "走进去",
+            "start": 6,
+            "end": 6
+          }
+        ]
+      },
+      {
+        "vi": "Chị tôi mua gạo, dầu ăn, trứng và sữa.",
+        "zh": "姐姐买了米、食用油、鸡蛋和牛奶。",
+        "tokens": [
+          {
+            "text": "Chị",
+            "term": "chị",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "mua",
+            "term": "mua",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "gạo",
+            "term": "gạo",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "dầu ăn",
+            "term": "dầu ăn",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "trứng",
+            "term": "trứng",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "sữa",
+            "term": "sữa",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "dầu ăn",
+            "zh": "食用油",
+            "start": 4,
+            "end": 4
+          }
+        ]
+      },
+      {
+        "vi": "Tôi chọn rau, trái cây và một ít bánh mì.",
+        "zh": "我挑了蔬菜、水果和一些面包。",
+        "tokens": [
+          {
+            "text": "Tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "chọn",
+            "term": "chọn",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "rau",
+            "term": "rau",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "trái cây",
+            "term": "trái cây",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "một ít",
+            "term": "một ít",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "bánh mì",
+            "term": "bánh mì",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "trái cây",
+            "zh": "水果",
+            "start": 3,
+            "end": 3
+          },
+          {
+            "vi": "một ít",
+            "zh": "一些",
+            "start": 5,
+            "end": 5
+          },
+          {
+            "vi": "bánh mì",
+            "zh": "面包",
+            "start": 6,
+            "end": 6
+          }
+        ]
+      },
+      {
+        "vi": "Giá của nhiều món hôm nay rẻ hơn tuần trước.",
+        "zh": "今天很多东西的价格比上周便宜。",
+        "tokens": [
+          {
+            "text": "Giá",
+            "term": "giá",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "của",
+            "term": "của",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "nhiều",
+            "term": "nhiều",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "món",
+            "term": "món",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "hôm nay",
+            "term": "hôm nay",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "rẻ hơn",
+            "term": "rẻ hơn",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tuần trước",
+            "term": "tuần trước",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "rẻ hơn",
+            "zh": "更便宜",
+            "start": 5,
+            "end": 5
+          },
+          {
+            "vi": "tuần trước",
+            "zh": "上周",
+            "start": 6,
+            "end": 6
+          }
+        ]
+      },
+      {
+        "vi": "Chúng tôi xếp hàng để thanh toán ở quầy.",
+        "zh": "我们在收银台排队结账。",
+        "tokens": [
+          {
+            "text": "Chúng tôi",
+            "term": "chúng tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "xếp hàng",
+            "term": "xếp hàng",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "để",
+            "term": "để",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "thanh toán",
+            "term": "thanh toán",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ở",
+            "term": "ở",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "quầy",
+            "term": "quầy",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "xếp hàng",
+            "zh": "排队",
+            "start": 1,
+            "end": 1
+          },
+          {
+            "vi": "thanh toán",
+            "zh": "结账",
+            "start": 3,
+            "end": 3
+          }
+        ]
+      },
+      {
+        "vi": "Nhân viên quét mã và đưa chúng tôi hóa đơn.",
+        "zh": "店员扫码，把账单递给我们。",
+        "tokens": [
+          {
+            "text": "Nhân viên",
+            "term": "nhân viên",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "quét mã",
+            "term": "quét mã",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đưa",
+            "term": "đưa",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "chúng tôi",
+            "term": "chúng tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "hóa đơn",
+            "term": "hóa đơn",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "nhân viên",
+            "zh": "店员",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "hóa đơn",
+            "zh": "账单",
+            "start": 5,
+            "end": 5
+          }
+        ]
+      },
+      {
+        "vi": "Tôi trả bằng thẻ, không dùng tiền mặt.",
+        "zh": "我用卡支付，不用现金。",
+        "tokens": [
+          {
+            "text": "Tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "trả",
+            "term": "trả",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "bằng thẻ",
+            "term": "bằng thẻ",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "không",
+            "term": "không",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "dùng",
+            "term": "dùng",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tiền mặt",
+            "term": "tiền mặt",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "bằng thẻ",
+            "zh": "用卡",
+            "start": 2,
+            "end": 2
+          },
+          {
+            "vi": "tiền mặt",
+            "zh": "现金",
+            "start": 5,
+            "end": 5
+          }
+        ]
+      },
+      {
+        "vi": "Chúng tôi xách túi về nhà và cất đồ vào tủ lạnh.",
+        "zh": "我们提着袋子回家，把东西放进冰箱。",
+        "tokens": [
+          {
+            "text": "Chúng tôi",
+            "term": "chúng tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "xách",
+            "term": "xách",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "túi",
+            "term": "túi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "về nhà",
+            "term": "về nhà",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "cất",
+            "term": "cất",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đồ",
+            "term": "đồ",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "vào",
+            "term": "vào",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tủ lạnh",
+            "term": "tủ lạnh",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "về nhà",
+            "zh": "回家",
+            "start": 3,
+            "end": 3
+          },
+          {
+            "vi": "tủ lạnh",
+            "zh": "冰箱",
+            "start": 8,
+            "end": 8
+          }
+        ]
+      },
+      {
+        "vi": "Đi siêu thị cùng nhau rất vui.",
+        "zh": "一起去超市很开心。",
+        "tokens": [
+          {
+            "text": "Đi",
+            "term": "đi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "siêu thị",
+            "term": "siêu thị",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "cùng nhau",
+            "term": "cùng nhau",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "rất",
+            "term": "rất",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "vui",
+            "term": "vui",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "cùng nhau",
+            "zh": "一起",
+            "start": 2,
+            "end": 2
+          }
+        ]
+      }
+    ],
+    "wordCount": 75,
+    "syllableCount": 108
+  },
+  {
+    "id": "a1-ordering-food",
+    "level": "A1",
+    "topic": "日常生活",
+    "title": "Gọi món ở quán ăn",
+    "titleZh": "在餐馆点餐",
+    "summary": "和朋友在小餐馆点粉、饮料和甜点，吃完后一起分摊账单。",
+    "minutes": 4,
+    "cover": {
+      "emoji": "🍜",
+      "from": "#D9A15B",
+      "to": "#8C4B2A"
+    },
+    "nouns": [
+      {
+        "vi": "bữa tối",
+        "zh": "晚饭",
+        "term": "bữa tối"
+      },
+      {
+        "vi": "bạn",
+        "zh": "朋友",
+        "term": "bạn"
+      },
+      {
+        "vi": "quán ăn",
+        "zh": "餐馆",
+        "term": "quán ăn"
+      },
+      {
+        "vi": "nhân viên",
+        "zh": "店员",
+        "term": "nhân viên"
+      },
+      {
+        "vi": "thực đơn",
+        "zh": "菜单",
+        "term": "thực đơn"
+      },
+      {
+        "vi": "phở bò",
+        "zh": "牛肉粉",
+        "term": "phở bò"
+      },
+      {
+        "vi": "trà đá",
+        "zh": "冰茶",
+        "term": "trà đá"
+      },
+      {
+        "vi": "cơm gà",
+        "zh": "鸡肉饭",
+        "term": "cơm gà"
+      },
+      {
+        "vi": "nước cam",
+        "zh": "橙汁",
+        "term": "nước cam"
+      },
+      {
+        "vi": "món ăn",
+        "zh": "菜",
+        "term": "món ăn"
+      },
+      {
+        "vi": "phút",
+        "zh": "分钟",
+        "term": "phút"
+      },
+      {
+        "vi": "phần",
+        "zh": "份",
+        "term": "phần"
+      },
+      {
+        "vi": "chè",
+        "zh": "甜汤",
+        "term": "chè"
+      },
+      {
+        "vi": "tiền",
+        "zh": "钱",
+        "term": "tiền"
+      },
+      {
+        "vi": "giá cả",
+        "zh": "价格",
+        "term": "giá cả"
+      }
+    ],
+    "sentences": [
+      {
+        "vi": "Tối qua, tôi đi ăn với hai người bạn.",
+        "zh": "昨天晚上，我和两个朋友去吃饭。",
+        "tokens": [
+          {
+            "text": "Tối qua",
+            "term": "tối qua",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đi ăn",
+            "term": "đi ăn",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "với",
+            "term": "với",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "hai",
+            "term": "hai",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "người bạn",
+            "term": "người bạn",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "tối qua",
+            "zh": "昨天晚上",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "đi ăn",
+            "zh": "去吃饭",
+            "start": 2,
+            "end": 2
+          }
+        ]
+      },
+      {
+        "vi": "Chúng tôi đến một quán ăn nhỏ gần nhà.",
+        "zh": "我们去了家附近的一家小餐馆。",
+        "tokens": [
+          {
+            "text": "Chúng tôi",
+            "term": "chúng tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đến",
+            "term": "đến",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "một",
+            "term": "một",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "quán ăn",
+            "term": "quán ăn",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "nhỏ",
+            "term": "nhỏ",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "gần nhà",
+            "term": "gần nhà",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "quán ăn",
+            "zh": "餐馆",
+            "start": 3,
+            "end": 3
+          },
+          {
+            "vi": "gần nhà",
+            "zh": "家附近",
+            "start": 5,
+            "end": 5
+          }
+        ]
+      },
+      {
+        "vi": "Nhân viên đưa thực đơn và hỏi chúng tôi muốn uống gì.",
+        "zh": "店员递来菜单，问我们想喝什么。",
+        "tokens": [
+          {
+            "text": "Nhân viên",
+            "term": "nhân viên",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đưa",
+            "term": "đưa",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "thực đơn",
+            "term": "thực đơn",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "hỏi",
+            "term": "hỏi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "chúng tôi",
+            "term": "chúng tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "muốn uống",
+            "term": "muốn uống",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "gì",
+            "term": "gì",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "thực đơn",
+            "zh": "菜单",
+            "start": 2,
+            "end": 2
+          },
+          {
+            "vi": "muốn uống",
+            "zh": "想喝",
+            "start": 6,
+            "end": 6
+          }
+        ]
+      },
+      {
+        "vi": "Tôi gọi một bát phở bò và một ly trà đá.",
+        "zh": "我点了一碗牛肉粉和一杯冰茶。",
+        "tokens": [
+          {
+            "text": "Tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "gọi",
+            "term": "gọi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "một",
+            "term": "một",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "bát",
+            "term": "bát",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "phở bò",
+            "term": "phở bò",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "một",
+            "term": "một",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ly",
+            "term": "ly",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "trà đá",
+            "term": "trà đá",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "phở bò",
+            "zh": "牛肉粉",
+            "start": 4,
+            "end": 4
+          },
+          {
+            "vi": "trà đá",
+            "zh": "冰茶",
+            "start": 8,
+            "end": 8
+          }
+        ]
+      },
+      {
+        "vi": "Bạn tôi gọi cơm gà và nước cam.",
+        "zh": "我的朋友点了鸡肉饭和橙汁。",
+        "tokens": [
+          {
+            "text": "Bạn",
+            "term": "bạn",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "gọi",
+            "term": "gọi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "cơm gà",
+            "term": "cơm gà",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "nước cam",
+            "term": "nước cam",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "cơm gà",
+            "zh": "鸡肉饭",
+            "start": 3,
+            "end": 3
+          },
+          {
+            "vi": "nước cam",
+            "zh": "橙汁",
+            "start": 5,
+            "end": 5
+          }
+        ]
+      },
+      {
+        "vi": "Món ăn được mang ra sau khoảng mười phút.",
+        "zh": "大约十分钟后，菜端上来了。",
+        "tokens": [
+          {
+            "text": "Món ăn",
+            "term": "món ăn",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "được",
+            "term": "được",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "mang ra",
+            "term": "mang ra",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "sau",
+            "term": "sau",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "khoảng mười phút",
+            "term": "khoảng mười phút",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "mang ra",
+            "zh": "端上来",
+            "start": 2,
+            "end": 2
+          },
+          {
+            "vi": "khoảng mười phút",
+            "zh": "大约十分钟",
+            "start": 4,
+            "end": 4
+          }
+        ]
+      },
+      {
+        "vi": "Phở rất nóng, thơm và ngon.",
+        "zh": "牛肉粉很热、很香、很好吃。",
+        "tokens": [
+          {
+            "text": "Phở",
+            "term": "phở",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "rất nóng",
+            "term": "rất nóng",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "thơm",
+            "term": "thơm",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ngon",
+            "term": "ngon",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "rất nóng",
+            "zh": "很热",
+            "start": 1,
+            "end": 1
+          }
+        ]
+      },
+      {
+        "vi": "Chúng tôi vừa ăn vừa nói chuyện về công việc.",
+        "zh": "我们一边吃一边聊工作。",
+        "tokens": [
+          {
+            "text": "Chúng tôi",
+            "term": "chúng tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "vừa ăn vừa nói chuyện",
+            "term": "vừa ăn vừa nói chuyện",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "về công việc",
+            "term": "về công việc",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "vừa ăn vừa nói chuyện",
+            "zh": "一边吃一边聊",
+            "start": 1,
+            "end": 1
+          },
+          {
+            "vi": "về công việc",
+            "zh": "关于工作",
+            "start": 2,
+            "end": 2
+          }
+        ]
+      },
+      {
+        "vi": "Khi ăn xong, tôi gọi thêm một phần chè.",
+        "zh": "吃完后，我又点了一份甜汤。",
+        "tokens": [
+          {
+            "text": "Khi",
+            "term": "khi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ăn xong",
+            "term": "ăn xong",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "gọi thêm",
+            "term": "gọi thêm",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "một phần",
+            "term": "một phần",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "chè",
+            "term": "chè",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "ăn xong",
+            "zh": "吃完",
+            "start": 1,
+            "end": 1
+          },
+          {
+            "vi": "gọi thêm",
+            "zh": "再点",
+            "start": 3,
+            "end": 3
+          },
+          {
+            "vi": "một phần",
+            "zh": "一份",
+            "start": 4,
+            "end": 4
+          }
+        ]
+      },
+      {
+        "vi": "Cuối bữa, chúng tôi chia tiền và ra về.",
+        "zh": "饭后，我们分摊账单，然后离开。",
+        "tokens": [
+          {
+            "text": "Cuối bữa",
+            "term": "cuối bữa",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "chúng tôi",
+            "term": "chúng tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "chia tiền",
+            "term": "chia tiền",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ra về",
+            "term": "ra về",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "cuối bữa",
+            "zh": "饭后",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "chia tiền",
+            "zh": "分摊账单",
+            "start": 2,
+            "end": 2
+          },
+          {
+            "vi": "ra về",
+            "zh": "离开",
+            "start": 4,
+            "end": 4
+          }
+        ]
+      },
+      {
+        "vi": "Quán này sạch và giá cả phải chăng.",
+        "zh": "这家店干净，价格也实惠。",
+        "tokens": [
+          {
+            "text": "Quán",
+            "term": "quán",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "này",
+            "term": "này",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "sạch",
+            "term": "sạch",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "giá cả phải chăng",
+            "term": "giá cả phải chăng",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "giá cả phải chăng",
+            "zh": "价格实惠",
+            "start": 4,
+            "end": 4
+          }
+        ]
+      }
+    ],
+    "wordCount": 64,
+    "syllableCount": 100
+  },
+  {
     "id": "a2-dalat-day",
     "level": "A2",
     "topic": "旅行",
@@ -4114,14 +6328,8 @@ window.VI_ARTICLES = [
         "zh": "到了下午，我去逛花园和夜市。",
         "tokens": [
           {
-            "text": "Chiều",
-            "term": "chiều",
-            "prefix": "",
-            "suffix": ""
-          },
-          {
-            "text": "đến",
-            "term": "đến",
+            "text": "Chiều đến",
+            "term": "chiều đến",
             "prefix": "",
             "suffix": ","
           },
@@ -4167,19 +6375,19 @@ window.VI_ARTICLES = [
             "vi": "chiều đến",
             "zh": "到了下午",
             "start": 0,
-            "end": 1
+            "end": 0
           },
           {
             "vi": "vườn hoa",
             "zh": "花园",
-            "start": 5,
-            "end": 5
+            "start": 4,
+            "end": 4
           },
           {
             "vi": "chợ đêm",
             "zh": "夜市",
-            "start": 7,
-            "end": 7
+            "start": 6,
+            "end": 6
           }
         ]
       },
@@ -4412,7 +6620,7 @@ window.VI_ARTICLES = [
         ]
       }
     ],
-    "wordCount": 79,
+    "wordCount": 78,
     "syllableCount": 111
   },
   {
@@ -4663,14 +6871,8 @@ window.VI_ARTICLES = [
             "suffix": ""
           },
           {
-            "text": "mở",
-            "term": "mở",
-            "prefix": "",
-            "suffix": ""
-          },
-          {
-            "text": "cửa",
-            "term": "cửa",
+            "text": "mở cửa",
+            "term": "mở cửa",
             "prefix": "",
             "suffix": ""
           },
@@ -4716,19 +6918,19 @@ window.VI_ARTICLES = [
             "vi": "mở cửa",
             "zh": "营业；开门",
             "start": 1,
-            "end": 2
+            "end": 1
           },
           {
             "vi": "từ sáng sớm",
             "zh": "从清早",
-            "start": 3,
-            "end": 5
+            "start": 2,
+            "end": 4
           },
           {
             "vi": "tối muộn",
             "zh": "深夜",
-            "start": 7,
-            "end": 8
+            "start": 6,
+            "end": 7
           }
         ]
       },
@@ -5203,7 +7405,7 @@ window.VI_ARTICLES = [
         ]
       }
     ],
-    "wordCount": 74,
+    "wordCount": 73,
     "syllableCount": 103
   },
   {
@@ -6653,14 +8855,8 @@ window.VI_ARTICLES = [
             "suffix": ""
           },
           {
-            "text": "ăn",
-            "term": "ăn",
-            "prefix": "",
-            "suffix": ""
-          },
-          {
-            "text": "cơm",
-            "term": "cơm",
+            "text": "ăn cơm",
+            "term": "ăn cơm",
             "prefix": "",
             "suffix": ""
           },
@@ -6711,19 +8907,19 @@ window.VI_ARTICLES = [
           {
             "vi": "nói rằng",
             "zh": "说……",
-            "start": 4,
-            "end": 4
+            "start": 3,
+            "end": 3
           },
           {
             "vi": "ngon hơn",
             "zh": "更好吃",
-            "start": 8,
-            "end": 8
+            "start": 7,
+            "end": 7
           }
         ]
       }
     ],
-    "wordCount": 76,
+    "wordCount": 75,
     "syllableCount": 106
   },
   {
@@ -6888,20 +9084,8 @@ window.VI_ARTICLES = [
             "suffix": ""
           },
           {
-            "text": "khoảng",
-            "term": "khoảng",
-            "prefix": "",
-            "suffix": ""
-          },
-          {
-            "text": "mười",
-            "term": "mười",
-            "prefix": "",
-            "suffix": ""
-          },
-          {
-            "text": "phút",
-            "term": "phút",
+            "text": "khoảng mười phút",
+            "term": "khoảng mười phút",
             "prefix": "",
             "suffix": ""
           },
@@ -6922,8 +9106,8 @@ window.VI_ARTICLES = [
           {
             "vi": "đi bộ",
             "zh": "走路",
-            "start": 7,
-            "end": 7
+            "start": 5,
+            "end": 5
           }
         ]
       },
@@ -7484,8 +9668,2566 @@ window.VI_ARTICLES = [
         ]
       }
     ],
-    "wordCount": 80,
+    "wordCount": 78,
     "syllableCount": 113
+  },
+  {
+    "id": "a2-part-time-job",
+    "level": "A2",
+    "topic": "工作",
+    "title": "Tìm việc làm thêm",
+    "titleZh": "找兼职",
+    "summary": "看招聘信息、投简历、打电话询问、参加面试，最后等到录用通知。",
+    "minutes": 5,
+    "cover": {
+      "emoji": "📄",
+      "from": "#9FB6C9",
+      "to": "#3A566B"
+    },
+    "nouns": [
+      {
+        "vi": "tuần",
+        "zh": "星期",
+        "term": "tuần"
+      },
+      {
+        "vi": "công việc",
+        "zh": "工作",
+        "term": "công việc"
+      },
+      {
+        "vi": "buổi tối",
+        "zh": "晚上",
+        "term": "buổi tối"
+      },
+      {
+        "vi": "tin tuyển dụng",
+        "zh": "招聘信息",
+        "term": "tin tuyển dụng"
+      },
+      {
+        "vi": "mạng",
+        "zh": "网络",
+        "term": "mạng"
+      },
+      {
+        "vi": "hồ sơ",
+        "zh": "简历",
+        "term": "hồ sơ"
+      },
+      {
+        "vi": "quán cà phê",
+        "zh": "咖啡馆",
+        "term": "quán cà phê"
+      },
+      {
+        "vi": "người phục vụ",
+        "zh": "服务员",
+        "term": "người phục vụ"
+      },
+      {
+        "vi": "cuối tuần",
+        "zh": "周末",
+        "term": "cuối tuần"
+      },
+      {
+        "vi": "giờ làm việc",
+        "zh": "工作时间",
+        "term": "giờ làm việc"
+      },
+      {
+        "vi": "mức lương",
+        "zh": "工资",
+        "term": "mức lương"
+      },
+      {
+        "vi": "người quản lý",
+        "zh": "经理",
+        "term": "người quản lý"
+      },
+      {
+        "vi": "buổi phỏng vấn",
+        "zh": "面试",
+        "term": "buổi phỏng vấn"
+      },
+      {
+        "vi": "kinh nghiệm",
+        "zh": "经验",
+        "term": "kinh nghiệm"
+      },
+      {
+        "vi": "cửa hàng sách",
+        "zh": "书店",
+        "term": "cửa hàng sách"
+      },
+      {
+        "vi": "thu nhập",
+        "zh": "收入",
+        "term": "thu nhập"
+      }
+    ],
+    "sentences": [
+      {
+        "vi": "Hai tuần nay, tôi đang tìm một công việc làm thêm vào buổi tối.",
+        "zh": "这两周，我一直在找一份晚上的兼职。",
+        "tokens": [
+          {
+            "text": "Hai tuần nay",
+            "term": "hai tuần nay",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đang tìm",
+            "term": "đang tìm",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "một",
+            "term": "một",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "công việc làm thêm",
+            "term": "công việc làm thêm",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "vào buổi tối",
+            "term": "vào buổi tối",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "hai tuần nay",
+            "zh": "这两周",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "đang tìm",
+            "zh": "正在找",
+            "start": 2,
+            "end": 2
+          },
+          {
+            "vi": "công việc làm thêm",
+            "zh": "兼职工作",
+            "start": 4,
+            "end": 4
+          },
+          {
+            "vi": "vào buổi tối",
+            "zh": "在晚上",
+            "start": 5,
+            "end": 5
+          }
+        ]
+      },
+      {
+        "vi": "Tôi đọc tin tuyển dụng trên mạng và gửi hồ sơ cho vài công ty.",
+        "zh": "我在网上看招聘信息，向几家公司投了简历。",
+        "tokens": [
+          {
+            "text": "Tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đọc",
+            "term": "đọc",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tin tuyển dụng",
+            "term": "tin tuyển dụng",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "trên mạng",
+            "term": "trên mạng",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "gửi hồ sơ",
+            "term": "gửi hồ sơ",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "cho",
+            "term": "cho",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "vài",
+            "term": "vài",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "công ty",
+            "term": "công ty",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "tin tuyển dụng",
+            "zh": "招聘信息",
+            "start": 2,
+            "end": 2
+          },
+          {
+            "vi": "trên mạng",
+            "zh": "在网上",
+            "start": 3,
+            "end": 3
+          },
+          {
+            "vi": "gửi hồ sơ",
+            "zh": "投简历",
+            "start": 5,
+            "end": 5
+          }
+        ]
+      },
+      {
+        "vi": "Một quán cà phê gần nhà cần người phục vụ vào cuối tuần.",
+        "zh": "家附近一家咖啡馆周末需要服务员。",
+        "tokens": [
+          {
+            "text": "Một",
+            "term": "một",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "quán cà phê",
+            "term": "quán cà phê",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "gần nhà",
+            "term": "gần nhà",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "cần",
+            "term": "cần",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "người phục vụ",
+            "term": "người phục vụ",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "vào",
+            "term": "vào",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "cuối tuần",
+            "term": "cuối tuần",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "quán cà phê",
+            "zh": "咖啡馆",
+            "start": 1,
+            "end": 1
+          },
+          {
+            "vi": "người phục vụ",
+            "zh": "服务员",
+            "start": 4,
+            "end": 4
+          },
+          {
+            "vi": "cuối tuần",
+            "zh": "周末",
+            "start": 6,
+            "end": 6
+          }
+        ]
+      },
+      {
+        "vi": "Tôi gọi điện để hỏi về giờ làm việc và mức lương.",
+        "zh": "我打电话询问工作时间和工资。",
+        "tokens": [
+          {
+            "text": "Tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "gọi điện",
+            "term": "gọi điện",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "để",
+            "term": "để",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "hỏi",
+            "term": "hỏi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "về",
+            "term": "về",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "giờ làm việc",
+            "term": "giờ làm việc",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "mức lương",
+            "term": "mức lương",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "gọi điện",
+            "zh": "打电话",
+            "start": 1,
+            "end": 1
+          },
+          {
+            "vi": "giờ làm việc",
+            "zh": "工作时间",
+            "start": 5,
+            "end": 5
+          },
+          {
+            "vi": "mức lương",
+            "zh": "工资",
+            "start": 7,
+            "end": 7
+          }
+        ]
+      },
+      {
+        "vi": "Người quản lý hẹn tôi đến phỏng vấn vào chiều thứ ba.",
+        "zh": "经理约我星期二下午去面试。",
+        "tokens": [
+          {
+            "text": "Người quản lý",
+            "term": "người quản lý",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "hẹn",
+            "term": "hẹn",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đến",
+            "term": "đến",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "phỏng vấn",
+            "term": "phỏng vấn",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "vào",
+            "term": "vào",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "chiều thứ ba",
+            "term": "chiều thứ ba",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "người quản lý",
+            "zh": "经理",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "phỏng vấn",
+            "zh": "面试",
+            "start": 4,
+            "end": 4
+          },
+          {
+            "vi": "chiều thứ ba",
+            "zh": "星期二下午",
+            "start": 6,
+            "end": 6
+          }
+        ]
+      },
+      {
+        "vi": "Buổi phỏng vấn diễn ra nhanh và thoải mái.",
+        "zh": "面试进行得很快，也很轻松。",
+        "tokens": [
+          {
+            "text": "Buổi phỏng vấn",
+            "term": "buổi phỏng vấn",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "diễn ra",
+            "term": "diễn ra",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "nhanh",
+            "term": "nhanh",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "thoải mái",
+            "term": "thoải mái",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "buổi phỏng vấn",
+            "zh": "面试",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "thoải mái",
+            "zh": "轻松",
+            "start": 4,
+            "end": 4
+          }
+        ]
+      },
+      {
+        "vi": "Anh ấy hỏi tôi đã có kinh nghiệm làm việc chưa.",
+        "zh": "他问我有没有工作经验。",
+        "tokens": [
+          {
+            "text": "Anh",
+            "term": "anh",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ấy",
+            "term": "ấy",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "hỏi",
+            "term": "hỏi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đã",
+            "term": "đã",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "có",
+            "term": "có",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "kinh nghiệm",
+            "term": "kinh nghiệm",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "làm việc",
+            "term": "làm việc",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "chưa",
+            "term": "chưa",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "kinh nghiệm",
+            "zh": "经验",
+            "start": 6,
+            "end": 6
+          },
+          {
+            "vi": "làm việc",
+            "zh": "工作",
+            "start": 7,
+            "end": 7
+          }
+        ]
+      },
+      {
+        "vi": "Tôi trả lời rằng tôi từng làm việc ở một cửa hàng sách.",
+        "zh": "我回答说，我曾经在一家书店工作过。",
+        "tokens": [
+          {
+            "text": "Tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "trả lời",
+            "term": "trả lời",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "rằng",
+            "term": "rằng",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "từng",
+            "term": "từng",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "làm việc",
+            "term": "làm việc",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ở",
+            "term": "ở",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "một",
+            "term": "một",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "cửa hàng sách",
+            "term": "cửa hàng sách",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "trả lời",
+            "zh": "回答",
+            "start": 1,
+            "end": 1
+          },
+          {
+            "vi": "cửa hàng sách",
+            "zh": "书店",
+            "start": 8,
+            "end": 8
+          }
+        ]
+      },
+      {
+        "vi": "Hai ngày sau, tôi nhận được tin mình được nhận.",
+        "zh": "两天后，我收到了录用消息。",
+        "tokens": [
+          {
+            "text": "Hai ngày sau",
+            "term": "hai ngày sau",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "nhận được tin",
+            "term": "nhận được tin",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "mình",
+            "term": "mình",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "được",
+            "term": "được",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "nhận",
+            "term": "nhận",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "hai ngày sau",
+            "zh": "两天后",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "nhận được tin",
+            "zh": "收到消息",
+            "start": 2,
+            "end": 2
+          }
+        ]
+      },
+      {
+        "vi": "Tôi rất vui vì có thể vừa học vừa kiếm thêm thu nhập.",
+        "zh": "我很高兴，因为可以一边学习一边多赚些收入。",
+        "tokens": [
+          {
+            "text": "Tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "rất",
+            "term": "rất",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "vui",
+            "term": "vui",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "vì",
+            "term": "vì",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "có thể",
+            "term": "có thể",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "vừa học vừa kiếm thêm",
+            "term": "vừa học vừa kiếm thêm",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "thu nhập",
+            "term": "thu nhập",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "vừa học vừa kiếm thêm",
+            "zh": "一边学习一边多赚",
+            "start": 5,
+            "end": 5
+          },
+          {
+            "vi": "thu nhập",
+            "zh": "收入",
+            "start": 6,
+            "end": 6
+          }
+        ]
+      }
+    ],
+    "wordCount": 73,
+    "syllableCount": 122
+  },
+  {
+    "id": "a2-weekly-meeting",
+    "level": "A2",
+    "topic": "工作",
+    "title": "Cuộc họp nhóm đầu tuần",
+    "titleZh": "周一组会",
+    "summary": "周一的短会：汇报进度、讨论截止日期和预算、分配任务，最后记下要做的事。",
+    "minutes": 5,
+    "cover": {
+      "emoji": "🗓️",
+      "from": "#9BB7C4",
+      "to": "#345565"
+    },
+    "nouns": [
+      {
+        "vi": "thứ hai",
+        "zh": "星期一",
+        "term": "thứ hai"
+      },
+      {
+        "vi": "nhóm",
+        "zh": "小组",
+        "term": "nhóm"
+      },
+      {
+        "vi": "cuộc họp",
+        "zh": "会议",
+        "term": "cuộc họp"
+      },
+      {
+        "vi": "phòng họp",
+        "zh": "会议室",
+        "term": "phòng họp"
+      },
+      {
+        "vi": "máy tính",
+        "zh": "电脑",
+        "term": "máy tính"
+      },
+      {
+        "vi": "trưởng nhóm",
+        "zh": "组长",
+        "term": "trưởng nhóm"
+      },
+      {
+        "vi": "thông báo",
+        "zh": "通知",
+        "term": "thông báo"
+      },
+      {
+        "vi": "tiến độ",
+        "zh": "进度",
+        "term": "tiến độ"
+      },
+      {
+        "vi": "kế hoạch",
+        "zh": "计划",
+        "term": "kế hoạch"
+      },
+      {
+        "vi": "dự án",
+        "zh": "项目",
+        "term": "dự án"
+      },
+      {
+        "vi": "câu hỏi",
+        "zh": "问题",
+        "term": "câu hỏi"
+      },
+      {
+        "vi": "thời hạn",
+        "zh": "截止日期",
+        "term": "thời hạn"
+      },
+      {
+        "vi": "ngân sách",
+        "zh": "预算",
+        "term": "ngân sách"
+      },
+      {
+        "vi": "vấn đề",
+        "zh": "问题",
+        "term": "vấn đề"
+      },
+      {
+        "vi": "nhiệm vụ",
+        "zh": "任务",
+        "term": "nhiệm vụ"
+      },
+      {
+        "vi": "việc",
+        "zh": "事情",
+        "term": "việc"
+      },
+      {
+        "vi": "ghi chú",
+        "zh": "笔记",
+        "term": "ghi chú"
+      },
+      {
+        "vi": "buổi họp",
+        "zh": "会议",
+        "term": "buổi họp"
+      }
+    ],
+    "sentences": [
+      {
+        "vi": "Sáng thứ hai, nhóm của tôi có một cuộc họp ngắn.",
+        "zh": "星期一早上，我们小组开了一个短会。",
+        "tokens": [
+          {
+            "text": "Sáng thứ hai",
+            "term": "sáng thứ hai",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "nhóm",
+            "term": "nhóm",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "của",
+            "term": "của",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "có",
+            "term": "có",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "một",
+            "term": "một",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "cuộc họp",
+            "term": "cuộc họp",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ngắn",
+            "term": "ngắn",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "sáng thứ hai",
+            "zh": "星期一早上",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "cuộc họp",
+            "zh": "会议",
+            "start": 6,
+            "end": 6
+          }
+        ]
+      },
+      {
+        "vi": "Mọi người đến phòng họp đúng giờ và mang theo máy tính.",
+        "zh": "大家准时到会议室，并带上电脑。",
+        "tokens": [
+          {
+            "text": "Mọi người",
+            "term": "mọi người",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đến",
+            "term": "đến",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "phòng họp",
+            "term": "phòng họp",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đúng giờ",
+            "term": "đúng giờ",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "mang theo",
+            "term": "mang theo",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "máy tính",
+            "term": "máy tính",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "phòng họp",
+            "zh": "会议室",
+            "start": 2,
+            "end": 2
+          },
+          {
+            "vi": "đúng giờ",
+            "zh": "准时",
+            "start": 3,
+            "end": 3
+          },
+          {
+            "vi": "mang theo",
+            "zh": "随身带",
+            "start": 5,
+            "end": 5
+          }
+        ]
+      },
+      {
+        "vi": "Trưởng nhóm mở cuộc họp bằng một vài thông báo.",
+        "zh": "组长用几条通知开始了会议。",
+        "tokens": [
+          {
+            "text": "Trưởng nhóm",
+            "term": "trưởng nhóm",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "mở",
+            "term": "mở",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "cuộc họp",
+            "term": "cuộc họp",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "bằng",
+            "term": "bằng",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "một vài",
+            "term": "một vài",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "thông báo",
+            "term": "thông báo",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "trưởng nhóm",
+            "zh": "组长",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "một vài",
+            "zh": "几条",
+            "start": 4,
+            "end": 4
+          },
+          {
+            "vi": "thông báo",
+            "zh": "通知",
+            "start": 5,
+            "end": 5
+          }
+        ]
+      },
+      {
+        "vi": "Sau đó, mỗi người báo cáo tiến độ công việc của mình.",
+        "zh": "随后，每个人汇报自己的工作进度。",
+        "tokens": [
+          {
+            "text": "Sau đó",
+            "term": "sau đó",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "mỗi",
+            "term": "mỗi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "người",
+            "term": "người",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "báo cáo",
+            "term": "báo cáo",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tiến độ",
+            "term": "tiến độ",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "công việc",
+            "term": "công việc",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "của",
+            "term": "của",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "mình",
+            "term": "mình",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "sau đó",
+            "zh": "随后",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "báo cáo",
+            "zh": "汇报",
+            "start": 3,
+            "end": 3
+          },
+          {
+            "vi": "tiến độ",
+            "zh": "进度",
+            "start": 4,
+            "end": 4
+          }
+        ]
+      },
+      {
+        "vi": "Tôi trình bày kế hoạch cho dự án mới trong mười phút.",
+        "zh": "我用十分钟介绍了新项目的计划。",
+        "tokens": [
+          {
+            "text": "Tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "trình bày",
+            "term": "trình bày",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "kế hoạch",
+            "term": "kế hoạch",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "cho",
+            "term": "cho",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "dự án mới",
+            "term": "dự án mới",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "trong",
+            "term": "trong",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "mười",
+            "term": "mười",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "phút",
+            "term": "phút",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "trình bày",
+            "zh": "介绍",
+            "start": 1,
+            "end": 1
+          },
+          {
+            "vi": "kế hoạch",
+            "zh": "计划",
+            "start": 2,
+            "end": 2
+          },
+          {
+            "vi": "dự án mới",
+            "zh": "新项目",
+            "start": 4,
+            "end": 4
+          }
+        ]
+      },
+      {
+        "vi": "Một đồng nghiệp đặt câu hỏi về thời hạn và ngân sách.",
+        "zh": "一位同事询问了截止日期和预算。",
+        "tokens": [
+          {
+            "text": "Một",
+            "term": "một",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đồng nghiệp",
+            "term": "đồng nghiệp",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đặt câu hỏi",
+            "term": "đặt câu hỏi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "về",
+            "term": "về",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "thời hạn",
+            "term": "thời hạn",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ngân sách",
+            "term": "ngân sách",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "đặt câu hỏi",
+            "zh": "提问",
+            "start": 2,
+            "end": 2
+          },
+          {
+            "vi": "thời hạn",
+            "zh": "截止日期",
+            "start": 4,
+            "end": 4
+          },
+          {
+            "vi": "ngân sách",
+            "zh": "预算",
+            "start": 6,
+            "end": 6
+          }
+        ]
+      },
+      {
+        "vi": "Chúng tôi thảo luận và thống nhất cách giải quyết vấn đề.",
+        "zh": "我们一起讨论，并商定了解决问题的办法。",
+        "tokens": [
+          {
+            "text": "Chúng tôi",
+            "term": "chúng tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "thảo luận",
+            "term": "thảo luận",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "thống nhất",
+            "term": "thống nhất",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "cách",
+            "term": "cách",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "giải quyết vấn đề",
+            "term": "giải quyết vấn đề",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "thảo luận",
+            "zh": "讨论",
+            "start": 1,
+            "end": 1
+          },
+          {
+            "vi": "thống nhất",
+            "zh": "商定",
+            "start": 3,
+            "end": 3
+          },
+          {
+            "vi": "giải quyết vấn đề",
+            "zh": "解决问题",
+            "start": 5,
+            "end": 5
+          }
+        ]
+      },
+      {
+        "vi": "Trưởng nhóm ghi lại những việc cần làm và phân công nhiệm vụ.",
+        "zh": "组长记下要做的事，并分配任务。",
+        "tokens": [
+          {
+            "text": "Trưởng nhóm",
+            "term": "trưởng nhóm",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ghi lại",
+            "term": "ghi lại",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "những",
+            "term": "những",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "việc",
+            "term": "việc",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "cần",
+            "term": "cần",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "làm",
+            "term": "làm",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "phân công nhiệm vụ",
+            "term": "phân công nhiệm vụ",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "ghi lại",
+            "zh": "记下",
+            "start": 1,
+            "end": 1
+          },
+          {
+            "vi": "phân công nhiệm vụ",
+            "zh": "分配任务",
+            "start": 7,
+            "end": 7
+          }
+        ]
+      },
+      {
+        "vi": "Cuộc họp kết thúc sau khoảng bốn mươi phút.",
+        "zh": "会议大约四十分钟后结束。",
+        "tokens": [
+          {
+            "text": "Cuộc họp",
+            "term": "cuộc họp",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "kết thúc",
+            "term": "kết thúc",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "sau",
+            "term": "sau",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "khoảng",
+            "term": "khoảng",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "bốn mươi phút",
+            "term": "bốn mươi phút",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "kết thúc",
+            "zh": "结束",
+            "start": 1,
+            "end": 1
+          },
+          {
+            "vi": "bốn mươi phút",
+            "zh": "四十分钟",
+            "start": 4,
+            "end": 4
+          }
+        ]
+      },
+      {
+        "vi": "Tôi ghi chú cẩn thận để không quên việc quan trọng.",
+        "zh": "我认真做笔记，以免忘记重要的事。",
+        "tokens": [
+          {
+            "text": "Tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ghi chú",
+            "term": "ghi chú",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "cẩn thận",
+            "term": "cẩn thận",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "để",
+            "term": "để",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "không",
+            "term": "không",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "quên",
+            "term": "quên",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "việc quan trọng",
+            "term": "việc quan trọng",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "ghi chú",
+            "zh": "做笔记",
+            "start": 1,
+            "end": 1
+          },
+          {
+            "vi": "việc quan trọng",
+            "zh": "重要的事",
+            "start": 6,
+            "end": 6
+          }
+        ]
+      },
+      {
+        "vi": "Buổi họp giúp cả nhóm làm việc rõ ràng và hiệu quả hơn.",
+        "zh": "这次会议让整个团队工作得更清楚、更高效。",
+        "tokens": [
+          {
+            "text": "Buổi họp",
+            "term": "buổi họp",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "giúp",
+            "term": "giúp",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "cả",
+            "term": "cả",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "nhóm",
+            "term": "nhóm",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "làm việc",
+            "term": "làm việc",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "rõ ràng",
+            "term": "rõ ràng",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "hiệu quả",
+            "term": "hiệu quả",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "hơn",
+            "term": "hơn",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "buổi họp",
+            "zh": "会议",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "hiệu quả",
+            "zh": "高效",
+            "start": 7,
+            "end": 7
+          }
+        ]
+      }
+    ],
+    "wordCount": 79,
+    "syllableCount": 127
+  },
+  {
+    "id": "a2-moving-apartment",
+    "level": "A2",
+    "topic": "日常生活",
+    "title": "Chuyển nhà",
+    "titleZh": "搬家",
+    "summary": "从旧房子搬到离公司更近的新公寓：找房、看房、打包、搬家具，再慢慢整理。",
+    "minutes": 5,
+    "cover": {
+      "emoji": "📦",
+      "from": "#C7AE8A",
+      "to": "#6B5235"
+    },
+    "nouns": [
+      {
+        "vi": "tháng",
+        "zh": "月份",
+        "term": "tháng"
+      },
+      {
+        "vi": "căn hộ",
+        "zh": "公寓",
+        "term": "căn hộ"
+      },
+      {
+        "vi": "chỗ làm",
+        "zh": "工作地点",
+        "term": "chỗ làm"
+      },
+      {
+        "vi": "trung tâm",
+        "zh": "市中心",
+        "term": "trung tâm"
+      },
+      {
+        "vi": "phòng",
+        "zh": "房间",
+        "term": "phòng"
+      },
+      {
+        "vi": "mạng",
+        "zh": "网络",
+        "term": "mạng"
+      },
+      {
+        "vi": "ban công",
+        "zh": "阳台",
+        "term": "ban công"
+      },
+      {
+        "vi": "ánh sáng",
+        "zh": "光线",
+        "term": "ánh sáng"
+      },
+      {
+        "vi": "giá thuê",
+        "zh": "租金",
+        "term": "giá thuê"
+      },
+      {
+        "vi": "thời gian",
+        "zh": "时间",
+        "term": "thời gian"
+      },
+      {
+        "vi": "xe tải",
+        "zh": "货车",
+        "term": "xe tải"
+      },
+      {
+        "vi": "sách",
+        "zh": "书",
+        "term": "sách"
+      },
+      {
+        "vi": "quần áo",
+        "zh": "衣服",
+        "term": "quần áo"
+      },
+      {
+        "vi": "bàn",
+        "zh": "桌子",
+        "term": "bàn"
+      },
+      {
+        "vi": "ghế",
+        "zh": "椅子",
+        "term": "ghế"
+      },
+      {
+        "vi": "tủ",
+        "zh": "柜子",
+        "term": "tủ"
+      },
+      {
+        "vi": "nhà mới",
+        "zh": "新家",
+        "term": "nhà mới"
+      },
+      {
+        "vi": "nơi ở",
+        "zh": "住处",
+        "term": "nơi ở"
+      }
+    ],
+    "sentences": [
+      {
+        "vi": "Tháng trước, tôi chuyển đến một căn hộ mới gần chỗ làm.",
+        "zh": "上个月，我搬到了公司附近的一套新公寓。",
+        "tokens": [
+          {
+            "text": "Tháng trước",
+            "term": "tháng trước",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "chuyển đến",
+            "term": "chuyển đến",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "một",
+            "term": "một",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "căn hộ",
+            "term": "căn hộ",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "mới",
+            "term": "mới",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "gần",
+            "term": "gần",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "chỗ làm",
+            "term": "chỗ làm",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "tháng trước",
+            "zh": "上个月",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "chuyển đến",
+            "zh": "搬到",
+            "start": 2,
+            "end": 2
+          },
+          {
+            "vi": "căn hộ",
+            "zh": "公寓",
+            "start": 4,
+            "end": 4
+          },
+          {
+            "vi": "chỗ làm",
+            "zh": "工作地点",
+            "start": 7,
+            "end": 7
+          }
+        ]
+      },
+      {
+        "vi": "Căn hộ cũ hơi nhỏ và xa trung tâm, nên tôi muốn thay đổi.",
+        "zh": "旧公寓有点小，离市中心也远，所以我想换个地方。",
+        "tokens": [
+          {
+            "text": "Căn hộ",
+            "term": "căn hộ",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "cũ",
+            "term": "cũ",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "hơi",
+            "term": "hơi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "nhỏ",
+            "term": "nhỏ",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "xa trung tâm",
+            "term": "xa trung tâm",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "nên",
+            "term": "nên",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "muốn",
+            "term": "muốn",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "thay đổi",
+            "term": "thay đổi",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "xa trung tâm",
+            "zh": "离市中心远",
+            "start": 5,
+            "end": 5
+          },
+          {
+            "vi": "thay đổi",
+            "zh": "改变",
+            "start": 9,
+            "end": 9
+          }
+        ]
+      },
+      {
+        "vi": "Tôi tìm phòng trên mạng và đi xem ba nơi.",
+        "zh": "我在网上找房子，去看了三个地方。",
+        "tokens": [
+          {
+            "text": "Tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tìm phòng",
+            "term": "tìm phòng",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "trên mạng",
+            "term": "trên mạng",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đi",
+            "term": "đi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "xem",
+            "term": "xem",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ba",
+            "term": "ba",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "nơi",
+            "term": "nơi",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "tìm phòng",
+            "zh": "找房子",
+            "start": 1,
+            "end": 1
+          },
+          {
+            "vi": "trên mạng",
+            "zh": "在网上",
+            "start": 2,
+            "end": 2
+          }
+        ]
+      },
+      {
+        "vi": "Cuối cùng, tôi chọn một căn hộ có ban công và ánh sáng tốt.",
+        "zh": "最后，我选了一套有阳台、采光好的公寓。",
+        "tokens": [
+          {
+            "text": "Cuối cùng",
+            "term": "cuối cùng",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "chọn",
+            "term": "chọn",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "một",
+            "term": "một",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "căn hộ",
+            "term": "căn hộ",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "có",
+            "term": "có",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ban công",
+            "term": "ban công",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ánh sáng",
+            "term": "ánh sáng",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tốt",
+            "term": "tốt",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "cuối cùng",
+            "zh": "最后",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "ban công",
+            "zh": "阳台",
+            "start": 6,
+            "end": 6
+          },
+          {
+            "vi": "ánh sáng",
+            "zh": "采光",
+            "start": 8,
+            "end": 8
+          }
+        ]
+      },
+      {
+        "vi": "Giá thuê cao hơn một chút, nhưng tôi tiết kiệm được thời gian đi lại.",
+        "zh": "租金高了一点，但我省下了通勤时间。",
+        "tokens": [
+          {
+            "text": "Giá thuê",
+            "term": "giá thuê",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "cao hơn",
+            "term": "cao hơn",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "một chút",
+            "term": "một chút",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "nhưng",
+            "term": "nhưng",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tiết kiệm được thời gian",
+            "term": "tiết kiệm được thời gian",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đi lại",
+            "term": "đi lại",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "giá thuê",
+            "zh": "租金",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "cao hơn",
+            "zh": "更高",
+            "start": 1,
+            "end": 1
+          },
+          {
+            "vi": "một chút",
+            "zh": "一点",
+            "start": 2,
+            "end": 2
+          },
+          {
+            "vi": "tiết kiệm được thời gian",
+            "zh": "节省时间",
+            "start": 5,
+            "end": 5
+          },
+          {
+            "vi": "đi lại",
+            "zh": "通勤",
+            "start": 6,
+            "end": 6
+          }
+        ]
+      },
+      {
+        "vi": "Ngày chuyển nhà, tôi thuê một chiếc xe tải nhỏ.",
+        "zh": "搬家那天，我租了一辆小货车。",
+        "tokens": [
+          {
+            "text": "Ngày",
+            "term": "ngày",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "chuyển nhà",
+            "term": "chuyển nhà",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "thuê",
+            "term": "thuê",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "một",
+            "term": "một",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "chiếc",
+            "term": "chiếc",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "xe tải",
+            "term": "xe tải",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "nhỏ",
+            "term": "nhỏ",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "chuyển nhà",
+            "zh": "搬家",
+            "start": 1,
+            "end": 1
+          },
+          {
+            "vi": "xe tải",
+            "zh": "货车",
+            "start": 6,
+            "end": 6
+          }
+        ]
+      },
+      {
+        "vi": "Bạn bè đến giúp tôi đóng gói sách và quần áo.",
+        "zh": "朋友们来帮我打包书和衣服。",
+        "tokens": [
+          {
+            "text": "Bạn bè",
+            "term": "bạn bè",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đến",
+            "term": "đến",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "giúp",
+            "term": "giúp",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đóng gói",
+            "term": "đóng gói",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "sách",
+            "term": "sách",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "quần áo",
+            "term": "quần áo",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "đóng gói",
+            "zh": "打包",
+            "start": 4,
+            "end": 4
+          },
+          {
+            "vi": "quần áo",
+            "zh": "衣服",
+            "start": 7,
+            "end": 7
+          }
+        ]
+      },
+      {
+        "vi": "Chúng tôi mang bàn, ghế và tủ vào nhà mới.",
+        "zh": "我们把桌子、椅子和柜子搬进新家。",
+        "tokens": [
+          {
+            "text": "Chúng tôi",
+            "term": "chúng tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "mang",
+            "term": "mang",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "bàn",
+            "term": "bàn",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "ghế",
+            "term": "ghế",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "tủ",
+            "term": "tủ",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "vào",
+            "term": "vào",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "nhà mới",
+            "term": "nhà mới",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "nhà mới",
+            "zh": "新家",
+            "start": 7,
+            "end": 7
+          }
+        ]
+      },
+      {
+        "vi": "Sau khi dọn xong, chúng tôi ăn tối và nghỉ ngơi.",
+        "zh": "收拾完后，我们吃晚饭，然后休息。",
+        "tokens": [
+          {
+            "text": "Sau khi",
+            "term": "sau khi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "dọn xong",
+            "term": "dọn xong",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "chúng tôi",
+            "term": "chúng tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "ăn tối",
+            "term": "ăn tối",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "và",
+            "term": "và",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "nghỉ ngơi",
+            "term": "nghỉ ngơi",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "sau khi",
+            "zh": "在……之后",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "dọn xong",
+            "zh": "收拾完",
+            "start": 1,
+            "end": 1
+          },
+          {
+            "vi": "ăn tối",
+            "zh": "吃晚饭",
+            "start": 3,
+            "end": 3
+          },
+          {
+            "vi": "nghỉ ngơi",
+            "zh": "休息",
+            "start": 5,
+            "end": 5
+          }
+        ]
+      },
+      {
+        "vi": "Tôi mất vài ngày để sắp xếp lại mọi thứ.",
+        "zh": "我花了几天时间重新整理所有东西。",
+        "tokens": [
+          {
+            "text": "Tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "mất",
+            "term": "mất",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "vài ngày",
+            "term": "vài ngày",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "để",
+            "term": "để",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "sắp xếp",
+            "term": "sắp xếp",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "lại",
+            "term": "lại",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "mọi thứ",
+            "term": "mọi thứ",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "vài ngày",
+            "zh": "几天",
+            "start": 2,
+            "end": 2
+          },
+          {
+            "vi": "sắp xếp",
+            "zh": "整理",
+            "start": 4,
+            "end": 4
+          }
+        ]
+      },
+      {
+        "vi": "Bây giờ, tôi đi làm chỉ mất mười lăm phút.",
+        "zh": "现在，我上班只要十五分钟。",
+        "tokens": [
+          {
+            "text": "Bây giờ",
+            "term": "bây giờ",
+            "prefix": "",
+            "suffix": ","
+          },
+          {
+            "text": "tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "đi làm",
+            "term": "đi làm",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "chỉ",
+            "term": "chỉ",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "mất",
+            "term": "mất",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "mười lăm phút",
+            "term": "mười lăm phút",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "bây giờ",
+            "zh": "现在",
+            "start": 0,
+            "end": 0
+          },
+          {
+            "vi": "mười lăm phút",
+            "zh": "十五分钟",
+            "start": 5,
+            "end": 5
+          }
+        ]
+      },
+      {
+        "vi": "Tôi rất hài lòng với nơi ở mới.",
+        "zh": "我对新的住处很满意。",
+        "tokens": [
+          {
+            "text": "Tôi",
+            "term": "tôi",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "rất",
+            "term": "rất",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "hài lòng",
+            "term": "hài lòng",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "với",
+            "term": "với",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "nơi ở",
+            "term": "nơi ở",
+            "prefix": "",
+            "suffix": ""
+          },
+          {
+            "text": "mới",
+            "term": "mới",
+            "prefix": "",
+            "suffix": "."
+          }
+        ],
+        "phrases": [
+          {
+            "vi": "hài lòng",
+            "zh": "满意",
+            "start": 2,
+            "end": 2
+          },
+          {
+            "vi": "nơi ở",
+            "zh": "住处",
+            "start": 4,
+            "end": 4
+          }
+        ]
+      }
+    ],
+    "wordCount": 92,
+    "syllableCount": 135
   },
   {
     "id": "b1-remote-work",
@@ -7693,14 +12435,8 @@ window.VI_ARTICLES = [
             "suffix": ""
           },
           {
-            "text": "vài",
-            "term": "vài",
-            "prefix": "",
-            "suffix": ""
-          },
-          {
-            "text": "ngày",
-            "term": "ngày",
+            "text": "vài ngày",
+            "term": "vài ngày",
             "prefix": "",
             "suffix": ""
           },
@@ -8385,7 +13121,7 @@ window.VI_ARTICLES = [
         ]
       }
     ],
-    "wordCount": 87,
+    "wordCount": 86,
     "syllableCount": 137
   },
   {
@@ -11527,14 +16263,8 @@ window.VI_ARTICLES = [
             "suffix": ""
           },
           {
-            "text": "một",
-            "term": "một",
-            "prefix": "",
-            "suffix": ""
-          },
-          {
-            "text": "phần",
-            "term": "phần",
+            "text": "một phần",
+            "term": "một phần",
             "prefix": "",
             "suffix": ""
           },
@@ -11586,19 +16316,19 @@ window.VI_ARTICLES = [
             "vi": "một phần",
             "zh": "一部分",
             "start": 5,
-            "end": 6
+            "end": 5
           },
           {
             "vi": "quen thuộc",
             "zh": "熟悉",
-            "start": 7,
-            "end": 7
+            "start": 6,
+            "end": 6
           },
           {
             "vi": "đời sống",
             "zh": "生活",
-            "start": 9,
-            "end": 9
+            "start": 8,
+            "end": 8
           }
         ]
       },
@@ -12443,7 +17173,7 @@ window.VI_ARTICLES = [
         ]
       }
     ],
-    "wordCount": 108,
+    "wordCount": 107,
     "syllableCount": 161
   },
   {
@@ -13020,14 +17750,14 @@ window.VI_ARTICLES = [
             "suffix": ""
           },
           {
-            "text": "đang",
-            "term": "đang",
+            "text": "đang tìm",
+            "term": "đang tìm",
             "prefix": "",
             "suffix": ""
           },
           {
-            "text": "tìm cách",
-            "term": "tìm cách",
+            "text": "cách",
+            "term": "cách",
             "prefix": "",
             "suffix": ""
           },
@@ -13064,9 +17794,9 @@ window.VI_ARTICLES = [
             "end": 0
           },
           {
-            "vi": "tìm cách",
-            "zh": "寻找办法",
-            "start": 2,
+            "vi": "đang tìm cách",
+            "zh": "正在寻找办法",
+            "start": 1,
             "end": 2
           },
           {
@@ -18844,5 +23574,629 @@ window.VI_LEXICON = {
   "trước khi": {
     "pos": "连词",
     "zh": "在……之前"
+  },
+  "ngày đầu tiên": {
+    "pos": "短语",
+    "zh": "第一天"
+  },
+  "dậy sớm": {
+    "pos": "短语",
+    "zh": "早起"
+  },
+  "áo sơ mi": {
+    "pos": "短语",
+    "zh": "衬衫"
+  },
+  "đi xe buýt": {
+    "pos": "短语",
+    "zh": "坐公交车"
+  },
+  "ba mươi phút": {
+    "pos": "短语",
+    "zh": "三十分钟"
+  },
+  "giới thiệu tên": {
+    "pos": "短语",
+    "zh": "介绍名字"
+  },
+  "quản lý": {
+    "pos": "短语",
+    "zh": "经理"
+  },
+  "phòng làm việc": {
+    "pos": "短语",
+    "zh": "办公室"
+  },
+  "máy tính": {
+    "pos": "短语",
+    "zh": "电脑"
+  },
+  "cuốn sổ": {
+    "pos": "短语",
+    "zh": "本子"
+  },
+  "đọc tài liệu": {
+    "pos": "短语",
+    "zh": "读资料"
+  },
+  "phần mềm": {
+    "pos": "短语",
+    "zh": "软件"
+  },
+  "ăn cơm": {
+    "pos": "短语",
+    "zh": "吃饭"
+  },
+  "căng tin": {
+    "pos": "短语",
+    "zh": "食堂"
+  },
+  "chiều đến": {
+    "pos": "短语",
+    "zh": "到了下午"
+  },
+  "hơi mệt": {
+    "pos": "短语",
+    "zh": "有点累"
+  },
+  "công việc mới": {
+    "pos": "短语",
+    "zh": "新工作"
+  },
+  "sổ": {
+    "pos": "名词",
+    "zh": "本子"
+  },
+  "tài liệu": {
+    "pos": "名词",
+    "zh": "资料"
+  },
+  "siêu thị": {
+    "pos": "短语",
+    "zh": "超市"
+  },
+  "mở cửa": {
+    "pos": "短语",
+    "zh": "开门"
+  },
+  "tám giờ": {
+    "pos": "短语",
+    "zh": "八点"
+  },
+  "xe đẩy": {
+    "pos": "短语",
+    "zh": "购物车"
+  },
+  "đi vào trong": {
+    "pos": "短语",
+    "zh": "走进去"
+  },
+  "dầu ăn": {
+    "pos": "短语",
+    "zh": "食用油"
+  },
+  "rẻ hơn": {
+    "pos": "短语",
+    "zh": "更便宜"
+  },
+  "tuần trước": {
+    "pos": "短语",
+    "zh": "上周"
+  },
+  "xếp hàng": {
+    "pos": "短语",
+    "zh": "排队"
+  },
+  "thanh toán": {
+    "pos": "短语",
+    "zh": "结账"
+  },
+  "hóa đơn": {
+    "pos": "短语",
+    "zh": "账单"
+  },
+  "bằng thẻ": {
+    "pos": "短语",
+    "zh": "用卡"
+  },
+  "tiền mặt": {
+    "pos": "短语",
+    "zh": "现金"
+  },
+  "tủ lạnh": {
+    "pos": "短语",
+    "zh": "冰箱"
+  },
+  "cùng nhau": {
+    "pos": "短语",
+    "zh": "一起"
+  },
+  "gạo": {
+    "pos": "名词",
+    "zh": "米"
+  },
+  "quầy": {
+    "pos": "名词",
+    "zh": "柜台"
+  },
+  "thẻ": {
+    "pos": "名词",
+    "zh": "卡"
+  },
+  "túi": {
+    "pos": "名词",
+    "zh": "袋子"
+  },
+  "tối qua": {
+    "pos": "短语",
+    "zh": "昨天晚上"
+  },
+  "đi ăn": {
+    "pos": "短语",
+    "zh": "去吃饭"
+  },
+  "quán ăn": {
+    "pos": "短语",
+    "zh": "餐馆"
+  },
+  "thực đơn": {
+    "pos": "短语",
+    "zh": "菜单"
+  },
+  "muốn uống": {
+    "pos": "短语",
+    "zh": "想喝"
+  },
+  "phở bò": {
+    "pos": "短语",
+    "zh": "牛肉粉"
+  },
+  "trà đá": {
+    "pos": "短语",
+    "zh": "冰茶"
+  },
+  "cơm gà": {
+    "pos": "短语",
+    "zh": "鸡肉饭"
+  },
+  "nước cam": {
+    "pos": "短语",
+    "zh": "橙汁"
+  },
+  "mang ra": {
+    "pos": "短语",
+    "zh": "端上来"
+  },
+  "khoảng mười phút": {
+    "pos": "短语",
+    "zh": "大约十分钟"
+  },
+  "rất nóng": {
+    "pos": "短语",
+    "zh": "很热"
+  },
+  "vừa ăn vừa nói chuyện": {
+    "pos": "短语",
+    "zh": "一边吃一边聊"
+  },
+  "về công việc": {
+    "pos": "短语",
+    "zh": "关于工作"
+  },
+  "ăn xong": {
+    "pos": "短语",
+    "zh": "吃完"
+  },
+  "gọi thêm": {
+    "pos": "短语",
+    "zh": "再点"
+  },
+  "một phần": {
+    "pos": "短语",
+    "zh": "一份"
+  },
+  "cuối bữa": {
+    "pos": "短语",
+    "zh": "饭后"
+  },
+  "chia tiền": {
+    "pos": "短语",
+    "zh": "分摊账单"
+  },
+  "ra về": {
+    "pos": "短语",
+    "zh": "离开"
+  },
+  "giá cả phải chăng": {
+    "pos": "短语",
+    "zh": "价格实惠"
+  },
+  "bữa tối": {
+    "pos": "名词",
+    "zh": "晚饭"
+  },
+  "chè": {
+    "pos": "名词",
+    "zh": "甜汤"
+  },
+  "giá cả": {
+    "pos": "名词",
+    "zh": "价格"
+  },
+  "hai tuần nay": {
+    "pos": "短语",
+    "zh": "这两周"
+  },
+  "đang tìm": {
+    "pos": "短语",
+    "zh": "正在找"
+  },
+  "công việc làm thêm": {
+    "pos": "短语",
+    "zh": "兼职工作"
+  },
+  "vào buổi tối": {
+    "pos": "短语",
+    "zh": "在晚上"
+  },
+  "tin tuyển dụng": {
+    "pos": "短语",
+    "zh": "招聘信息"
+  },
+  "trên mạng": {
+    "pos": "短语",
+    "zh": "在网上"
+  },
+  "gửi hồ sơ": {
+    "pos": "短语",
+    "zh": "投简历"
+  },
+  "người phục vụ": {
+    "pos": "短语",
+    "zh": "服务员"
+  },
+  "giờ làm việc": {
+    "pos": "短语",
+    "zh": "工作时间"
+  },
+  "mức lương": {
+    "pos": "短语",
+    "zh": "工资"
+  },
+  "người quản lý": {
+    "pos": "短语",
+    "zh": "经理"
+  },
+  "phỏng vấn": {
+    "pos": "短语",
+    "zh": "面试"
+  },
+  "chiều thứ ba": {
+    "pos": "短语",
+    "zh": "星期二下午"
+  },
+  "buổi phỏng vấn": {
+    "pos": "短语",
+    "zh": "面试"
+  },
+  "thoải mái": {
+    "pos": "短语",
+    "zh": "轻松"
+  },
+  "kinh nghiệm": {
+    "pos": "短语",
+    "zh": "经验"
+  },
+  "trả lời": {
+    "pos": "短语",
+    "zh": "回答"
+  },
+  "cửa hàng sách": {
+    "pos": "短语",
+    "zh": "书店"
+  },
+  "hai ngày sau": {
+    "pos": "短语",
+    "zh": "两天后"
+  },
+  "nhận được tin": {
+    "pos": "短语",
+    "zh": "收到消息"
+  },
+  "vừa học vừa kiếm thêm": {
+    "pos": "短语",
+    "zh": "一边学习一边多赚"
+  },
+  "buổi tối": {
+    "pos": "名词",
+    "zh": "晚上"
+  },
+  "mạng": {
+    "pos": "名词",
+    "zh": "网络"
+  },
+  "hồ sơ": {
+    "pos": "名词",
+    "zh": "简历"
+  },
+  "sáng thứ hai": {
+    "pos": "短语",
+    "zh": "星期一早上"
+  },
+  "cuộc họp": {
+    "pos": "短语",
+    "zh": "会议"
+  },
+  "phòng họp": {
+    "pos": "短语",
+    "zh": "会议室"
+  },
+  "đúng giờ": {
+    "pos": "短语",
+    "zh": "准时"
+  },
+  "trưởng nhóm": {
+    "pos": "短语",
+    "zh": "组长"
+  },
+  "một vài": {
+    "pos": "短语",
+    "zh": "几条"
+  },
+  "thông báo": {
+    "pos": "短语",
+    "zh": "通知"
+  },
+  "báo cáo": {
+    "pos": "短语",
+    "zh": "汇报"
+  },
+  "tiến độ": {
+    "pos": "短语",
+    "zh": "进度"
+  },
+  "trình bày": {
+    "pos": "短语",
+    "zh": "介绍"
+  },
+  "dự án mới": {
+    "pos": "短语",
+    "zh": "新项目"
+  },
+  "đặt câu hỏi": {
+    "pos": "短语",
+    "zh": "提问"
+  },
+  "thời hạn": {
+    "pos": "短语",
+    "zh": "截止日期"
+  },
+  "ngân sách": {
+    "pos": "短语",
+    "zh": "预算"
+  },
+  "thảo luận": {
+    "pos": "短语",
+    "zh": "讨论"
+  },
+  "thống nhất": {
+    "pos": "短语",
+    "zh": "商定"
+  },
+  "giải quyết vấn đề": {
+    "pos": "短语",
+    "zh": "解决问题"
+  },
+  "ghi lại": {
+    "pos": "短语",
+    "zh": "记下"
+  },
+  "phân công nhiệm vụ": {
+    "pos": "短语",
+    "zh": "分配任务"
+  },
+  "kết thúc": {
+    "pos": "短语",
+    "zh": "结束"
+  },
+  "bốn mươi phút": {
+    "pos": "短语",
+    "zh": "四十分钟"
+  },
+  "ghi chú": {
+    "pos": "短语",
+    "zh": "做笔记"
+  },
+  "việc quan trọng": {
+    "pos": "短语",
+    "zh": "重要的事"
+  },
+  "buổi họp": {
+    "pos": "短语",
+    "zh": "会议"
+  },
+  "hiệu quả": {
+    "pos": "短语",
+    "zh": "高效"
+  },
+  "thứ hai": {
+    "pos": "名词",
+    "zh": "星期一"
+  },
+  "nhóm": {
+    "pos": "名词",
+    "zh": "小组"
+  },
+  "câu hỏi": {
+    "pos": "名词",
+    "zh": "问题"
+  },
+  "vấn đề": {
+    "pos": "名词",
+    "zh": "问题"
+  },
+  "nhiệm vụ": {
+    "pos": "名词",
+    "zh": "任务"
+  },
+  "tháng trước": {
+    "pos": "短语",
+    "zh": "上个月"
+  },
+  "chuyển đến": {
+    "pos": "短语",
+    "zh": "搬到"
+  },
+  "chỗ làm": {
+    "pos": "短语",
+    "zh": "工作地点"
+  },
+  "xa trung tâm": {
+    "pos": "短语",
+    "zh": "离市中心远"
+  },
+  "tìm phòng": {
+    "pos": "短语",
+    "zh": "找房子"
+  },
+  "cuối cùng": {
+    "pos": "短语",
+    "zh": "最后"
+  },
+  "ban công": {
+    "pos": "短语",
+    "zh": "阳台"
+  },
+  "ánh sáng": {
+    "pos": "短语",
+    "zh": "采光"
+  },
+  "giá thuê": {
+    "pos": "短语",
+    "zh": "租金"
+  },
+  "cao hơn": {
+    "pos": "短语",
+    "zh": "更高"
+  },
+  "một chút": {
+    "pos": "短语",
+    "zh": "一点"
+  },
+  "tiết kiệm được thời gian": {
+    "pos": "短语",
+    "zh": "节省时间"
+  },
+  "chuyển nhà": {
+    "pos": "短语",
+    "zh": "搬家"
+  },
+  "xe tải": {
+    "pos": "短语",
+    "zh": "货车"
+  },
+  "đóng gói": {
+    "pos": "短语",
+    "zh": "打包"
+  },
+  "nhà mới": {
+    "pos": "短语",
+    "zh": "新家"
+  },
+  "sau khi": {
+    "pos": "短语",
+    "zh": "在……之后"
+  },
+  "dọn xong": {
+    "pos": "短语",
+    "zh": "收拾完"
+  },
+  "ăn tối": {
+    "pos": "短语",
+    "zh": "吃晚饭"
+  },
+  "vài ngày": {
+    "pos": "短语",
+    "zh": "几天"
+  },
+  "sắp xếp": {
+    "pos": "短语",
+    "zh": "整理"
+  },
+  "mười lăm phút": {
+    "pos": "短语",
+    "zh": "十五分钟"
+  },
+  "nơi ở": {
+    "pos": "短语",
+    "zh": "住处"
+  },
+  "tủ": {
+    "pos": "名词",
+    "zh": "柜子"
+  },
+  "mất": {
+    "pos": "动词",
+    "zh": "花费；失去"
+  },
+  "đưa": {
+    "pos": "动词",
+    "zh": "带；给"
+  },
+  "dùng": {
+    "pos": "动词",
+    "zh": "使用"
+  },
+  "lấy": {
+    "pos": "动词",
+    "zh": "拿"
+  },
+  "quét mã": {
+    "pos": "动词",
+    "zh": "扫码"
+  },
+  "phở": {
+    "pos": "名词",
+    "zh": "粉"
+  },
+  "hẹn": {
+    "pos": "动词",
+    "zh": "约"
+  },
+  "diễn ra": {
+    "pos": "动词",
+    "zh": "进行"
+  },
+  "nhanh": {
+    "pos": "形容词",
+    "zh": "快"
+  },
+  "chưa": {
+    "pos": "副词",
+    "zh": "还没"
+  },
+  "quên": {
+    "pos": "动词",
+    "zh": "忘记"
+  },
+  "cũ": {
+    "pos": "形容词",
+    "zh": "旧"
+  },
+  "muốn": {
+    "pos": "动词",
+    "zh": "想"
+  },
+  "bạn bè": {
+    "pos": "名词",
+    "zh": "朋友"
+  },
+  "mang": {
+    "pos": "动词",
+    "zh": "带"
+  },
+  "mọi thứ": {
+    "pos": "代词",
+    "zh": "一切"
   }
 };

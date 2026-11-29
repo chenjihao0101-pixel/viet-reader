@@ -1130,6 +1130,726 @@
     ]
   },
   {
+    "id": "a1-first-day-work",
+    "level": "A1",
+    "topic": "工作",
+    "title": "Ngày đầu tiên đi làm",
+    "titleZh": "第一天上班",
+    "summary": "第一次走进办公室：认识同事、找到工位、学习软件，也度过了紧张又新鲜的一天。",
+    "minutes": 4,
+    "cover": {
+      "emoji": "💼",
+      "from": "#C7B08A",
+      "to": "#6E5435"
+    },
+    "sentences": [
+      {
+        "vi": "Hôm nay là ngày đầu tiên tôi đi làm.",
+        "zh": "今天是我第一天上班。",
+        "phrases": [
+          {
+            "vi": "ngày đầu tiên",
+            "zh": "第一天"
+          },
+          {
+            "vi": "đi làm",
+            "zh": "上班"
+          }
+        ]
+      },
+      {
+        "vi": "Tôi dậy sớm, ăn sáng và mặc áo sơ mi.",
+        "zh": "我早早起床，吃早饭，穿上衬衫。",
+        "phrases": [
+          {
+            "vi": "dậy sớm",
+            "zh": "早起"
+          },
+          {
+            "vi": "ăn sáng",
+            "zh": "吃早饭"
+          },
+          {
+            "vi": "áo sơ mi",
+            "zh": "衬衫"
+          }
+        ]
+      },
+      {
+        "vi": "Công ty của tôi ở trung tâm thành phố.",
+        "zh": "我的公司在市中心。",
+        "phrases": [
+          {
+            "vi": "công ty",
+            "zh": "公司"
+          },
+          {
+            "vi": "trung tâm thành phố",
+            "zh": "市中心"
+          }
+        ]
+      },
+      {
+        "vi": "Tôi đi xe buýt đến công ty mất ba mươi phút.",
+        "zh": "我坐公交车到公司要三十分钟。",
+        "phrases": [
+          {
+            "vi": "đi xe buýt",
+            "zh": "坐公交车"
+          },
+          {
+            "vi": "ba mươi phút",
+            "zh": "三十分钟"
+          }
+        ]
+      },
+      {
+        "vi": "Đồng nghiệp chào tôi và giới thiệu tên của họ.",
+        "zh": "同事们向我问好，并介绍他们的名字。",
+        "phrases": [
+          {
+            "vi": "đồng nghiệp",
+            "zh": "同事"
+          },
+          {
+            "vi": "giới thiệu tên",
+            "zh": "介绍名字"
+          }
+        ]
+      },
+      {
+        "vi": "Quản lý đưa tôi đi xem phòng làm việc.",
+        "zh": "经理带我去看办公室。",
+        "phrases": [
+          {
+            "vi": "quản lý",
+            "zh": "经理"
+          },
+          {
+            "vi": "phòng làm việc",
+            "zh": "办公室"
+          }
+        ]
+      },
+      {
+        "vi": "Tôi có một chiếc bàn, một máy tính và một cuốn sổ.",
+        "zh": "我有一张桌子、一台电脑和一个本子。",
+        "phrases": [
+          {
+            "vi": "máy tính",
+            "zh": "电脑"
+          },
+          {
+            "vi": "cuốn sổ",
+            "zh": "本子"
+          }
+        ]
+      },
+      {
+        "vi": "Buổi sáng, tôi đọc tài liệu và học cách dùng phần mềm.",
+        "zh": "上午，我读资料，学习使用软件。",
+        "phrases": [
+          {
+            "vi": "buổi sáng",
+            "zh": "上午"
+          },
+          {
+            "vi": "đọc tài liệu",
+            "zh": "读资料"
+          },
+          {
+            "vi": "phần mềm",
+            "zh": "软件"
+          }
+        ]
+      },
+      {
+        "vi": "Buổi trưa, tôi ăn cơm cùng mọi người ở căng tin.",
+        "zh": "中午，我和大家在食堂吃饭。",
+        "phrases": [
+          {
+            "vi": "buổi trưa",
+            "zh": "中午"
+          },
+          {
+            "vi": "ăn cơm",
+            "zh": "吃饭"
+          },
+          {
+            "vi": "căng tin",
+            "zh": "食堂"
+          }
+        ]
+      },
+      {
+        "vi": "Chiều đến, tôi hơi mệt nhưng rất vui.",
+        "zh": "到了下午，我有点累，但很开心。",
+        "phrases": [
+          {
+            "vi": "chiều đến",
+            "zh": "到了下午"
+          },
+          {
+            "vi": "hơi mệt",
+            "zh": "有点累"
+          }
+        ]
+      },
+      {
+        "vi": "Tôi nghĩ công việc mới này rất thú vị.",
+        "zh": "我觉得这份新工作很有意思。",
+        "phrases": [
+          {
+            "vi": "công việc mới",
+            "zh": "新工作"
+          },
+          {
+            "vi": "thú vị",
+            "zh": "有意思"
+          }
+        ]
+      }
+    ],
+    "nouns": [
+      {
+        "vi": "ngày đầu tiên",
+        "zh": "第一天"
+      },
+      {
+        "vi": "công ty",
+        "zh": "公司"
+      },
+      {
+        "vi": "trung tâm thành phố",
+        "zh": "市中心"
+      },
+      {
+        "vi": "xe buýt",
+        "zh": "公交车"
+      },
+      {
+        "vi": "đồng nghiệp",
+        "zh": "同事"
+      },
+      {
+        "vi": "quản lý",
+        "zh": "经理"
+      },
+      {
+        "vi": "phòng làm việc",
+        "zh": "办公室"
+      },
+      {
+        "vi": "bàn",
+        "zh": "桌子"
+      },
+      {
+        "vi": "máy tính",
+        "zh": "电脑"
+      },
+      {
+        "vi": "sổ",
+        "zh": "本子"
+      },
+      {
+        "vi": "tài liệu",
+        "zh": "资料"
+      },
+      {
+        "vi": "phần mềm",
+        "zh": "软件"
+      },
+      {
+        "vi": "cơm",
+        "zh": "米饭"
+      },
+      {
+        "vi": "căng tin",
+        "zh": "食堂"
+      },
+      {
+        "vi": "công việc",
+        "zh": "工作"
+      }
+    ]
+  },
+  {
+    "id": "a1-weekend-supermarket",
+    "level": "A1",
+    "topic": "日常生活",
+    "title": "Đi siêu thị cuối tuần",
+    "titleZh": "周末逛超市",
+    "summary": "和姐姐去超市买菜、比较价格、排队结账，再把一袋袋食物拎回家。",
+    "minutes": 4,
+    "cover": {
+      "emoji": "🛒",
+      "from": "#A8C49A",
+      "to": "#4E6B45"
+    },
+    "sentences": [
+      {
+        "vi": "Sáng chủ nhật, tôi đi siêu thị cùng chị gái.",
+        "zh": "星期天早上，我和姐姐一起去超市。",
+        "phrases": [
+          {
+            "vi": "sáng chủ nhật",
+            "zh": "星期天早上"
+          },
+          {
+            "vi": "siêu thị",
+            "zh": "超市"
+          },
+          {
+            "vi": "chị gái",
+            "zh": "姐姐"
+          }
+        ]
+      },
+      {
+        "vi": "Siêu thị ở gần công viên và mở cửa từ tám giờ.",
+        "zh": "超市在公园附近，八点开门。",
+        "phrases": [
+          {
+            "vi": "mở cửa",
+            "zh": "开门"
+          },
+          {
+            "vi": "tám giờ",
+            "zh": "八点"
+          }
+        ]
+      },
+      {
+        "vi": "Chúng tôi lấy một chiếc xe đẩy và đi vào trong.",
+        "zh": "我们拿了一辆购物车，走了进去。",
+        "phrases": [
+          {
+            "vi": "xe đẩy",
+            "zh": "购物车"
+          },
+          {
+            "vi": "đi vào trong",
+            "zh": "走进去"
+          }
+        ]
+      },
+      {
+        "vi": "Chị tôi mua gạo, dầu ăn, trứng và sữa.",
+        "zh": "姐姐买了米、食用油、鸡蛋和牛奶。",
+        "phrases": [
+          {
+            "vi": "dầu ăn",
+            "zh": "食用油"
+          }
+        ]
+      },
+      {
+        "vi": "Tôi chọn rau, trái cây và một ít bánh mì.",
+        "zh": "我挑了蔬菜、水果和一些面包。",
+        "phrases": [
+          {
+            "vi": "trái cây",
+            "zh": "水果"
+          },
+          {
+            "vi": "một ít",
+            "zh": "一些"
+          },
+          {
+            "vi": "bánh mì",
+            "zh": "面包"
+          }
+        ]
+      },
+      {
+        "vi": "Giá của nhiều món hôm nay rẻ hơn tuần trước.",
+        "zh": "今天很多东西的价格比上周便宜。",
+        "phrases": [
+          {
+            "vi": "rẻ hơn",
+            "zh": "更便宜"
+          },
+          {
+            "vi": "tuần trước",
+            "zh": "上周"
+          }
+        ]
+      },
+      {
+        "vi": "Chúng tôi xếp hàng để thanh toán ở quầy.",
+        "zh": "我们在收银台排队结账。",
+        "phrases": [
+          {
+            "vi": "xếp hàng",
+            "zh": "排队"
+          },
+          {
+            "vi": "thanh toán",
+            "zh": "结账"
+          }
+        ]
+      },
+      {
+        "vi": "Nhân viên quét mã và đưa chúng tôi hóa đơn.",
+        "zh": "店员扫码，把账单递给我们。",
+        "phrases": [
+          {
+            "vi": "nhân viên",
+            "zh": "店员"
+          },
+          {
+            "vi": "hóa đơn",
+            "zh": "账单"
+          }
+        ]
+      },
+      {
+        "vi": "Tôi trả bằng thẻ, không dùng tiền mặt.",
+        "zh": "我用卡支付，不用现金。",
+        "phrases": [
+          {
+            "vi": "bằng thẻ",
+            "zh": "用卡"
+          },
+          {
+            "vi": "tiền mặt",
+            "zh": "现金"
+          }
+        ]
+      },
+      {
+        "vi": "Chúng tôi xách túi về nhà và cất đồ vào tủ lạnh.",
+        "zh": "我们提着袋子回家，把东西放进冰箱。",
+        "phrases": [
+          {
+            "vi": "về nhà",
+            "zh": "回家"
+          },
+          {
+            "vi": "tủ lạnh",
+            "zh": "冰箱"
+          }
+        ]
+      },
+      {
+        "vi": "Đi siêu thị cùng nhau rất vui.",
+        "zh": "一起去超市很开心。",
+        "phrases": [
+          {
+            "vi": "cùng nhau",
+            "zh": "一起"
+          }
+        ]
+      }
+    ],
+    "nouns": [
+      {
+        "vi": "siêu thị",
+        "zh": "超市"
+      },
+      {
+        "vi": "chị gái",
+        "zh": "姐姐"
+      },
+      {
+        "vi": "công viên",
+        "zh": "公园"
+      },
+      {
+        "vi": "xe đẩy",
+        "zh": "购物车"
+      },
+      {
+        "vi": "gạo",
+        "zh": "米"
+      },
+      {
+        "vi": "dầu ăn",
+        "zh": "食用油"
+      },
+      {
+        "vi": "trứng",
+        "zh": "鸡蛋"
+      },
+      {
+        "vi": "sữa",
+        "zh": "牛奶"
+      },
+      {
+        "vi": "rau",
+        "zh": "蔬菜"
+      },
+      {
+        "vi": "trái cây",
+        "zh": "水果"
+      },
+      {
+        "vi": "bánh mì",
+        "zh": "面包"
+      },
+      {
+        "vi": "quầy",
+        "zh": "柜台"
+      },
+      {
+        "vi": "nhân viên",
+        "zh": "店员"
+      },
+      {
+        "vi": "hóa đơn",
+        "zh": "账单"
+      },
+      {
+        "vi": "thẻ",
+        "zh": "卡"
+      },
+      {
+        "vi": "tiền mặt",
+        "zh": "现金"
+      },
+      {
+        "vi": "túi",
+        "zh": "袋子"
+      },
+      {
+        "vi": "tủ lạnh",
+        "zh": "冰箱"
+      }
+    ]
+  },
+  {
+    "id": "a1-ordering-food",
+    "level": "A1",
+    "topic": "日常生活",
+    "title": "Gọi món ở quán ăn",
+    "titleZh": "在餐馆点餐",
+    "summary": "和朋友在小餐馆点粉、饮料和甜点，吃完后一起分摊账单。",
+    "minutes": 4,
+    "cover": {
+      "emoji": "🍜",
+      "from": "#D9A15B",
+      "to": "#8C4B2A"
+    },
+    "sentences": [
+      {
+        "vi": "Tối qua, tôi đi ăn với hai người bạn.",
+        "zh": "昨天晚上，我和两个朋友去吃饭。",
+        "phrases": [
+          {
+            "vi": "tối qua",
+            "zh": "昨天晚上"
+          },
+          {
+            "vi": "đi ăn",
+            "zh": "去吃饭"
+          }
+        ]
+      },
+      {
+        "vi": "Chúng tôi đến một quán ăn nhỏ gần nhà.",
+        "zh": "我们去了家附近的一家小餐馆。",
+        "phrases": [
+          {
+            "vi": "quán ăn",
+            "zh": "餐馆"
+          },
+          {
+            "vi": "gần nhà",
+            "zh": "家附近"
+          }
+        ]
+      },
+      {
+        "vi": "Nhân viên đưa thực đơn và hỏi chúng tôi muốn uống gì.",
+        "zh": "店员递来菜单，问我们想喝什么。",
+        "phrases": [
+          {
+            "vi": "thực đơn",
+            "zh": "菜单"
+          },
+          {
+            "vi": "muốn uống",
+            "zh": "想喝"
+          }
+        ]
+      },
+      {
+        "vi": "Tôi gọi một bát phở bò và một ly trà đá.",
+        "zh": "我点了一碗牛肉粉和一杯冰茶。",
+        "phrases": [
+          {
+            "vi": "phở bò",
+            "zh": "牛肉粉"
+          },
+          {
+            "vi": "trà đá",
+            "zh": "冰茶"
+          }
+        ]
+      },
+      {
+        "vi": "Bạn tôi gọi cơm gà và nước cam.",
+        "zh": "我的朋友点了鸡肉饭和橙汁。",
+        "phrases": [
+          {
+            "vi": "cơm gà",
+            "zh": "鸡肉饭"
+          },
+          {
+            "vi": "nước cam",
+            "zh": "橙汁"
+          }
+        ]
+      },
+      {
+        "vi": "Món ăn được mang ra sau khoảng mười phút.",
+        "zh": "大约十分钟后，菜端上来了。",
+        "phrases": [
+          {
+            "vi": "mang ra",
+            "zh": "端上来"
+          },
+          {
+            "vi": "khoảng mười phút",
+            "zh": "大约十分钟"
+          }
+        ]
+      },
+      {
+        "vi": "Phở rất nóng, thơm và ngon.",
+        "zh": "牛肉粉很热、很香、很好吃。",
+        "phrases": [
+          {
+            "vi": "rất nóng",
+            "zh": "很热"
+          }
+        ]
+      },
+      {
+        "vi": "Chúng tôi vừa ăn vừa nói chuyện về công việc.",
+        "zh": "我们一边吃一边聊工作。",
+        "phrases": [
+          {
+            "vi": "vừa ăn vừa nói chuyện",
+            "zh": "一边吃一边聊"
+          },
+          {
+            "vi": "về công việc",
+            "zh": "关于工作"
+          }
+        ]
+      },
+      {
+        "vi": "Khi ăn xong, tôi gọi thêm một phần chè.",
+        "zh": "吃完后，我又点了一份甜汤。",
+        "phrases": [
+          {
+            "vi": "ăn xong",
+            "zh": "吃完"
+          },
+          {
+            "vi": "gọi thêm",
+            "zh": "再点"
+          },
+          {
+            "vi": "một phần",
+            "zh": "一份"
+          }
+        ]
+      },
+      {
+        "vi": "Cuối bữa, chúng tôi chia tiền và ra về.",
+        "zh": "饭后，我们分摊账单，然后离开。",
+        "phrases": [
+          {
+            "vi": "cuối bữa",
+            "zh": "饭后"
+          },
+          {
+            "vi": "chia tiền",
+            "zh": "分摊账单"
+          },
+          {
+            "vi": "ra về",
+            "zh": "离开"
+          }
+        ]
+      },
+      {
+        "vi": "Quán này sạch và giá cả phải chăng.",
+        "zh": "这家店干净，价格也实惠。",
+        "phrases": [
+          {
+            "vi": "giá cả phải chăng",
+            "zh": "价格实惠"
+          }
+        ]
+      }
+    ],
+    "nouns": [
+      {
+        "vi": "bữa tối",
+        "zh": "晚饭"
+      },
+      {
+        "vi": "bạn",
+        "zh": "朋友"
+      },
+      {
+        "vi": "quán ăn",
+        "zh": "餐馆"
+      },
+      {
+        "vi": "nhân viên",
+        "zh": "店员"
+      },
+      {
+        "vi": "thực đơn",
+        "zh": "菜单"
+      },
+      {
+        "vi": "phở bò",
+        "zh": "牛肉粉"
+      },
+      {
+        "vi": "trà đá",
+        "zh": "冰茶"
+      },
+      {
+        "vi": "cơm gà",
+        "zh": "鸡肉饭"
+      },
+      {
+        "vi": "nước cam",
+        "zh": "橙汁"
+      },
+      {
+        "vi": "món ăn",
+        "zh": "菜"
+      },
+      {
+        "vi": "phút",
+        "zh": "分钟"
+      },
+      {
+        "vi": "phần",
+        "zh": "份"
+      },
+      {
+        "vi": "chè",
+        "zh": "甜汤"
+      },
+      {
+        "vi": "tiền",
+        "zh": "钱"
+      },
+      {
+        "vi": "giá cả",
+        "zh": "价格"
+      }
+    ]
+  },
+  {
     "id": "a2-dalat-day",
     "level": "A2",
     "topic": "旅行",
@@ -2282,6 +3002,806 @@
       {
         "vi": "đường phố",
         "zh": "街道"
+      }
+    ]
+  },
+  {
+    "id": "a2-part-time-job",
+    "level": "A2",
+    "topic": "工作",
+    "title": "Tìm việc làm thêm",
+    "titleZh": "找兼职",
+    "summary": "看招聘信息、投简历、打电话询问、参加面试，最后等到录用通知。",
+    "minutes": 5,
+    "cover": {
+      "emoji": "📄",
+      "from": "#9FB6C9",
+      "to": "#3A566B"
+    },
+    "sentences": [
+      {
+        "vi": "Hai tuần nay, tôi đang tìm một công việc làm thêm vào buổi tối.",
+        "zh": "这两周，我一直在找一份晚上的兼职。",
+        "phrases": [
+          {
+            "vi": "hai tuần nay",
+            "zh": "这两周"
+          },
+          {
+            "vi": "đang tìm",
+            "zh": "正在找"
+          },
+          {
+            "vi": "công việc làm thêm",
+            "zh": "兼职工作"
+          },
+          {
+            "vi": "vào buổi tối",
+            "zh": "在晚上"
+          }
+        ]
+      },
+      {
+        "vi": "Tôi đọc tin tuyển dụng trên mạng và gửi hồ sơ cho vài công ty.",
+        "zh": "我在网上看招聘信息，向几家公司投了简历。",
+        "phrases": [
+          {
+            "vi": "tin tuyển dụng",
+            "zh": "招聘信息"
+          },
+          {
+            "vi": "trên mạng",
+            "zh": "在网上"
+          },
+          {
+            "vi": "gửi hồ sơ",
+            "zh": "投简历"
+          }
+        ]
+      },
+      {
+        "vi": "Một quán cà phê gần nhà cần người phục vụ vào cuối tuần.",
+        "zh": "家附近一家咖啡馆周末需要服务员。",
+        "phrases": [
+          {
+            "vi": "quán cà phê",
+            "zh": "咖啡馆"
+          },
+          {
+            "vi": "người phục vụ",
+            "zh": "服务员"
+          },
+          {
+            "vi": "cuối tuần",
+            "zh": "周末"
+          }
+        ]
+      },
+      {
+        "vi": "Tôi gọi điện để hỏi về giờ làm việc và mức lương.",
+        "zh": "我打电话询问工作时间和工资。",
+        "phrases": [
+          {
+            "vi": "gọi điện",
+            "zh": "打电话"
+          },
+          {
+            "vi": "giờ làm việc",
+            "zh": "工作时间"
+          },
+          {
+            "vi": "mức lương",
+            "zh": "工资"
+          }
+        ]
+      },
+      {
+        "vi": "Người quản lý hẹn tôi đến phỏng vấn vào chiều thứ ba.",
+        "zh": "经理约我星期二下午去面试。",
+        "phrases": [
+          {
+            "vi": "người quản lý",
+            "zh": "经理"
+          },
+          {
+            "vi": "phỏng vấn",
+            "zh": "面试"
+          },
+          {
+            "vi": "chiều thứ ba",
+            "zh": "星期二下午"
+          }
+        ]
+      },
+      {
+        "vi": "Buổi phỏng vấn diễn ra nhanh và thoải mái.",
+        "zh": "面试进行得很快，也很轻松。",
+        "phrases": [
+          {
+            "vi": "buổi phỏng vấn",
+            "zh": "面试"
+          },
+          {
+            "vi": "thoải mái",
+            "zh": "轻松"
+          }
+        ]
+      },
+      {
+        "vi": "Anh ấy hỏi tôi đã có kinh nghiệm làm việc chưa.",
+        "zh": "他问我有没有工作经验。",
+        "phrases": [
+          {
+            "vi": "kinh nghiệm",
+            "zh": "经验"
+          },
+          {
+            "vi": "làm việc",
+            "zh": "工作"
+          }
+        ]
+      },
+      {
+        "vi": "Tôi trả lời rằng tôi từng làm việc ở một cửa hàng sách.",
+        "zh": "我回答说，我曾经在一家书店工作过。",
+        "phrases": [
+          {
+            "vi": "trả lời",
+            "zh": "回答"
+          },
+          {
+            "vi": "cửa hàng sách",
+            "zh": "书店"
+          }
+        ]
+      },
+      {
+        "vi": "Hai ngày sau, tôi nhận được tin mình được nhận.",
+        "zh": "两天后，我收到了录用消息。",
+        "phrases": [
+          {
+            "vi": "hai ngày sau",
+            "zh": "两天后"
+          },
+          {
+            "vi": "nhận được tin",
+            "zh": "收到消息"
+          }
+        ]
+      },
+      {
+        "vi": "Tôi rất vui vì có thể vừa học vừa kiếm thêm thu nhập.",
+        "zh": "我很高兴，因为可以一边学习一边多赚些收入。",
+        "phrases": [
+          {
+            "vi": "vừa học vừa kiếm thêm",
+            "zh": "一边学习一边多赚"
+          },
+          {
+            "vi": "thu nhập",
+            "zh": "收入"
+          }
+        ]
+      }
+    ],
+    "nouns": [
+      {
+        "vi": "tuần",
+        "zh": "星期"
+      },
+      {
+        "vi": "công việc",
+        "zh": "工作"
+      },
+      {
+        "vi": "buổi tối",
+        "zh": "晚上"
+      },
+      {
+        "vi": "tin tuyển dụng",
+        "zh": "招聘信息"
+      },
+      {
+        "vi": "mạng",
+        "zh": "网络"
+      },
+      {
+        "vi": "hồ sơ",
+        "zh": "简历"
+      },
+      {
+        "vi": "quán cà phê",
+        "zh": "咖啡馆"
+      },
+      {
+        "vi": "người phục vụ",
+        "zh": "服务员"
+      },
+      {
+        "vi": "cuối tuần",
+        "zh": "周末"
+      },
+      {
+        "vi": "giờ làm việc",
+        "zh": "工作时间"
+      },
+      {
+        "vi": "mức lương",
+        "zh": "工资"
+      },
+      {
+        "vi": "người quản lý",
+        "zh": "经理"
+      },
+      {
+        "vi": "buổi phỏng vấn",
+        "zh": "面试"
+      },
+      {
+        "vi": "kinh nghiệm",
+        "zh": "经验"
+      },
+      {
+        "vi": "cửa hàng sách",
+        "zh": "书店"
+      },
+      {
+        "vi": "thu nhập",
+        "zh": "收入"
+      }
+    ]
+  },
+  {
+    "id": "a2-weekly-meeting",
+    "level": "A2",
+    "topic": "工作",
+    "title": "Cuộc họp nhóm đầu tuần",
+    "titleZh": "周一组会",
+    "summary": "周一的短会：汇报进度、讨论截止日期和预算、分配任务，最后记下要做的事。",
+    "minutes": 5,
+    "cover": {
+      "emoji": "🗓️",
+      "from": "#9BB7C4",
+      "to": "#345565"
+    },
+    "sentences": [
+      {
+        "vi": "Sáng thứ hai, nhóm của tôi có một cuộc họp ngắn.",
+        "zh": "星期一早上，我们小组开了一个短会。",
+        "phrases": [
+          {
+            "vi": "sáng thứ hai",
+            "zh": "星期一早上"
+          },
+          {
+            "vi": "cuộc họp",
+            "zh": "会议"
+          }
+        ]
+      },
+      {
+        "vi": "Mọi người đến phòng họp đúng giờ và mang theo máy tính.",
+        "zh": "大家准时到会议室，并带上电脑。",
+        "phrases": [
+          {
+            "vi": "phòng họp",
+            "zh": "会议室"
+          },
+          {
+            "vi": "đúng giờ",
+            "zh": "准时"
+          },
+          {
+            "vi": "mang theo",
+            "zh": "随身带"
+          }
+        ]
+      },
+      {
+        "vi": "Trưởng nhóm mở cuộc họp bằng một vài thông báo.",
+        "zh": "组长用几条通知开始了会议。",
+        "phrases": [
+          {
+            "vi": "trưởng nhóm",
+            "zh": "组长"
+          },
+          {
+            "vi": "một vài",
+            "zh": "几条"
+          },
+          {
+            "vi": "thông báo",
+            "zh": "通知"
+          }
+        ]
+      },
+      {
+        "vi": "Sau đó, mỗi người báo cáo tiến độ công việc của mình.",
+        "zh": "随后，每个人汇报自己的工作进度。",
+        "phrases": [
+          {
+            "vi": "sau đó",
+            "zh": "随后"
+          },
+          {
+            "vi": "báo cáo",
+            "zh": "汇报"
+          },
+          {
+            "vi": "tiến độ",
+            "zh": "进度"
+          }
+        ]
+      },
+      {
+        "vi": "Tôi trình bày kế hoạch cho dự án mới trong mười phút.",
+        "zh": "我用十分钟介绍了新项目的计划。",
+        "phrases": [
+          {
+            "vi": "trình bày",
+            "zh": "介绍"
+          },
+          {
+            "vi": "kế hoạch",
+            "zh": "计划"
+          },
+          {
+            "vi": "dự án mới",
+            "zh": "新项目"
+          }
+        ]
+      },
+      {
+        "vi": "Một đồng nghiệp đặt câu hỏi về thời hạn và ngân sách.",
+        "zh": "一位同事询问了截止日期和预算。",
+        "phrases": [
+          {
+            "vi": "đặt câu hỏi",
+            "zh": "提问"
+          },
+          {
+            "vi": "thời hạn",
+            "zh": "截止日期"
+          },
+          {
+            "vi": "ngân sách",
+            "zh": "预算"
+          }
+        ]
+      },
+      {
+        "vi": "Chúng tôi thảo luận và thống nhất cách giải quyết vấn đề.",
+        "zh": "我们一起讨论，并商定了解决问题的办法。",
+        "phrases": [
+          {
+            "vi": "thảo luận",
+            "zh": "讨论"
+          },
+          {
+            "vi": "thống nhất",
+            "zh": "商定"
+          },
+          {
+            "vi": "giải quyết vấn đề",
+            "zh": "解决问题"
+          }
+        ]
+      },
+      {
+        "vi": "Trưởng nhóm ghi lại những việc cần làm và phân công nhiệm vụ.",
+        "zh": "组长记下要做的事，并分配任务。",
+        "phrases": [
+          {
+            "vi": "ghi lại",
+            "zh": "记下"
+          },
+          {
+            "vi": "phân công nhiệm vụ",
+            "zh": "分配任务"
+          }
+        ]
+      },
+      {
+        "vi": "Cuộc họp kết thúc sau khoảng bốn mươi phút.",
+        "zh": "会议大约四十分钟后结束。",
+        "phrases": [
+          {
+            "vi": "kết thúc",
+            "zh": "结束"
+          },
+          {
+            "vi": "bốn mươi phút",
+            "zh": "四十分钟"
+          }
+        ]
+      },
+      {
+        "vi": "Tôi ghi chú cẩn thận để không quên việc quan trọng.",
+        "zh": "我认真做笔记，以免忘记重要的事。",
+        "phrases": [
+          {
+            "vi": "ghi chú",
+            "zh": "做笔记"
+          },
+          {
+            "vi": "việc quan trọng",
+            "zh": "重要的事"
+          }
+        ]
+      },
+      {
+        "vi": "Buổi họp giúp cả nhóm làm việc rõ ràng và hiệu quả hơn.",
+        "zh": "这次会议让整个团队工作得更清楚、更高效。",
+        "phrases": [
+          {
+            "vi": "buổi họp",
+            "zh": "会议"
+          },
+          {
+            "vi": "hiệu quả",
+            "zh": "高效"
+          }
+        ]
+      }
+    ],
+    "nouns": [
+      {
+        "vi": "thứ hai",
+        "zh": "星期一"
+      },
+      {
+        "vi": "nhóm",
+        "zh": "小组"
+      },
+      {
+        "vi": "cuộc họp",
+        "zh": "会议"
+      },
+      {
+        "vi": "phòng họp",
+        "zh": "会议室"
+      },
+      {
+        "vi": "máy tính",
+        "zh": "电脑"
+      },
+      {
+        "vi": "trưởng nhóm",
+        "zh": "组长"
+      },
+      {
+        "vi": "thông báo",
+        "zh": "通知"
+      },
+      {
+        "vi": "tiến độ",
+        "zh": "进度"
+      },
+      {
+        "vi": "kế hoạch",
+        "zh": "计划"
+      },
+      {
+        "vi": "dự án",
+        "zh": "项目"
+      },
+      {
+        "vi": "câu hỏi",
+        "zh": "问题"
+      },
+      {
+        "vi": "thời hạn",
+        "zh": "截止日期"
+      },
+      {
+        "vi": "ngân sách",
+        "zh": "预算"
+      },
+      {
+        "vi": "vấn đề",
+        "zh": "问题"
+      },
+      {
+        "vi": "nhiệm vụ",
+        "zh": "任务"
+      },
+      {
+        "vi": "việc",
+        "zh": "事情"
+      },
+      {
+        "vi": "ghi chú",
+        "zh": "笔记"
+      },
+      {
+        "vi": "buổi họp",
+        "zh": "会议"
+      }
+    ]
+  },
+  {
+    "id": "a2-moving-apartment",
+    "level": "A2",
+    "topic": "日常生活",
+    "title": "Chuyển nhà",
+    "titleZh": "搬家",
+    "summary": "从旧房子搬到离公司更近的新公寓：找房、看房、打包、搬家具，再慢慢整理。",
+    "minutes": 5,
+    "cover": {
+      "emoji": "📦",
+      "from": "#C7AE8A",
+      "to": "#6B5235"
+    },
+    "sentences": [
+      {
+        "vi": "Tháng trước, tôi chuyển đến một căn hộ mới gần chỗ làm.",
+        "zh": "上个月，我搬到了公司附近的一套新公寓。",
+        "phrases": [
+          {
+            "vi": "tháng trước",
+            "zh": "上个月"
+          },
+          {
+            "vi": "chuyển đến",
+            "zh": "搬到"
+          },
+          {
+            "vi": "căn hộ",
+            "zh": "公寓"
+          },
+          {
+            "vi": "chỗ làm",
+            "zh": "工作地点"
+          }
+        ]
+      },
+      {
+        "vi": "Căn hộ cũ hơi nhỏ và xa trung tâm, nên tôi muốn thay đổi.",
+        "zh": "旧公寓有点小，离市中心也远，所以我想换个地方。",
+        "phrases": [
+          {
+            "vi": "xa trung tâm",
+            "zh": "离市中心远"
+          },
+          {
+            "vi": "thay đổi",
+            "zh": "改变"
+          }
+        ]
+      },
+      {
+        "vi": "Tôi tìm phòng trên mạng và đi xem ba nơi.",
+        "zh": "我在网上找房子，去看了三个地方。",
+        "phrases": [
+          {
+            "vi": "tìm phòng",
+            "zh": "找房子"
+          },
+          {
+            "vi": "trên mạng",
+            "zh": "在网上"
+          }
+        ]
+      },
+      {
+        "vi": "Cuối cùng, tôi chọn một căn hộ có ban công và ánh sáng tốt.",
+        "zh": "最后，我选了一套有阳台、采光好的公寓。",
+        "phrases": [
+          {
+            "vi": "cuối cùng",
+            "zh": "最后"
+          },
+          {
+            "vi": "ban công",
+            "zh": "阳台"
+          },
+          {
+            "vi": "ánh sáng",
+            "zh": "采光"
+          }
+        ]
+      },
+      {
+        "vi": "Giá thuê cao hơn một chút, nhưng tôi tiết kiệm được thời gian đi lại.",
+        "zh": "租金高了一点，但我省下了通勤时间。",
+        "phrases": [
+          {
+            "vi": "giá thuê",
+            "zh": "租金"
+          },
+          {
+            "vi": "cao hơn",
+            "zh": "更高"
+          },
+          {
+            "vi": "một chút",
+            "zh": "一点"
+          },
+          {
+            "vi": "tiết kiệm được thời gian",
+            "zh": "节省时间"
+          },
+          {
+            "vi": "đi lại",
+            "zh": "通勤"
+          }
+        ]
+      },
+      {
+        "vi": "Ngày chuyển nhà, tôi thuê một chiếc xe tải nhỏ.",
+        "zh": "搬家那天，我租了一辆小货车。",
+        "phrases": [
+          {
+            "vi": "chuyển nhà",
+            "zh": "搬家"
+          },
+          {
+            "vi": "xe tải",
+            "zh": "货车"
+          }
+        ]
+      },
+      {
+        "vi": "Bạn bè đến giúp tôi đóng gói sách và quần áo.",
+        "zh": "朋友们来帮我打包书和衣服。",
+        "phrases": [
+          {
+            "vi": "đóng gói",
+            "zh": "打包"
+          },
+          {
+            "vi": "quần áo",
+            "zh": "衣服"
+          }
+        ]
+      },
+      {
+        "vi": "Chúng tôi mang bàn, ghế và tủ vào nhà mới.",
+        "zh": "我们把桌子、椅子和柜子搬进新家。",
+        "phrases": [
+          {
+            "vi": "nhà mới",
+            "zh": "新家"
+          }
+        ]
+      },
+      {
+        "vi": "Sau khi dọn xong, chúng tôi ăn tối và nghỉ ngơi.",
+        "zh": "收拾完后，我们吃晚饭，然后休息。",
+        "phrases": [
+          {
+            "vi": "sau khi",
+            "zh": "在……之后"
+          },
+          {
+            "vi": "dọn xong",
+            "zh": "收拾完"
+          },
+          {
+            "vi": "ăn tối",
+            "zh": "吃晚饭"
+          },
+          {
+            "vi": "nghỉ ngơi",
+            "zh": "休息"
+          }
+        ]
+      },
+      {
+        "vi": "Tôi mất vài ngày để sắp xếp lại mọi thứ.",
+        "zh": "我花了几天时间重新整理所有东西。",
+        "phrases": [
+          {
+            "vi": "vài ngày",
+            "zh": "几天"
+          },
+          {
+            "vi": "sắp xếp",
+            "zh": "整理"
+          }
+        ]
+      },
+      {
+        "vi": "Bây giờ, tôi đi làm chỉ mất mười lăm phút.",
+        "zh": "现在，我上班只要十五分钟。",
+        "phrases": [
+          {
+            "vi": "bây giờ",
+            "zh": "现在"
+          },
+          {
+            "vi": "mười lăm phút",
+            "zh": "十五分钟"
+          }
+        ]
+      },
+      {
+        "vi": "Tôi rất hài lòng với nơi ở mới.",
+        "zh": "我对新的住处很满意。",
+        "phrases": [
+          {
+            "vi": "hài lòng",
+            "zh": "满意"
+          },
+          {
+            "vi": "nơi ở",
+            "zh": "住处"
+          }
+        ]
+      }
+    ],
+    "nouns": [
+      {
+        "vi": "tháng",
+        "zh": "月份"
+      },
+      {
+        "vi": "căn hộ",
+        "zh": "公寓"
+      },
+      {
+        "vi": "chỗ làm",
+        "zh": "工作地点"
+      },
+      {
+        "vi": "trung tâm",
+        "zh": "市中心"
+      },
+      {
+        "vi": "phòng",
+        "zh": "房间"
+      },
+      {
+        "vi": "mạng",
+        "zh": "网络"
+      },
+      {
+        "vi": "ban công",
+        "zh": "阳台"
+      },
+      {
+        "vi": "ánh sáng",
+        "zh": "光线"
+      },
+      {
+        "vi": "giá thuê",
+        "zh": "租金"
+      },
+      {
+        "vi": "thời gian",
+        "zh": "时间"
+      },
+      {
+        "vi": "xe tải",
+        "zh": "货车"
+      },
+      {
+        "vi": "sách",
+        "zh": "书"
+      },
+      {
+        "vi": "quần áo",
+        "zh": "衣服"
+      },
+      {
+        "vi": "bàn",
+        "zh": "桌子"
+      },
+      {
+        "vi": "ghế",
+        "zh": "椅子"
+      },
+      {
+        "vi": "tủ",
+        "zh": "柜子"
+      },
+      {
+        "vi": "nhà mới",
+        "zh": "新家"
+      },
+      {
+        "vi": "nơi ở",
+        "zh": "住处"
       }
     ]
   },
@@ -3828,8 +5348,8 @@
             "zh": "地方政府"
           },
           {
-            "vi": "tìm cách",
-            "zh": "寻找办法"
+            "vi": "đang tìm cách",
+            "zh": "正在寻找办法"
           },
           {
             "vi": "thích ứng",

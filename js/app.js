@@ -1683,7 +1683,7 @@
             <section class="panel">
               <h2>关于越读</h2>
               <p class="about-note">越读是一个「先读故事，再记单词」的越南语学习工具。文章为原创分级短文；发音由神经语音预生成，离线也能听。阅读记录与生词只保存在浏览器本机，不会上传。</p>
-              <p class="about-note">当前版本：0.3 · A1–B2 · ${ARTICLES.length} 篇 · ${ARTICLES.reduce((n, a) => n + a.sentences.length, 0)} 句</p>
+              <p class="about-note">当前版本：0.4 · A1–B2 · ${ARTICLES.length} 篇 · ${ARTICLES.reduce((n, a) => n + a.sentences.length, 0)} 句</p>
             </section>
           </div>
         </div>

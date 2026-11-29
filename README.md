@@ -66,7 +66,7 @@ python -m http.server 8080
 
 ### 分级阅读
 
-- 20 篇原创短文：A1 / A2 / B1 / B2 各 5 篇，每篇约 90–115 个越南语音节（8–12 句）。
+- 26 篇原创短文：A1 / A2 各 8 篇，B1 / B2 各 5 篇；新增 A1/A2 每篇约 100–135 个越南语音节（10–12 句、22–31 个短语）。
 - 主题覆盖日常生活、家庭、旅行、城市、职场、节日、咖啡文化、气候变化。
 - 图书馆支持等级筛选、标题/主题搜索、阅读进度和「继续学习」。
 
@@ -207,7 +207,7 @@ python tools/verify_audio.py
 
 ### 音频音色
 
-默认使用在线越南语音色生成。当前交付的 20 篇音频为 Google 越南语女声；`tools/generate_audio.py` 也支持 Edge 的 `vi-VN-NamMinhNeural` 男声 / `vi-VN-HoaiMyNeural` 女声：
+默认使用在线越南语音色生成。当前交付的 26 篇音频为 Google 越南语女声；`tools/generate_audio.py` 也支持 Edge 的 `vi-VN-NamMinhNeural` 男声 / `vi-VN-HoaiMyNeural` 女声：
 
 ```powershell
 # 用 Edge 男声重新生成某一篇（示例）
